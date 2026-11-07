@@ -1,0 +1,1768 @@
+fileFormatVersion: 2
+guid: e6eeb261b46e25740a6c99a46aeaf8aa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3072809599587613914
+    second: leaf slice_0
+  - first:
+      213: -8103778954430180362
+    second: leaf slice_1
+  - first:
+      213: -805689824933463588
+    second: leaf slice_2
+  - first:
+      213: -6429770676224961104
+    second: leaf slice_3
+  - first:
+      213: 5305503400673164049
+    second: leaf slice_4
+  - first:
+      213: 2386534652669580114
+    second: leaf slice_5
+  - first:
+      213: -2189796137786778680
+    second: leaf slice_6
+  - first:
+      213: 8758727102255391578
+    second: leaf slice_7
+  - first:
+      213: 4682124264307679263
+    second: leaf slice_8
+  - first:
+      213: 2262268558607188343
+    second: leaf slice_9
+  - first:
+      213: -5766044200176160738
+    second: leaf slice_10
+  - first:
+      213: -2495746176342475914
+    second: leaf slice_11
+  - first:
+      213: 7259039722169845720
+    second: leaf slice_12
+  - first:
+      213: 5582689613276624370
+    second: leaf slice_13
+  - first:
+      213: 2093750092587522
+    second: leaf slice_14
+  - first:
+      213: -5967773503574829243
+    second: leaf slice_15
+  - first:
+      213: -5005113317553240074
+    second: leaf slice_16
+  - first:
+      213: 1764295273117155958
+    second: leaf slice_17
+  - first:
+      213: -8673581446284965679
+    second: leaf slice_18
+  - first:
+      213: 3395000371381009677
+    second: leaf slice_19
+  - first:
+      213: 1638023973563050337
+    second: leaf slice_20
+  - first:
+      213: -3797172795544183052
+    second: leaf slice_21
+  - first:
+      213: 3485854847335734656
+    second: leaf slice_22
+  - first:
+      213: -7555694152416319295
+    second: leaf slice_23
+  - first:
+      213: -1032603522966615993
+    second: leaf slice_24
+  - first:
+      213: 9166335625526195611
+    second: leaf slice_25
+  - first:
+      213: -4825611538483369588
+    second: leaf slice_26
+  - first:
+      213: -1820141968159154359
+    second: leaf slice_27
+  - first:
+      213: 6750237103840157386
+    second: leaf slice_28
+  - first:
+      213: 6373744363017322263
+    second: leaf slice_29
+  - first:
+      213: 5096486654579839376
+    second: leaf slice_30
+  - first:
+      213: 7473354213733029350
+    second: leaf slice_31
+  - first:
+      213: -1213767501807172898
+    second: leaf slice_32
+  - first:
+      213: -3879840350999888218
+    second: leaf slice_33
+  - first:
+      213: -658298149584796045
+    second: leaf slice_34
+  - first:
+      213: 4358871468565634492
+    second: leaf slice_35
+  - first:
+      213: -8197996434161135101
+    second: leaf slice_36
+  - first:
+      213: -448264184033162637
+    second: leaf slice_37
+  - first:
+      213: -7773720094615077911
+    second: leaf slice_38
+  - first:
+      213: 3080794373169298030
+    second: leaf slice_39
+  - first:
+      213: -5020423859156864719
+    second: leaf slice_40
+  - first:
+      213: -8513148239316691322
+    second: leaf slice_41
+  - first:
+      213: 7124767964294194267
+    second: leaf slice_42
+  - first:
+      213: -34728278139603490
+    second: leaf slice_43
+  - first:
+      213: 9161112530008412920
+    second: leaf slice_44
+  - first:
+      213: -810568311680448230
+    second: leaf slice_45
+  - first:
+      213: -908766684630777189
+    second: leaf slice_46
+  - first:
+      213: 5590518828289711338
+    second: leaf slice_47
+  - first:
+      213: -6090162898941889426
+    second: leaf slice_48
+  - first:
+      213: -5031984405732739798
+    second: leaf slice_49
+  - first:
+      213: -7036818219408738473
+    second: leaf slice_50
+  - first:
+      213: -6479673362771431495
+    second: leaf slice_51
+  - first:
+      213: 9125707380604171734
+    second: leaf slice_52
+  - first:
+      213: 6896927770015307790
+    second: leaf slice_53
+  - first:
+      213: -8387423066694070952
+    second: leaf slice_54
+  - first:
+      213: -1785161256822583141
+    second: leaf slice_55
+  - first:
+      213: -6128612603342407347
+    second: leaf slice_56
+  - first:
+      213: -3533819062487702803
+    second: leaf slice_57
+  - first:
+      213: -3098650933752365796
+    second: leaf slice_58
+  - first:
+      213: -6159547860803483855
+    second: leaf slice_59
+  - first:
+      213: -7272304424819237905
+    second: leaf slice_60
+  - first:
+      213: 2349680749634455132
+    second: leaf slice_61
+  - first:
+      213: 5457293280455917624
+    second: leaf slice_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 1
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: leaf slice_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 423
+        height: 1242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6238b2a13ff2b55d0800000000000000
+      internalID: -3072809599587613914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_1
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1231
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f317e20af7998f80800000000000000
+      internalID: -8103778954430180362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_2
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1178
+        width: 42
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd9b1b97f5d91d4f0800000000000000
+      internalID: -805689824933463588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_3
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 0
+        width: 874
+        height: 1247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b55368e2add4c6a0800000000000000
+      internalID: -6429770676224961104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1187
+        width: 28
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b30cfab3fe0a940800000000000000
+      internalID: 5305503400673164049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_5
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 1241
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253d7884f9cae1120800000000000000
+      internalID: 2386534652669580114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_6
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 1239
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb52b4c3084c91e0800000000000000
+      internalID: -2189796137786778680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_7
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 1237
+        width: 53
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53e48ec4ef3d8970800000000000000
+      internalID: 8758727102255391578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_8
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 1226
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10eb40263f3af040800000000000000
+      internalID: 4682124264307679263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_9
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 1218
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 771015e9441356f10800000000000000
+      internalID: 2262268558607188343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_10
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 1180
+        width: 21
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e107c498955eaffa0800000000000000
+      internalID: -5766044200176160738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_11
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1158
+        width: 29
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b319d53145d5dd0800000000000000
+      internalID: -2495746176342475914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_12
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 1175
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d74262da2a4db460800000000000000
+      internalID: 7259039722169845720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_13
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 1173
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5bd9aff92b97d40800000000000000
+      internalID: 5582689613276624370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_14
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 1173
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202648e2140770000800000000000000
+      internalID: 2093750092587522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_15
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 1134
+        width: 30
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5471f6bfd953e2da0800000000000000
+      internalID: -5967773503574829243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1130
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f789a6b4f34a8ab0800000000000000
+      internalID: -5005113317553240074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_17
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 1124
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6728c0904390c7810800000000000000
+      internalID: 1764295273117155958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_18
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 1128
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d804c311af31a780800000000000000
+      internalID: -8673581446284965679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_19
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 1035
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0dfb7ca9d67d1f20800000000000000
+      internalID: 3395000371381009677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_20
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 1052
+        width: 40
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169acc5102e6bb610800000000000000
+      internalID: 1638023973563050337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_21
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 1076
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fedfc2f57bbd4bc0800000000000000
+      internalID: -3797172795544183052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_22
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 979
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d150ac38e306030800000000000000
+      internalID: 3485854847335734656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_23
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 988
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8aabd3338c42790800000000000000
+      internalID: -7555694152416319295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 912
+        width: 67
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74802cb11947ba1f0800000000000000
+      internalID: -1032603522966615993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_25
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 956
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b953f73afad553f70800000000000000
+      internalID: 9166335625526195611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_26
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 769
+        width: 100
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c892ca87fdbf70db0800000000000000
+      internalID: -4825611538483369588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_27
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 930
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94fd713068e8db6e0800000000000000
+      internalID: -1820141968159154359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_28
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 805
+        width: 125
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acedd04b1e8adad50800000000000000
+      internalID: 6750237103840157386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_29
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 793
+        width: 126
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71fbbc68ab6147850800000000000000
+      internalID: 6373744363017322263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_30
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 843
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09110c82c9b5ab640800000000000000
+      internalID: 5096486654579839376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 593
+        width: 144
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5d936df00b6b760800000000000000
+      internalID: 7473354213733029350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_32
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 721
+        width: 74
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2cede43e4d72fe0800000000000000
+      internalID: -1213767501807172898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_33
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 708
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aebc6dc1c9082ac0800000000000000
+      internalID: -3879840350999888218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_34
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 593
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37683bd12514dd6f0800000000000000
+      internalID: -658298149584796045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_35
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 586
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd9071a182dd7c30800000000000000
+      internalID: 4358871468565634492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_36
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 537
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30218ef8dadda3e80800000000000000
+      internalID: -8197996434161135101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_37
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 534
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a4c21891277c9f0800000000000000
+      internalID: -448264184033162637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 477
+        width: 13
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ebf629c2c23e1490800000000000000
+      internalID: -7773720094615077911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_39
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 483
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a37ced82e21ca20800000000000000
+      internalID: 3080794373169298030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_40
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 449
+        width: 48
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1313f05791fd35ab0800000000000000
+      internalID: -5020423859156864719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 420
+        width: 15
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686594be7c83bd980800000000000000
+      internalID: -8513148239316691322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_42
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 442
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54a6d207b240e260800000000000000
+      internalID: 7124767964294194267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_43
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 451
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5f3d5a0de948ff0800000000000000
+      internalID: -34728278139603490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_44
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 345
+        width: 106
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f21882fe4fc22f70800000000000000
+      internalID: 9161112530008412920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_45
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 410
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1949144a6840c4f0800000000000000
+      internalID: -810568311680448230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_46
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 355
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b928fd2e3896363f0800000000000000
+      internalID: -908766684630777189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_47
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 326
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec57562143859d40800000000000000
+      internalID: 5590518828289711338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_48
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 282
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e643e484c156b7ba0800000000000000
+      internalID: -6090162898941889426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_49
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 266
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a25bef4f7dcca2ab0800000000000000
+      internalID: -5031984405732739798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_50
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 245
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7573523bc13385e90800000000000000
+      internalID: -7036818219408738473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_51
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 244
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bfa27748639316a0800000000000000
+      internalID: -6479673362771431495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_52
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 130
+        width: 29
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d57219338605ae70800000000000000
+      internalID: 9125707380604171734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_53
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 168
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e081a4de34fc6bf50800000000000000
+      internalID: 6896927770015307790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_54
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 164
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d48c8c823e99b80800000000000000
+      internalID: -8387423066694070952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_55
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 166
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90dc4c8b45d937e0800000000000000
+      internalID: -1785161256822583141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_56
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 169
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d493bcbde4bc2faa0800000000000000
+      internalID: -6128612603342407347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_57
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 175
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2aaef194a55fec0800000000000000
+      internalID: -3533819062487702803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 111
+        width: 5
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1df1c2a4616ff4d0800000000000000
+      internalID: -3098650933752365796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_59
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 112
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1378ac3fad3e48aa0800000000000000
+      internalID: -6159547860803483855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_60
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 79
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febd52ce7a5931b90800000000000000
+      internalID: -7272304424819237905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_61
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 37
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c560981513ebb9020800000000000000
+      internalID: 2349680749634455132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leaf slice_62
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 39
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83083b813533cbb40800000000000000
+      internalID: 5457293280455917624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      leaf slice_0: -3072809599587613914
+      leaf slice_1: -8103778954430180362
+      leaf slice_10: -5766044200176160738
+      leaf slice_11: -2495746176342475914
+      leaf slice_12: 7259039722169845720
+      leaf slice_13: 5582689613276624370
+      leaf slice_14: 2093750092587522
+      leaf slice_15: -5967773503574829243
+      leaf slice_16: -5005113317553240074
+      leaf slice_17: 1764295273117155958
+      leaf slice_18: -8673581446284965679
+      leaf slice_19: 3395000371381009677
+      leaf slice_2: -805689824933463588
+      leaf slice_20: 1638023973563050337
+      leaf slice_21: -3797172795544183052
+      leaf slice_22: 3485854847335734656
+      leaf slice_23: -7555694152416319295
+      leaf slice_24: -1032603522966615993
+      leaf slice_25: 9166335625526195611
+      leaf slice_26: -4825611538483369588
+      leaf slice_27: -1820141968159154359
+      leaf slice_28: 6750237103840157386
+      leaf slice_29: 6373744363017322263
+      leaf slice_3: -6429770676224961104
+      leaf slice_30: 5096486654579839376
+      leaf slice_31: 7473354213733029350
+      leaf slice_32: -1213767501807172898
+      leaf slice_33: -3879840350999888218
+      leaf slice_34: -658298149584796045
+      leaf slice_35: 4358871468565634492
+      leaf slice_36: -8197996434161135101
+      leaf slice_37: -448264184033162637
+      leaf slice_38: -7773720094615077911
+      leaf slice_39: 3080794373169298030
+      leaf slice_4: 5305503400673164049
+      leaf slice_40: -5020423859156864719
+      leaf slice_41: -8513148239316691322
+      leaf slice_42: 7124767964294194267
+      leaf slice_43: -34728278139603490
+      leaf slice_44: 9161112530008412920
+      leaf slice_45: -810568311680448230
+      leaf slice_46: -908766684630777189
+      leaf slice_47: 5590518828289711338
+      leaf slice_48: -6090162898941889426
+      leaf slice_49: -5031984405732739798
+      leaf slice_5: 2386534652669580114
+      leaf slice_50: -7036818219408738473
+      leaf slice_51: -6479673362771431495
+      leaf slice_52: 9125707380604171734
+      leaf slice_53: 6896927770015307790
+      leaf slice_54: -8387423066694070952
+      leaf slice_55: -1785161256822583141
+      leaf slice_56: -6128612603342407347
+      leaf slice_57: -3533819062487702803
+      leaf slice_58: -3098650933752365796
+      leaf slice_59: -6159547860803483855
+      leaf slice_6: -2189796137786778680
+      leaf slice_60: -7272304424819237905
+      leaf slice_61: 2349680749634455132
+      leaf slice_62: 5457293280455917624
+      leaf slice_7: 8758727102255391578
+      leaf slice_8: 4682124264307679263
+      leaf slice_9: 2262268558607188343
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

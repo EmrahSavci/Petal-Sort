@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00e9e33e3310b1943a7a0065f08ba511, type: 3}
+  m_Name: Flower Sprites
+  m_EditorClassIdentifier: Assembly-CSharp::FlowerSpriteDatabase
+  flowerSprites:
+  - colorId: 0
+    sprite: {fileID: 21300000, guid: 188a483bd2e227145acd9dc6b1ea1c28, type: 3}
+  - colorId: 1
+    sprite: {fileID: 21300000, guid: 4b997352b2bc67742bfad8a326cda13e, type: 3}
+  - colorId: 2
+    sprite: {fileID: 21300000, guid: 48336fa5fd6c4c641a38ddaae8982e3a, type: 3}
+  - colorId: 3
+    sprite: {fileID: 21300000, guid: 31d67034aabcf0341bc147cdb8d3fe6d, type: 3}
+  - colorId: 4
+    sprite: {fileID: 21300000, guid: f7e4869d09decff4da8479eeac13d81a, type: 3}
+  - colorId: 5
+    sprite: {fileID: 21300000, guid: 65781263a61cd66418280ec2510c3b0a, type: 3}
+  - colorId: 6
+    sprite: {fileID: 21300000, guid: 3fe573a897f99ec49a00a1bf037c25b9, type: 3}
+  - colorId: 7
+    sprite: {fileID: 21300000, guid: 4ec6422b7d54d024eba455423b940a5a, type: 3}
+  - colorId: 8
+    sprite: {fileID: 21300000, guid: 66b202d2793e4d24191b8f3dd5ea4c6f, type: 3}
+  - colorId: 9
+    sprite: {fileID: 21300000, guid: 3fb888432d8672a4cbd8d00bc156a06d, type: 3}

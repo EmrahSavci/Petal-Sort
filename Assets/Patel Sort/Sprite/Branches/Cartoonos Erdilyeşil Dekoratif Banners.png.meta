@@ -1,0 +1,210 @@
+fileFormatVersion: 2
+guid: 9e48c278b1361f34eb0453098c2d25ef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1714421318716234073
+    second: "Cartoonos Erdilye\u015Fil Dekoratif Banners_0"
+  - first:
+      213: -6182719461020784872
+    second: "Cartoonos Erdilye\u015Fil Dekoratif Banners_1"
+  - first:
+      213: -2187942765621086096
+    second: "Cartoonos Erdilye\u015Fil Dekoratif Banners_2"
+  - first:
+      213: -6263014600888364208
+    second: "Cartoonos Erdilye\u015Fil Dekoratif Banners_3"
+  - first:
+      213: 7752070802625499363
+    second: "Cartoonos Erdilye\u015Fil Dekoratif Banners_4"
+  - first:
+      213: 4273063224307729476
+    second: "Cartoonos Erdilye\u015Fil Dekoratif Banners_5"
+  - first:
+      213: -3910952305878602465
+    second: "Cartoonos Erdilye\u015Fil Dekoratif Banners_6"
+  - first:
+      213: -4839456324630708495
+    second: "Cartoonos Erdilye\u015Fil Dekoratif Banners_7"
+  - first:
+      213: 4781290150086491786
+    second: "Cartoonos Erdilye\u015Fil Dekoratif Banners_8"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Cartoonos Erdilye\u015Fil Dekoratif Banners_0"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 418
+        width: 2085
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6ef8ed4e62538e0800000000000000
+      internalID: -1714421318716234073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cartoonos Erdilye\u015Fil Dekoratif Banners_3"
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 41
+        width: 2123
+        height: 360
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053d6f2476d4519a0800000000000000
+      internalID: -6263014600888364208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2539efe7a3b641d4ca74b6032dc5821e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Cartoonos Erdilye\u015Fil Dekoratif Banners_0": -1714421318716234073
+      "Cartoonos Erdilye\u015Fil Dekoratif Banners_1": -6182719461020784872
+      "Cartoonos Erdilye\u015Fil Dekoratif Banners_2": -2187942765621086096
+      "Cartoonos Erdilye\u015Fil Dekoratif Banners_3": -6263014600888364208
+      "Cartoonos Erdilye\u015Fil Dekoratif Banners_4": 7752070802625499363
+      "Cartoonos Erdilye\u015Fil Dekoratif Banners_5": 4273063224307729476
+      "Cartoonos Erdilye\u015Fil Dekoratif Banners_6": -3910952305878602465
+      "Cartoonos Erdilye\u015Fil Dekoratif Banners_7": -4839456324630708495
+      "Cartoonos Erdilye\u015Fil Dekoratif Banners_8": 4781290150086491786
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

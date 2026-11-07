@@ -1,0 +1,1716 @@
+fileFormatVersion: 2
+guid: dff8975cb6f8d784e87a2f98d92e0394
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1444554252542620758
+    second: brush info panel_0
+  - first:
+      213: -3805321082782005761
+    second: brush info panel_1
+  - first:
+      213: 589673105428146209
+    second: brush info panel_2
+  - first:
+      213: -4787489592070933174
+    second: brush info panel_3
+  - first:
+      213: 3918956973766894214
+    second: brush info panel_4
+  - first:
+      213: -7437020892349986078
+    second: brush info panel_5
+  - first:
+      213: -8259982151977994408
+    second: brush info panel_6
+  - first:
+      213: -4849472194965283410
+    second: brush info panel_7
+  - first:
+      213: 255334533134581895
+    second: brush info panel_8
+  - first:
+      213: 5070273811153010976
+    second: brush info panel_9
+  - first:
+      213: -4358797905821577403
+    second: brush info panel_10
+  - first:
+      213: -2568227107513633270
+    second: brush info panel_11
+  - first:
+      213: -9204994738671640313
+    second: brush info panel_12
+  - first:
+      213: -9168194389965641683
+    second: brush info panel_13
+  - first:
+      213: -12091587123917391
+    second: brush info panel_14
+  - first:
+      213: -4772655230944521656
+    second: brush info panel_15
+  - first:
+      213: -6528500786229554188
+    second: brush info panel_16
+  - first:
+      213: -2807350199216565520
+    second: brush info panel_17
+  - first:
+      213: 1408603364563215082
+    second: brush info panel_18
+  - first:
+      213: 779323797530711700
+    second: brush info panel_19
+  - first:
+      213: -4725033410558175913
+    second: brush info panel_20
+  - first:
+      213: -3976793349537568897
+    second: brush info panel_21
+  - first:
+      213: -6402038275047039530
+    second: brush info panel_22
+  - first:
+      213: 4561414586685389048
+    second: brush info panel_23
+  - first:
+      213: -3919057179380165260
+    second: brush info panel_24
+  - first:
+      213: 5664077942622166165
+    second: brush info panel_25
+  - first:
+      213: -7671433871021429216
+    second: brush info panel_26
+  - first:
+      213: 2254910838438716244
+    second: brush info panel_27
+  - first:
+      213: 762207700884509393
+    second: brush info panel_28
+  - first:
+      213: 4326637055765188170
+    second: brush info panel_29
+  - first:
+      213: 3480904057650489138
+    second: brush info panel_30
+  - first:
+      213: 1725563585470558517
+    second: brush info panel_31
+  - first:
+      213: 2825045120445392910
+    second: brush info panel_32
+  - first:
+      213: 919915293285559035
+    second: brush info panel_33
+  - first:
+      213: 8865607527361889060
+    second: brush info panel_34
+  - first:
+      213: 6604562891517564083
+    second: brush info panel_35
+  - first:
+      213: 2305160073369313068
+    second: brush info panel_36
+  - first:
+      213: 4292541024724409065
+    second: brush info panel_37
+  - first:
+      213: 5264260791581357295
+    second: brush info panel_38
+  - first:
+      213: 5887941063233191978
+    second: brush info panel_39
+  - first:
+      213: -4550597332717847187
+    second: brush info panel_40
+  - first:
+      213: -6297635999542352122
+    second: brush info panel_41
+  - first:
+      213: -3497734146695926299
+    second: brush info panel_42
+  - first:
+      213: 1205082214306814458
+    second: brush info panel_43
+  - first:
+      213: -2635904664268205987
+    second: brush info panel_44
+  - first:
+      213: -4529384302918494705
+    second: brush info panel_45
+  - first:
+      213: -534385799608938984
+    second: brush info panel_46
+  - first:
+      213: -8730861051187709663
+    second: brush info panel_47
+  - first:
+      213: 8342442099743262088
+    second: brush info panel_48
+  - first:
+      213: -6592247209243500646
+    second: brush info panel_49
+  - first:
+      213: 3556430549043367107
+    second: brush info panel_50
+  - first:
+      213: 123985223655132737
+    second: brush info panel_51
+  - first:
+      213: -883137375791061743
+    second: brush info panel_52
+  - first:
+      213: 3609856136645697634
+    second: brush info panel_53
+  - first:
+      213: -9160231715161329194
+    second: brush info panel_54
+  - first:
+      213: -5273505967726196607
+    second: brush info panel_55
+  - first:
+      213: -7211310881251616111
+    second: brush info panel_56
+  - first:
+      213: -4772670572367099037
+    second: brush info panel_57
+  - first:
+      213: -1772384641145390720
+    second: brush info panel_58
+  - first:
+      213: 9190704618674685346
+    second: brush info panel_59
+  - first:
+      213: 6376566622329193386
+    second: brush info panel_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: brush info panel_0
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 939
+        width: 124
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654359960761c0410800000000000000
+      internalID: 1444554252542620758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_1
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 965
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5497cf2a8c03bc0800000000000000
+      internalID: -3805321082782005761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_2
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 921
+        width: 80
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12865aea090fe2800800000000000000
+      internalID: 589673105428146209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_3
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 923
+        width: 117
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a457bbac49b6f8db0800000000000000
+      internalID: -4787489592070933174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_4
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 923
+        width: 44
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6826a67aa9ee26630800000000000000
+      internalID: 3918956973766894214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_5
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 921
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea0254c6e46ac890800000000000000
+      internalID: -7437020892349986078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_6
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 923
+        width: 181
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 857f84cfef5ae5d80800000000000000
+      internalID: -8259982151977994408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_7
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 929
+        width: 248
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eadd5f67bb633bcb0800000000000000
+      internalID: -4849472194965283410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_8
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 928
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7808062b7612b8300800000000000000
+      internalID: 255334533134581895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_9
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 923
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021cdb3fa2b3d5640800000000000000
+      internalID: 5070273811153010976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 25
+        width: 1429
+        height: 910
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fc9c706607283c0800000000000000
+      internalID: -4358797905821577403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_11
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 920
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06fe128d03db5cd0800000000000000
+      internalID: -2568227107513633270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_12
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 913
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701232a2e0a414080800000000000000
+      internalID: -9204994738671640313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_13
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 921
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d286e5a07c704c080800000000000000
+      internalID: -9168194389965641683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_14
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 892
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd45bcf3ca05dff0800000000000000
+      internalID: -12091587123917391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_15
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 888
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8425424aa5f14cdb0800000000000000
+      internalID: -4772655230944521656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_16
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 882
+        width: 44
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f3dde8df1b1665a0800000000000000
+      internalID: -6528500786229554188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_17
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 884
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f213972ed94a09d0800000000000000
+      internalID: -2807350199216565520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_18
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 878
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2e5360c4d5c8310800000000000000
+      internalID: 1408603364563215082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_19
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 890
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49693d46dd6b0da00800000000000000
+      internalID: 779323797530711700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_20
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 884
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755d3dbb52f4d6eb0800000000000000
+      internalID: -4725033410558175913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_21
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 896
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f776dafb4879fc8c0800000000000000
+      internalID: -3976793349537568897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_22
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 886
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dddd59bb146727a0800000000000000
+      internalID: -6402038275047039530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_23
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 872
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8faa036666d4f30800000000000000
+      internalID: 4561414586685389048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_24
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 874
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 475d9986246bc99c0800000000000000
+      internalID: -3919057179380165260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_25
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 844
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c9e1611e8da9e40800000000000000
+      internalID: 5664077942622166165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 459
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e2edf0a87998590800000000000000
+      internalID: -7671433871021429216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_27
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 202
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4536155e57d0b4f10800000000000000
+      internalID: 2254910838438716244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_28
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 195
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2d9489dd7e39a00800000000000000
+      internalID: 762207700884509393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_29
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 180
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e0dec8a7d4b0c30800000000000000
+      internalID: 4326637055765188170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_30
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 151
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 237297d3cc7ae4030800000000000000
+      internalID: 3480904057650489138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_31
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 145
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531725540fe62f710800000000000000
+      internalID: 1725563585470558517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_32
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 96
+        width: 79
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e08299eb193943720800000000000000
+      internalID: 2825045120445392910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_33
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 151
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa2cb7d51234cc00800000000000000
+      internalID: 919915293285559035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_34
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 112
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4234f6af217f80b70800000000000000
+      internalID: 8865607527361889060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_35
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 131
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b491a515fe18ab50800000000000000
+      internalID: 6604562891517564083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_36
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 133
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f579b9fd29dff10800000000000000
+      internalID: 2305160073369313068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_37
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 122
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea5d72b15b229b30800000000000000
+      internalID: 4292541024724409065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_38
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 109
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe439377c496e0940800000000000000
+      internalID: 5264260791581357295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_39
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 131
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20437c833b26b150800000000000000
+      internalID: 5887941063233191978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_40
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 131
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d338306d709d0c0800000000000000
+      internalID: -4550597332717847187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_41
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 133
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607e09abc6d4a98a0800000000000000
+      internalID: -6297635999542352122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_42
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 111
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed6f6b435d857fc0800000000000000
+      internalID: -3497734146695926299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_43
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 96
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af916ec93ef49b010800000000000000
+      internalID: 1205082214306814458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_44
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 78
+        width: 57
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d509f786ca26b6bd0800000000000000
+      internalID: -2635904664268205987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_45
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 110
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06105569f46421c0800000000000000
+      internalID: -4529384302918494705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_46
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 76
+        width: 67
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ecb4152fa7598f0800000000000000
+      internalID: -534385799608938984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_47
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 102
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129b9acc120c5d680800000000000000
+      internalID: -8730861051187709663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_48
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 90
+        width: 9
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885067ab3ee46c370800000000000000
+      internalID: 8342442099743262088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_49
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 112
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f1b752712a384a0800000000000000
+      internalID: -6592247209243500646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_50
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 108
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ccc318ddbafa5130800000000000000
+      internalID: 3556430549043367107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_51
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 96
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e8c5d67eb78b100800000000000000
+      internalID: 123985223655132737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_52
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 82
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1156a1c5c377eb3f0800000000000000
+      internalID: -883137375791061743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_53
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 96
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260e70bc709c81230800000000000000
+      internalID: 3609856136645697634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_54
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 96
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1ba8db9c150e080800000000000000
+      internalID: -9160231715161329194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_55
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 86
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18807c8334eb0d6b0800000000000000
+      internalID: -5273505967726196607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_56
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 86
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a961ee5f64ceb90800000000000000
+      internalID: -7211310881251616111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_57
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 96
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b4910b66114cdb0800000000000000
+      internalID: -4772670572367099037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_58
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 82
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089bb233f893767e0800000000000000
+      internalID: -1772384641145390720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_59
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 82
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a585aff721fb8f70800000000000000
+      internalID: 9190704618674685346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brush info panel_60
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 82
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa34b8afe8d1e7850800000000000000
+      internalID: 6376566622329193386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      brush info panel_0: 1444554252542620758
+      brush info panel_1: -3805321082782005761
+      brush info panel_10: -4358797905821577403
+      brush info panel_11: -2568227107513633270
+      brush info panel_12: -9204994738671640313
+      brush info panel_13: -9168194389965641683
+      brush info panel_14: -12091587123917391
+      brush info panel_15: -4772655230944521656
+      brush info panel_16: -6528500786229554188
+      brush info panel_17: -2807350199216565520
+      brush info panel_18: 1408603364563215082
+      brush info panel_19: 779323797530711700
+      brush info panel_2: 589673105428146209
+      brush info panel_20: -4725033410558175913
+      brush info panel_21: -3976793349537568897
+      brush info panel_22: -6402038275047039530
+      brush info panel_23: 4561414586685389048
+      brush info panel_24: -3919057179380165260
+      brush info panel_25: 5664077942622166165
+      brush info panel_26: -7671433871021429216
+      brush info panel_27: 2254910838438716244
+      brush info panel_28: 762207700884509393
+      brush info panel_29: 4326637055765188170
+      brush info panel_3: -4787489592070933174
+      brush info panel_30: 3480904057650489138
+      brush info panel_31: 1725563585470558517
+      brush info panel_32: 2825045120445392910
+      brush info panel_33: 919915293285559035
+      brush info panel_34: 8865607527361889060
+      brush info panel_35: 6604562891517564083
+      brush info panel_36: 2305160073369313068
+      brush info panel_37: 4292541024724409065
+      brush info panel_38: 5264260791581357295
+      brush info panel_39: 5887941063233191978
+      brush info panel_4: 3918956973766894214
+      brush info panel_40: -4550597332717847187
+      brush info panel_41: -6297635999542352122
+      brush info panel_42: -3497734146695926299
+      brush info panel_43: 1205082214306814458
+      brush info panel_44: -2635904664268205987
+      brush info panel_45: -4529384302918494705
+      brush info panel_46: -534385799608938984
+      brush info panel_47: -8730861051187709663
+      brush info panel_48: 8342442099743262088
+      brush info panel_49: -6592247209243500646
+      brush info panel_5: -7437020892349986078
+      brush info panel_50: 3556430549043367107
+      brush info panel_51: 123985223655132737
+      brush info panel_52: -883137375791061743
+      brush info panel_53: 3609856136645697634
+      brush info panel_54: -9160231715161329194
+      brush info panel_55: -5273505967726196607
+      brush info panel_56: -7211310881251616111
+      brush info panel_57: -4772670572367099037
+      brush info panel_58: -1772384641145390720
+      brush info panel_59: 9190704618674685346
+      brush info panel_6: -8259982151977994408
+      brush info panel_60: 6376566622329193386
+      brush info panel_7: -4849472194965283410
+      brush info panel_8: 255334533134581895
+      brush info panel_9: 5070273811153010976
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1768 @@
+fileFormatVersion: 2
+guid: 5275c377970cb4244b06a993871a917a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7492797278497976209
+    second: Green_Cup_0
+  - first:
+      213: -2409763310683905511
+    second: Green_Cup_1
+  - first:
+      213: -5844981069160684029
+    second: Green_Cup_2
+  - first:
+      213: -2983653149530539862
+    second: Green_Cup_3
+  - first:
+      213: -3668970700946992582
+    second: Green_Cup_4
+  - first:
+      213: 3115228269019213612
+    second: Green_Cup_5
+  - first:
+      213: 3928259663002132685
+    second: Green_Cup_6
+  - first:
+      213: 7613067075162758400
+    second: Green_Cup_7
+  - first:
+      213: 8293859729531391820
+    second: Green_Cup_8
+  - first:
+      213: 2782273224647532251
+    second: Green_Cup_9
+  - first:
+      213: 2390685847677788193
+    second: Green_Cup_10
+  - first:
+      213: -8944788554870818766
+    second: Green_Cup_11
+  - first:
+      213: -4414039825569589162
+    second: Green_Cup_12
+  - first:
+      213: 3296901690241524934
+    second: Green_Cup_13
+  - first:
+      213: 8243846006463250044
+    second: Green_Cup_14
+  - first:
+      213: 8869918785748616783
+    second: Green_Cup_15
+  - first:
+      213: 6830643916885943480
+    second: Green_Cup_16
+  - first:
+      213: 3626844440672822066
+    second: Green_Cup_17
+  - first:
+      213: 6402694301731937252
+    second: Green_Cup_18
+  - first:
+      213: 437183149696994742
+    second: Green_Cup_19
+  - first:
+      213: 3707934904847825616
+    second: Green_Cup_20
+  - first:
+      213: 215748811073695847
+    second: Green_Cup_21
+  - first:
+      213: -1233353553951489735
+    second: Green_Cup_22
+  - first:
+      213: 8973896545352620492
+    second: Green_Cup_23
+  - first:
+      213: 6170796788858145350
+    second: Green_Cup_24
+  - first:
+      213: -5230398789324617591
+    second: Green_Cup_25
+  - first:
+      213: -969079788386671266
+    second: Green_Cup_26
+  - first:
+      213: 4648811990325661667
+    second: Green_Cup_27
+  - first:
+      213: -6854395900242908636
+    second: Green_Cup_28
+  - first:
+      213: 1215839922139548421
+    second: Green_Cup_29
+  - first:
+      213: 2616054123957894593
+    second: Green_Cup_30
+  - first:
+      213: -7241022615609033254
+    second: Green_Cup_31
+  - first:
+      213: 1688274550759186128
+    second: Green_Cup_32
+  - first:
+      213: 5756140746856582693
+    second: Green_Cup_33
+  - first:
+      213: -4883574447052611556
+    second: Green_Cup_34
+  - first:
+      213: 4258229891014314469
+    second: Green_Cup_35
+  - first:
+      213: 4376035099233643576
+    second: Green_Cup_36
+  - first:
+      213: -4474047699949403
+    second: Green_Cup_37
+  - first:
+      213: -214391961061155011
+    second: Green_Cup_38
+  - first:
+      213: -6803004440874016018
+    second: Green_Cup_39
+  - first:
+      213: 6872582671553116113
+    second: Green_Cup_40
+  - first:
+      213: -9178778173076701425
+    second: Green_Cup_41
+  - first:
+      213: -5395016341515329487
+    second: Green_Cup_42
+  - first:
+      213: 94284826142523894
+    second: Green_Cup_43
+  - first:
+      213: -5804491477069908565
+    second: Green_Cup_44
+  - first:
+      213: -1274037514773468507
+    second: Green_Cup_45
+  - first:
+      213: 6822769536465960329
+    second: Green_Cup_46
+  - first:
+      213: -262963640770436226
+    second: Green_Cup_47
+  - first:
+      213: -2190418676101711328
+    second: Green_Cup_48
+  - first:
+      213: 3772519850359882418
+    second: Green_Cup_49
+  - first:
+      213: -7289264860356804902
+    second: Green_Cup_50
+  - first:
+      213: -2758441214824580352
+    second: Green_Cup_51
+  - first:
+      213: -2743191725936384312
+    second: Green_Cup_52
+  - first:
+      213: -719181783231262856
+    second: Green_Cup_53
+  - first:
+      213: 355793792757129807
+    second: Green_Cup_54
+  - first:
+      213: -7149376362222961074
+    second: Green_Cup_55
+  - first:
+      213: -574153146047603145
+    second: Green_Cup_56
+  - first:
+      213: 109845479192616668
+    second: Green_Cup_57
+  - first:
+      213: 706349546173689441
+    second: Green_Cup_58
+  - first:
+      213: 2459835098877204834
+    second: Green_Cup_59
+  - first:
+      213: -9092618039289541711
+    second: Green_Cup_60
+  - first:
+      213: -4653048099032415318
+    second: Green_Cup_61
+  - first:
+      213: -5017971959503188460
+    second: Green_Cup_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Green_Cup_0
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 1100
+        width: 130
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f605d11e29c340890800000000000000
+      internalID: -7492797278497976209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1223
+        width: 59
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912aae1590dce8ed0800000000000000
+      internalID: -2409763310683905511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_2
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 1215
+        width: 72
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3066bc58fa472eea0800000000000000
+      internalID: -5844981069160684029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_3
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 1188
+        width: 62
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8b141c44fe796d0800000000000000
+      internalID: -2983653149530539862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_4
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1241
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a321db62692351dc0800000000000000
+      internalID: -3668970700946992582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_5
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 1227
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f25210b938b3b20800000000000000
+      internalID: 3115228269019213612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_6
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1221
+        width: 26
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0ecb6c95bf38630800000000000000
+      internalID: 3928259663002132685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_7
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 1179
+        width: 66
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d5c4a4b2c07a960800000000000000
+      internalID: 7613067075162758400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_8
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 1236
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4fc2a33b75b91370800000000000000
+      internalID: 8293859729531391820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_9
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 1205
+        width: 53
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde5237b1ce9c9620800000000000000
+      internalID: 2782273224647532251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_10
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1174
+        width: 45
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1206360bc1c6d2120800000000000000
+      internalID: 2390685847677788193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_11
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 1205
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238f1fb633abdd380800000000000000
+      internalID: -8944788554870818766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_12
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 1224
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6585f7c4a2e2eb2c0800000000000000
+      internalID: -4414039825569589162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_13
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1144
+        width: 128
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c42b3a9e92f0cd20800000000000000
+      internalID: 3296901690241524934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_14
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 1201
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7eb34ed346086270800000000000000
+      internalID: 8243846006463250044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_15
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 1189
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f464c1b0428481b70800000000000000
+      internalID: 8869918785748616783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_16
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 1183
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b46b2db3725bce50800000000000000
+      internalID: 6830643916885943480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_17
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1207
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23367ed8dc3255230800000000000000
+      internalID: 3626844440672822066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_18
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 1195
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb56246b80fad850800000000000000
+      internalID: 6402694301731937252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_19
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 1116
+        width: 57
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bdc97322cf211600800000000000000
+      internalID: 437183149696994742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_20
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 1111
+        width: 94
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0daf9b5862b357330800000000000000
+      internalID: 3707934904847825616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_21
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 1169
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760b2cc866e7ef200800000000000000
+      internalID: 215748811073695847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_22
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 1179
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 931814e2a7f32eee0800000000000000
+      internalID: -1233353553951489735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_23
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 1173
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc919dcbc5fa98c70800000000000000
+      internalID: 8973896545352620492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_24
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1156
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ac2053cf213a550800000000000000
+      internalID: 6170796788858145350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_25
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 1156
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9884ca05304e967b0800000000000000
+      internalID: -5230398789324617591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_26
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1125
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55a33e11132d82f0800000000000000
+      internalID: -969079788386671266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_27
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1096
+        width: 66
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef00feefd5e38040800000000000000
+      internalID: 4648811990325661667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_28
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 1128
+        width: 50
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42aa020be3b40e0a0800000000000000
+      internalID: -6854395900242908636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_29
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 1082
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50bcdd6a7f78fd010800000000000000
+      internalID: 1215839922139548421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_30
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1096
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cdb4b38d571e4420800000000000000
+      internalID: 2616054123957894593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_31
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 1108
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addbd02bb48b28b90800000000000000
+      internalID: -7241022615609033254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1064
+        width: 5
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de555152c4fd6710800000000000000
+      internalID: 1688274550759186128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_33
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 1070
+        width: 74
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ec98d038be1ef40800000000000000
+      internalID: 5756140746856582693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1240
+        height: 1031
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1021492aee0a3cb0800000000000000
+      internalID: -4883574447052611556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_35
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 160
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9cbd95685481b30800000000000000
+      internalID: 4258229891014314469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_36
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 101
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c667eccbccabc30800000000000000
+      internalID: 4376035099233643576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_37
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 100
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8e22890ea10fff0800000000000000
+      internalID: -4474047699949403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_38
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 103
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f1046b5a3560df0800000000000000
+      internalID: -214391961061155011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_39
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 95
+        width: 181
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2ac40418fd691a0800000000000000
+      internalID: -6803004440874016018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_40
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 85
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d7bd6bf681506f50800000000000000
+      internalID: 6872582671553116113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_41
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 41
+        width: 64
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f77a102ed6e9080800000000000000
+      internalID: -9178778173076701425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_42
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 87
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1302d8ea83d0125b0800000000000000
+      internalID: -5395016341515329487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_43
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 45
+        width: 37
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f14fe1cc87fe4100800000000000000
+      internalID: 94284826142523894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_44
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 145
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5377f41cd427fa0800000000000000
+      internalID: -5804491477069908565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_45
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 115
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aae76561a5b15ee0800000000000000
+      internalID: -1274037514773468507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_46
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 109
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98df86daeb85fae50800000000000000
+      internalID: 6822769536465960329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_47
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 65
+        width: 142
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73e80346f3c95cf0800000000000000
+      internalID: -262963640770436226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_48
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 41
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a7395c1d11a91e0800000000000000
+      internalID: -2190418676101711328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_49
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 44
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b28fc4f0deaa5430800000000000000
+      internalID: 3772519850359882418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_50
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 115
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adef1bcca3457da90800000000000000
+      internalID: -7289264860356804902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_51
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 51
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b7598745c08b9d0800000000000000
+      internalID: -2758441214824580352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_52
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 49
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c665c8c8a93ee9d0800000000000000
+      internalID: -2743191725936384312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_53
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 83
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f81918af3f406f0800000000000000
+      internalID: -719181783231262856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_54
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 47
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42e396c19800f400800000000000000
+      internalID: 355793792757129807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_55
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 47
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e302cd31058cc90800000000000000
+      internalID: -7149376362222961074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_56
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 111
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ed82371c23808f0800000000000000
+      internalID: -574153146047603145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_57
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 113
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde557f91ef368100800000000000000
+      internalID: 109845479192616668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_58
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 144
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ee0fa7b257dc900800000000000000
+      internalID: 706349546173689441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_59
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 168
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2691d9a5df6132220800000000000000
+      internalID: 2459835098877204834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_60
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 168
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb86d9611880d180800000000000000
+      internalID: -9092618039289541711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_61
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 142
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3cd56286d0d6fb0800000000000000
+      internalID: -4653048099032415318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green_Cup_62
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 85
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e01f4d6159c5ab0800000000000000
+      internalID: -5017971959503188460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Green_Cup_0: -7492797278497976209
+      Green_Cup_1: -2409763310683905511
+      Green_Cup_10: 2390685847677788193
+      Green_Cup_11: -8944788554870818766
+      Green_Cup_12: -4414039825569589162
+      Green_Cup_13: 3296901690241524934
+      Green_Cup_14: 8243846006463250044
+      Green_Cup_15: 8869918785748616783
+      Green_Cup_16: 6830643916885943480
+      Green_Cup_17: 3626844440672822066
+      Green_Cup_18: 6402694301731937252
+      Green_Cup_19: 437183149696994742
+      Green_Cup_2: -5844981069160684029
+      Green_Cup_20: 3707934904847825616
+      Green_Cup_21: 215748811073695847
+      Green_Cup_22: -1233353553951489735
+      Green_Cup_23: 8973896545352620492
+      Green_Cup_24: 6170796788858145350
+      Green_Cup_25: -5230398789324617591
+      Green_Cup_26: -969079788386671266
+      Green_Cup_27: 4648811990325661667
+      Green_Cup_28: -6854395900242908636
+      Green_Cup_29: 1215839922139548421
+      Green_Cup_3: -2983653149530539862
+      Green_Cup_30: 2616054123957894593
+      Green_Cup_31: -7241022615609033254
+      Green_Cup_32: 1688274550759186128
+      Green_Cup_33: 5756140746856582693
+      Green_Cup_34: -4883574447052611556
+      Green_Cup_35: 4258229891014314469
+      Green_Cup_36: 4376035099233643576
+      Green_Cup_37: -4474047699949403
+      Green_Cup_38: -214391961061155011
+      Green_Cup_39: -6803004440874016018
+      Green_Cup_4: -3668970700946992582
+      Green_Cup_40: 6872582671553116113
+      Green_Cup_41: -9178778173076701425
+      Green_Cup_42: -5395016341515329487
+      Green_Cup_43: 94284826142523894
+      Green_Cup_44: -5804491477069908565
+      Green_Cup_45: -1274037514773468507
+      Green_Cup_46: 6822769536465960329
+      Green_Cup_47: -262963640770436226
+      Green_Cup_48: -2190418676101711328
+      Green_Cup_49: 3772519850359882418
+      Green_Cup_5: 3115228269019213612
+      Green_Cup_50: -7289264860356804902
+      Green_Cup_51: -2758441214824580352
+      Green_Cup_52: -2743191725936384312
+      Green_Cup_53: -719181783231262856
+      Green_Cup_54: 355793792757129807
+      Green_Cup_55: -7149376362222961074
+      Green_Cup_56: -574153146047603145
+      Green_Cup_57: 109845479192616668
+      Green_Cup_58: 706349546173689441
+      Green_Cup_59: 2459835098877204834
+      Green_Cup_6: 3928259663002132685
+      Green_Cup_60: -9092618039289541711
+      Green_Cup_61: -4653048099032415318
+      Green_Cup_62: -5017971959503188460
+      Green_Cup_7: 7613067075162758400
+      Green_Cup_8: 8293859729531391820
+      Green_Cup_9: 2782273224647532251
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

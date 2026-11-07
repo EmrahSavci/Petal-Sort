@@ -1,0 +1,2522 @@
+fileFormatVersion: 2
+guid: 325f85622eb6cee46966968ece9bada2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1014956544361210078
+    second: Cali_2_0
+  - first:
+      213: -8341812261495480363
+    second: Cali_2_1
+  - first:
+      213: 7596414068751699727
+    second: Cali_2_2
+  - first:
+      213: 6262098266235179767
+    second: Cali_2_3
+  - first:
+      213: -4998775114233619111
+    second: Cali_2_4
+  - first:
+      213: -8058498326653612611
+    second: Cali_2_5
+  - first:
+      213: -7724240043807990304
+    second: Cali_2_6
+  - first:
+      213: -1957106678839383488
+    second: Cali_2_7
+  - first:
+      213: -4979479277165847962
+    second: Cali_2_8
+  - first:
+      213: 4748262664873413355
+    second: Cali_2_9
+  - first:
+      213: -3626785853450358820
+    second: Cali_2_10
+  - first:
+      213: -8176257883784338978
+    second: Cali_2_11
+  - first:
+      213: -477050010808017538
+    second: Cali_2_12
+  - first:
+      213: -8177012047898442284
+    second: Cali_2_13
+  - first:
+      213: -4191037781338109489
+    second: Cali_2_14
+  - first:
+      213: 2330035349353327679
+    second: Cali_2_15
+  - first:
+      213: -9189804944945306704
+    second: Cali_2_16
+  - first:
+      213: 5454460536014852442
+    second: Cali_2_17
+  - first:
+      213: 5565775939067617624
+    second: Cali_2_18
+  - first:
+      213: 682393269290369708
+    second: Cali_2_19
+  - first:
+      213: -2666913483102580010
+    second: Cali_2_20
+  - first:
+      213: 8940511913372392157
+    second: Cali_2_21
+  - first:
+      213: 3416700538822705127
+    second: Cali_2_22
+  - first:
+      213: 4398302598341425769
+    second: Cali_2_23
+  - first:
+      213: -2516024460510033311
+    second: Cali_2_24
+  - first:
+      213: -3675127427755758476
+    second: Cali_2_25
+  - first:
+      213: -7402010985280446846
+    second: Cali_2_26
+  - first:
+      213: -8538224272760529750
+    second: Cali_2_27
+  - first:
+      213: 8131391992770857271
+    second: Cali_2_28
+  - first:
+      213: 4910923208278155231
+    second: Cali_2_29
+  - first:
+      213: 2109292186324463961
+    second: Cali_2_30
+  - first:
+      213: 8991738484267911751
+    second: Cali_2_31
+  - first:
+      213: -6029032954823235177
+    second: Cali_2_32
+  - first:
+      213: -8577678916854674063
+    second: Cali_2_33
+  - first:
+      213: -3916764240677869814
+    second: Cali_2_34
+  - first:
+      213: 3720762539404024855
+    second: Cali_2_35
+  - first:
+      213: 2577610077258656296
+    second: Cali_2_36
+  - first:
+      213: 2745736844894093030
+    second: Cali_2_37
+  - first:
+      213: -6781615239676226385
+    second: Cali_2_38
+  - first:
+      213: 2900446234953565950
+    second: Cali_2_39
+  - first:
+      213: 6071773001213044128
+    second: Cali_2_40
+  - first:
+      213: -984522644439142419
+    second: Cali_2_41
+  - first:
+      213: -2466095623140364696
+    second: Cali_2_42
+  - first:
+      213: 8942004511782686159
+    second: Cali_2_43
+  - first:
+      213: -2606039122031972765
+    second: Cali_2_44
+  - first:
+      213: -3078722145389140756
+    second: Cali_2_45
+  - first:
+      213: 452494055954727165
+    second: Cali_2_46
+  - first:
+      213: -2474518841660501742
+    second: Cali_2_47
+  - first:
+      213: 641310047263380706
+    second: Cali_2_48
+  - first:
+      213: -3854192412417957341
+    second: Cali_2_49
+  - first:
+      213: 5180956185379752811
+    second: Cali_2_50
+  - first:
+      213: 3222658475926140394
+    second: Cali_2_51
+  - first:
+      213: -6970551140436294187
+    second: Cali_2_52
+  - first:
+      213: -6827328577011789669
+    second: Cali_2_53
+  - first:
+      213: -7785130361292125929
+    second: Cali_2_54
+  - first:
+      213: -4734680688905052762
+    second: Cali_2_55
+  - first:
+      213: -9008476462255085713
+    second: Cali_2_56
+  - first:
+      213: 2323742379557340162
+    second: Cali_2_57
+  - first:
+      213: 1734868280434770585
+    second: Cali_2_58
+  - first:
+      213: -3728660981514898277
+    second: Cali_2_59
+  - first:
+      213: 2538756410180945399
+    second: Cali_2_60
+  - first:
+      213: 7130923593195240531
+    second: Cali_2_61
+  - first:
+      213: -2341623597127609352
+    second: Cali_2_62
+  - first:
+      213: 4450520243312322104
+    second: Cali_2_63
+  - first:
+      213: -5875472798745511967
+    second: Cali_2_64
+  - first:
+      213: 8540723422855986173
+    second: Cali_2_65
+  - first:
+      213: -7016296815085552922
+    second: Cali_2_66
+  - first:
+      213: -3466297716055881245
+    second: Cali_2_67
+  - first:
+      213: -1406805550336575415
+    second: Cali_2_68
+  - first:
+      213: -7361077938292128940
+    second: Cali_2_69
+  - first:
+      213: -3906690051181549401
+    second: Cali_2_70
+  - first:
+      213: 6362124413830912658
+    second: Cali_2_71
+  - first:
+      213: 7844417188979508453
+    second: Cali_2_72
+  - first:
+      213: -4703778051103992182
+    second: Cali_2_73
+  - first:
+      213: 309197616103144555
+    second: Cali_2_74
+  - first:
+      213: 903735620065371509
+    second: Cali_2_75
+  - first:
+      213: 3578090762567985059
+    second: Cali_2_76
+  - first:
+      213: -7250642906593352198
+    second: Cali_2_77
+  - first:
+      213: -2450631507701862626
+    second: Cali_2_78
+  - first:
+      213: 3709988963446420601
+    second: Cali_2_79
+  - first:
+      213: 3952793276751551550
+    second: Cali_2_80
+  - first:
+      213: 8333254668136359562
+    second: Cali_2_81
+  - first:
+      213: -5703995881934381339
+    second: Cali_2_82
+  - first:
+      213: -8940097135224553403
+    second: Cali_2_83
+  - first:
+      213: 3157705988909849410
+    second: Cali_2_84
+  - first:
+      213: -6308429339380357637
+    second: Cali_2_85
+  - first:
+      213: 305428671691015101
+    second: Cali_2_86
+  - first:
+      213: 7804548367620318739
+    second: Cali_2_87
+  - first:
+      213: -4950105911925508529
+    second: Cali_2_88
+  - first:
+      213: 5362475871177506421
+    second: Cali_2_89
+  - first:
+      213: 2357140224847677625
+    second: Cali_2_90
+  - first:
+      213: -1702569406653224846
+    second: Cali_2_91
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cali_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1010
+        width: 82
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f54ee76662ae1f0800000000000000
+      internalID: -1014956544361210078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1433
+        height: 984
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df509ae1fdeb3c80800000000000000
+      internalID: -8341812261495480363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_2
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 1036
+        width: 39
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f89b61952eb6960800000000000000
+      internalID: 7596414068751699727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_3
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 1026
+        width: 86
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f29983f13177e650800000000000000
+      internalID: 6262098266235179767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_4
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 961
+        width: 54
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95dda0ca488c0aab0800000000000000
+      internalID: -4998775114233619111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_5
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1023
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd4bb8b7767a2090800000000000000
+      internalID: -8058498326653612611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_6
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1041
+        width: 111
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed1afcda9cfdc490800000000000000
+      internalID: -7724240043807990304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_7
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1016
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04aeb3448d5f6d4e0800000000000000
+      internalID: -1957106678839383488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_8
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 988
+        width: 28
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a5c16daf555eab0800000000000000
+      internalID: -4979479277165847962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_9
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 1012
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea87008cb735e140800000000000000
+      internalID: 4748262664873413355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_10
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 1042
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdfeda85b711badc0800000000000000
+      internalID: -3626785853450358820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_11
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 1044
+        width: 39
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed12c0d36c8188e80800000000000000
+      internalID: -8176257883784338978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_12
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 980
+        width: 71
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d11bdea8d2169f0800000000000000
+      internalID: -477050010808017538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_13
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 978
+        width: 114
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d58ce8bdda658e80800000000000000
+      internalID: -8177012047898442284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_14
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 1058
+        width: 58
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9c91bc75176d5c0800000000000000
+      internalID: -4191037781338109489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_15
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 1036
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3cee402ec2f55020800000000000000
+      internalID: 2330035349353327679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_16
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 980
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3286d9711477080800000000000000
+      internalID: -9189804944945306704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_17
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 969
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a515d8265f222bb40800000000000000
+      internalID: 5454460536014852442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_18
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 988
+        width: 51
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851aa835abb9d3d40800000000000000
+      internalID: 5565775939067617624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_19
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 1066
+        width: 62
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca28b2d1019587900800000000000000
+      internalID: 682393269290369708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_20
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 1042
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d298f821583dfad0800000000000000
+      internalID: -2666913483102580010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_21
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 1020
+        width: 45
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda95b26734131c70800000000000000
+      internalID: 8940511913372392157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_22
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 983
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7efb960a90f8a6f20800000000000000
+      internalID: 3416700538822705127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_23
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1002
+        width: 81
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a71d4f8e8e90d30800000000000000
+      internalID: 4398302598341425769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_24
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1036
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a0b196519451dd0800000000000000
+      internalID: -2516024460510033311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_25
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 1042
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ca25c73135ffcc0800000000000000
+      internalID: -3675127427755758476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_26
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 1067
+        width: 36
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ed1d6f936c64990800000000000000
+      internalID: -7402010985280446846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_27
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 988
+        width: 26
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac9d79e242228980800000000000000
+      internalID: -8538224272760529750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_28
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 981
+        width: 118
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739009a7fe188d070800000000000000
+      internalID: 8131391992770857271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_29
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 988
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf14a483aa172440800000000000000
+      internalID: 4910923208278155231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_30
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 1050
+        width: 74
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95170656116b54d10800000000000000
+      internalID: 2109292186324463961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_31
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 989
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a8ffbd28219cc70800000000000000
+      internalID: 8991738484267911751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_32
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 963
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79923a48872945ca0800000000000000
+      internalID: -6029032954823235177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_33
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 961
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d058bb876f5f880800000000000000
+      internalID: -8577678916854674063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_34
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 955
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07617dccabd4a9c0800000000000000
+      internalID: -3916764240677869814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_35
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 957
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71cd1cee0ddc2a330800000000000000
+      internalID: 3720762539404024855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_36
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 956
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82a287065b285c320800000000000000
+      internalID: 2577610077258656296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_37
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 947
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee3d96ec11da1620800000000000000
+      internalID: 2745736844894093030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_38
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 939
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa419bbbedcd2e1a0800000000000000
+      internalID: -6781615239676226385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_39
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 941
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6c684cb74704820800000000000000
+      internalID: 2900446234953565950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_40
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 926
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a56c1eff55434450800000000000000
+      internalID: 6071773001213044128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_41
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 70
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def60e00fd54652f0800000000000000
+      internalID: -984522644439142419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_42
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 33
+        width: 35
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ea290c81ba6cdd0800000000000000
+      internalID: -2466095623140364696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_43
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 46
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd4fb80ab1681c70800000000000000
+      internalID: 8942004511782686159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_44
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 70
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e6384d93d75dbd0800000000000000
+      internalID: -2606039122031972765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_45
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 76
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4a3f1458e2645d0800000000000000
+      internalID: -3078722145389140756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_46
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 42
+        width: 47
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0482c42f4974600800000000000000
+      internalID: 452494055954727165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_47
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 66
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21190dc593eb8add0800000000000000
+      internalID: -2474518841660501742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_48
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 29
+        width: 84
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4d506171466e800800000000000000
+      internalID: 641310047263380706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_49
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 72
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32262d9db68238ac0800000000000000
+      internalID: -3854192412417957341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_50
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 70
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b4c62633476e740800000000000000
+      internalID: 5180956185379752811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_51
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 26
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5baf93fce29bc20800000000000000
+      internalID: 3222658475926140394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_52
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 50
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5c9995ba0a34f90800000000000000
+      internalID: -6970551140436294187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_53
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 27
+        width: 58
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90d65af4d47041a0800000000000000
+      internalID: -6827328577011789669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_54
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 54
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719031d0f29a5f390800000000000000
+      internalID: -7785130361292125929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_55
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 47
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad99e4bff80b4eb0800000000000000
+      internalID: -4734680688905052762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_56
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 58
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6761d3f2667bf280800000000000000
+      internalID: -9008476462255085713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_57
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 62
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204490be1679f3020800000000000000
+      internalID: 2323742379557340162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_58
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 46
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9924863628d731810800000000000000
+      internalID: 1734868280434770585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_59
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 48
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94f1f4b792214cc0800000000000000
+      internalID: -3728660981514898277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_60
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 43
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5c41011897b3320800000000000000
+      internalID: 2538756410180945399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_61
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 54
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35cbadc0a3126f260800000000000000
+      internalID: 7130923593195240531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_62
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 29
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3598faeb1e08fd0800000000000000
+      internalID: -2341623597127609352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_63
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 48
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836e058d49c63cd30800000000000000
+      internalID: 4450520243312322104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_64
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 48
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7bd4f7e90267ea0800000000000000
+      internalID: -5875472798745511967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_65
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 47
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb7030d3beb68670800000000000000
+      internalID: 8540723422855986173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_66
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 51
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eafe1a783b11ae90800000000000000
+      internalID: -7016296815085552922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_67
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 47
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9cdbca79c35efc0800000000000000
+      internalID: -3466297716055881245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_68
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 37
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948f3283ec50a7ce0800000000000000
+      internalID: -1406805550336575415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_69
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 31
+        width: 36
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4530224ad9238d990800000000000000
+      internalID: -7361077938292128940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_70
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 15
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a865c3d816a8c9c0800000000000000
+      internalID: -3906690051181549401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_71
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 50
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a5b37427eca4850800000000000000
+      internalID: 6362124413830912658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_72
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 48
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e487133fd7fcdc60800000000000000
+      internalID: 7844417188979508453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_73
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 51
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a86daa1c8c2d8beb0800000000000000
+      internalID: -4703778051103992182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_74
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 47
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6cb939f79d7a4400800000000000000
+      internalID: 309197616103144555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_75
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 29
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5752ddc12c6ba8c00800000000000000
+      internalID: 903735620065371509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_76
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 15
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7a8fc479ee7a130800000000000000
+      internalID: 3578090762567985059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_77
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 27
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af52c4721ba806b90800000000000000
+      internalID: -7250642906593352198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_78
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 7
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1fec04b0ab9dfdd0800000000000000
+      internalID: -2450631507701862626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_79
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 21
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974f7de4e478c7330800000000000000
+      internalID: 3709988963446420601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_80
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c145bda842bd630800000000000000
+      internalID: 3952793276751551550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_81
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 25
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a86222d18faa5a370800000000000000
+      internalID: 8333254668136359562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_82
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 7
+        width: 44
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee920967f557d0b0800000000000000
+      internalID: -5703995881934381339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_83
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 28
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540047da5056ee380800000000000000
+      internalID: -8940097135224553403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_84
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 13
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b581edddc62db20800000000000000
+      internalID: 3157705988909849410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_85
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 15
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5e49770f4f378a0800000000000000
+      internalID: -6308429339380357637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_86
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 18
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3cc5832c91d3400800000000000000
+      internalID: 305428671691015101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_87
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 17
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3162d5cd3635f4c60800000000000000
+      internalID: 7804548367620318739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_88
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 15
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f467e1f56e0bd4bb0800000000000000
+      internalID: -4950105911925508529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_89
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 23
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e732aa4675b6a40800000000000000
+      internalID: 5362475871177506421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_90
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 17
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b884dbbb8e36b020800000000000000
+      internalID: 2357140224847677625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cali_2_91
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 13
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278acfe25224f58e0800000000000000
+      internalID: -1702569406653224846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cali_2_0: -1014956544361210078
+      Cali_2_1: -8341812261495480363
+      Cali_2_10: -3626785853450358820
+      Cali_2_11: -8176257883784338978
+      Cali_2_12: -477050010808017538
+      Cali_2_13: -8177012047898442284
+      Cali_2_14: -4191037781338109489
+      Cali_2_15: 2330035349353327679
+      Cali_2_16: -9189804944945306704
+      Cali_2_17: 5454460536014852442
+      Cali_2_18: 5565775939067617624
+      Cali_2_19: 682393269290369708
+      Cali_2_2: 7596414068751699727
+      Cali_2_20: -2666913483102580010
+      Cali_2_21: 8940511913372392157
+      Cali_2_22: 3416700538822705127
+      Cali_2_23: 4398302598341425769
+      Cali_2_24: -2516024460510033311
+      Cali_2_25: -3675127427755758476
+      Cali_2_26: -7402010985280446846
+      Cali_2_27: -8538224272760529750
+      Cali_2_28: 8131391992770857271
+      Cali_2_29: 4910923208278155231
+      Cali_2_3: 6262098266235179767
+      Cali_2_30: 2109292186324463961
+      Cali_2_31: 8991738484267911751
+      Cali_2_32: -6029032954823235177
+      Cali_2_33: -8577678916854674063
+      Cali_2_34: -3916764240677869814
+      Cali_2_35: 3720762539404024855
+      Cali_2_36: 2577610077258656296
+      Cali_2_37: 2745736844894093030
+      Cali_2_38: -6781615239676226385
+      Cali_2_39: 2900446234953565950
+      Cali_2_4: -4998775114233619111
+      Cali_2_40: 6071773001213044128
+      Cali_2_41: -984522644439142419
+      Cali_2_42: -2466095623140364696
+      Cali_2_43: 8942004511782686159
+      Cali_2_44: -2606039122031972765
+      Cali_2_45: -3078722145389140756
+      Cali_2_46: 452494055954727165
+      Cali_2_47: -2474518841660501742
+      Cali_2_48: 641310047263380706
+      Cali_2_49: -3854192412417957341
+      Cali_2_5: -8058498326653612611
+      Cali_2_50: 5180956185379752811
+      Cali_2_51: 3222658475926140394
+      Cali_2_52: -6970551140436294187
+      Cali_2_53: -6827328577011789669
+      Cali_2_54: -7785130361292125929
+      Cali_2_55: -4734680688905052762
+      Cali_2_56: -9008476462255085713
+      Cali_2_57: 2323742379557340162
+      Cali_2_58: 1734868280434770585
+      Cali_2_59: -3728660981514898277
+      Cali_2_6: -7724240043807990304
+      Cali_2_60: 2538756410180945399
+      Cali_2_61: 7130923593195240531
+      Cali_2_62: -2341623597127609352
+      Cali_2_63: 4450520243312322104
+      Cali_2_64: -5875472798745511967
+      Cali_2_65: 8540723422855986173
+      Cali_2_66: -7016296815085552922
+      Cali_2_67: -3466297716055881245
+      Cali_2_68: -1406805550336575415
+      Cali_2_69: -7361077938292128940
+      Cali_2_7: -1957106678839383488
+      Cali_2_70: -3906690051181549401
+      Cali_2_71: 6362124413830912658
+      Cali_2_72: 7844417188979508453
+      Cali_2_73: -4703778051103992182
+      Cali_2_74: 309197616103144555
+      Cali_2_75: 903735620065371509
+      Cali_2_76: 3578090762567985059
+      Cali_2_77: -7250642906593352198
+      Cali_2_78: -2450631507701862626
+      Cali_2_79: 3709988963446420601
+      Cali_2_8: -4979479277165847962
+      Cali_2_80: 3952793276751551550
+      Cali_2_81: 8333254668136359562
+      Cali_2_82: -5703995881934381339
+      Cali_2_83: -8940097135224553403
+      Cali_2_84: 3157705988909849410
+      Cali_2_85: -6308429339380357637
+      Cali_2_86: 305428671691015101
+      Cali_2_87: 7804548367620318739
+      Cali_2_88: -4950105911925508529
+      Cali_2_89: 5362475871177506421
+      Cali_2_9: 4748262664873413355
+      Cali_2_90: 2357140224847677625
+      Cali_2_91: -1702569406653224846
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

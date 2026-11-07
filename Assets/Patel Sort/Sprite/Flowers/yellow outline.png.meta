@@ -1,0 +1,1508 @@
+fileFormatVersion: 2
+guid: 5ea469bd26bb9b546a03fe754681079a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4547843566540825048
+    second: yellow outline_0
+  - first:
+      213: 5434426754150028307
+    second: yellow outline_1
+  - first:
+      213: 5318830194826108920
+    second: yellow outline_2
+  - first:
+      213: -8442584212219867976
+    second: yellow outline_3
+  - first:
+      213: -8901017314792102788
+    second: yellow outline_4
+  - first:
+      213: 3728336437739435956
+    second: yellow outline_5
+  - first:
+      213: 8740218185683220772
+    second: yellow outline_6
+  - first:
+      213: 1551590830786035083
+    second: yellow outline_7
+  - first:
+      213: 775738760081959529
+    second: yellow outline_8
+  - first:
+      213: -4901120367472827431
+    second: yellow outline_9
+  - first:
+      213: 5737765613187201253
+    second: yellow outline_10
+  - first:
+      213: -2697505690458778718
+    second: yellow outline_11
+  - first:
+      213: 5376879010705586109
+    second: yellow outline_12
+  - first:
+      213: 4674349086763312950
+    second: yellow outline_13
+  - first:
+      213: -1393809785241819044
+    second: yellow outline_14
+  - first:
+      213: 5103590735446080787
+    second: yellow outline_15
+  - first:
+      213: -6282747661841155002
+    second: yellow outline_16
+  - first:
+      213: -8436030861297279915
+    second: yellow outline_17
+  - first:
+      213: -8457923227651882006
+    second: yellow outline_18
+  - first:
+      213: 3623967014401225466
+    second: yellow outline_19
+  - first:
+      213: 3664920812425949263
+    second: yellow outline_20
+  - first:
+      213: 5348597335784428474
+    second: yellow outline_21
+  - first:
+      213: 2796561489107932836
+    second: yellow outline_22
+  - first:
+      213: -8830218628867342311
+    second: yellow outline_23
+  - first:
+      213: -3856647129618085511
+    second: yellow outline_24
+  - first:
+      213: -7443722889348181370
+    second: yellow outline_25
+  - first:
+      213: -4402831295776546945
+    second: yellow outline_26
+  - first:
+      213: -8660123849785724054
+    second: yellow outline_27
+  - first:
+      213: 3443621297253118486
+    second: yellow outline_28
+  - first:
+      213: 5569469066530180604
+    second: yellow outline_29
+  - first:
+      213: 7407849705537238342
+    second: yellow outline_30
+  - first:
+      213: 4275186545612421279
+    second: yellow outline_31
+  - first:
+      213: -5996593621130382119
+    second: yellow outline_32
+  - first:
+      213: 3196419115277159540
+    second: yellow outline_33
+  - first:
+      213: 8617486175757760844
+    second: yellow outline_34
+  - first:
+      213: -2119109695647730180
+    second: yellow outline_35
+  - first:
+      213: -7435961326168580288
+    second: yellow outline_36
+  - first:
+      213: 4803634674809699813
+    second: yellow outline_37
+  - first:
+      213: -2427538818965628291
+    second: yellow outline_38
+  - first:
+      213: -6034781067565289513
+    second: yellow outline_39
+  - first:
+      213: 8939656949094616151
+    second: yellow outline_40
+  - first:
+      213: 7139208992780916232
+    second: yellow outline_41
+  - first:
+      213: -3797990455373602636
+    second: yellow outline_42
+  - first:
+      213: 4286886113259237016
+    second: yellow outline_43
+  - first:
+      213: -5548772653029454567
+    second: yellow outline_44
+  - first:
+      213: -125599942081203764
+    second: yellow outline_45
+  - first:
+      213: 5544072945794184155
+    second: yellow outline_46
+  - first:
+      213: 7463648654897134545
+    second: yellow outline_47
+  - first:
+      213: -4567119246403986815
+    second: yellow outline_48
+  - first:
+      213: 6423148803340849865
+    second: yellow outline_49
+  - first:
+      213: 8211161924684193578
+    second: yellow outline_50
+  - first:
+      213: 851325442316456992
+    second: yellow outline_51
+  - first:
+      213: -7632222212878250922
+    second: yellow outline_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: yellow outline_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1249
+        height: 1254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ed94a2f50d2e0c0800000000000000
+      internalID: -4547843566540825048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_1
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 1068
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314ddfe0756fa6b40800000000000000
+      internalID: 5434426754150028307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_2
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 968
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff5b3fb1e740d940800000000000000
+      internalID: 5318830194826108920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_3
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 922
+        width: 29
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc4054c36ae5da80800000000000000
+      internalID: -8442584212219867976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_4
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 931
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74273c69eb397480800000000000000
+      internalID: -8901017314792102788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_5
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 889
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b7ba9e8c36bdb330800000000000000
+      internalID: 3728336437739435956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_6
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 887
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429be09d12e7b4970800000000000000
+      internalID: 8740218185683220772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_7
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 849
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d31c1d3ab588510800000000000000
+      internalID: 1551590830786035083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_8
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 825
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96aef21da4af3ca00800000000000000
+      internalID: 775738760081959529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_9
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 817
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3a9573ef8bbfbb0800000000000000
+      internalID: -4901120367472827431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_10
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 817
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8797adc63a0af40800000000000000
+      internalID: 5737765613187201253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_11
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 778
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a31c94ddd8809ad0800000000000000
+      internalID: -2697505690458778718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_12
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 745
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db73c59e8f28e9a40800000000000000
+      internalID: 5376879010705586109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_13
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 712
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637e2b88abf9ed040800000000000000
+      internalID: 4674349086763312950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_14
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 696
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58a232926138ace0800000000000000
+      internalID: -1393809785241819044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_15
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 698
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31dfc31ebb893d640800000000000000
+      internalID: 5103590735446080787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_16
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 674
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64cba8af9423fc8a0800000000000000
+      internalID: -6282747661841155002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_17
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 683
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c942ea0a23dea80800000000000000
+      internalID: -8436030861297279915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_18
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 649
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3c84ee2ab6f9a80800000000000000
+      internalID: -8457923227651882006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_19
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 634
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af23e1b8ccaea4230800000000000000
+      internalID: 3623967014401225466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_20
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 602
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40b592bf0a6cd230800000000000000
+      internalID: 3664920812425949263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_21
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 601
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3180650f80a3a40800000000000000
+      internalID: 5348597335784428474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_22
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 576
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6d0d68bd16fc620800000000000000
+      internalID: 2796561489107932836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_23
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 497
+        width: 39
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910435901f2c47580800000000000000
+      internalID: -8830218628867342311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_24
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 550
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97985177edf6a7ac0800000000000000
+      internalID: -3856647129618085511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_25
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 519
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68215fd787592b890800000000000000
+      internalID: -7443722889348181370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_26
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 481
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f1441834006e2c0800000000000000
+      internalID: -4402831295776546945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_27
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 473
+        width: 35
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6332aeed3f01d780800000000000000
+      internalID: -8660123849785724054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_28
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 451
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612fdb323533acf20800000000000000
+      internalID: 3443621297253118486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_29
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 457
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdce029b9aba4d40800000000000000
+      internalID: 5569469066530180604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_30
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 312
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64577080f08fdc660800000000000000
+      internalID: 7407849705537238342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_31
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 15
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98f1c72383845b30800000000000000
+      internalID: 4275186545612421279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_32
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 11
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d476267fd1d7cca0800000000000000
+      internalID: -5996593621130382119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_33
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 0
+        width: 114
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c0d5fff36fb5c20800000000000000
+      internalID: 3196419115277159540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_34
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 5
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4971eaf406779770800000000000000
+      internalID: 8617486175757760844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_35
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 13
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5b4d695f86792e0800000000000000
+      internalID: -2119109695647730180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_36
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 13
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04fdd2e32982ec890800000000000000
+      internalID: -7435961326168580288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_37
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 23
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edf7c63940f9a240800000000000000
+      internalID: 4803634674809699813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_38
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 22
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a15194e46af4ed0800000000000000
+      internalID: -2427538818965628291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_39
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 7
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dfa48ab796204ca0800000000000000
+      internalID: -6034781067565289513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_40
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 23
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75c03a081aa001c70800000000000000
+      internalID: 8939656949094616151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_41
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 9
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8061bf7f0c0931360800000000000000
+      internalID: 7139208992780916232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_42
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 23
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0e12fadc3da4bc0800000000000000
+      internalID: -3797990455373602636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_43
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 7
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e2f5505341e7b30800000000000000
+      internalID: 4286886113259237016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_44
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d07c4bbaccef2b0800000000000000
+      internalID: -5548772653029454567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_45
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 11
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1b074a487c14ef0800000000000000
+      internalID: -125599942081203764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_46
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 22
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd37aee68f080fc40800000000000000
+      internalID: 5544072945794184155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_47
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 0
+        width: 58
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db377358e4349760800000000000000
+      internalID: 7463648654897134545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_48
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 11
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a9d373e355e90c0800000000000000
+      internalID: -4567119246403986815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_49
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 11
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c25b9a2ecb932950800000000000000
+      internalID: 6423148803340849865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_50
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 9
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f93021448e3f170800000000000000
+      internalID: 8211161924684193578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_51
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 0
+        width: 41
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0245681baf380db00800000000000000
+      internalID: 851325442316456992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: yellow outline_52
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 7
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ccb8aa556e41690800000000000000
+      internalID: -7632222212878250922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      yellow outline_0: -4547843566540825048
+      yellow outline_1: 5434426754150028307
+      yellow outline_10: 5737765613187201253
+      yellow outline_11: -2697505690458778718
+      yellow outline_12: 5376879010705586109
+      yellow outline_13: 4674349086763312950
+      yellow outline_14: -1393809785241819044
+      yellow outline_15: 5103590735446080787
+      yellow outline_16: -6282747661841155002
+      yellow outline_17: -8436030861297279915
+      yellow outline_18: -8457923227651882006
+      yellow outline_19: 3623967014401225466
+      yellow outline_2: 5318830194826108920
+      yellow outline_20: 3664920812425949263
+      yellow outline_21: 5348597335784428474
+      yellow outline_22: 2796561489107932836
+      yellow outline_23: -8830218628867342311
+      yellow outline_24: -3856647129618085511
+      yellow outline_25: -7443722889348181370
+      yellow outline_26: -4402831295776546945
+      yellow outline_27: -8660123849785724054
+      yellow outline_28: 3443621297253118486
+      yellow outline_29: 5569469066530180604
+      yellow outline_3: -8442584212219867976
+      yellow outline_30: 7407849705537238342
+      yellow outline_31: 4275186545612421279
+      yellow outline_32: -5996593621130382119
+      yellow outline_33: 3196419115277159540
+      yellow outline_34: 8617486175757760844
+      yellow outline_35: -2119109695647730180
+      yellow outline_36: -7435961326168580288
+      yellow outline_37: 4803634674809699813
+      yellow outline_38: -2427538818965628291
+      yellow outline_39: -6034781067565289513
+      yellow outline_4: -8901017314792102788
+      yellow outline_40: 8939656949094616151
+      yellow outline_41: 7139208992780916232
+      yellow outline_42: -3797990455373602636
+      yellow outline_43: 4286886113259237016
+      yellow outline_44: -5548772653029454567
+      yellow outline_45: -125599942081203764
+      yellow outline_46: 5544072945794184155
+      yellow outline_47: 7463648654897134545
+      yellow outline_48: -4567119246403986815
+      yellow outline_49: 6423148803340849865
+      yellow outline_5: 3728336437739435956
+      yellow outline_50: 8211161924684193578
+      yellow outline_51: 851325442316456992
+      yellow outline_52: -7632222212878250922
+      yellow outline_6: 8740218185683220772
+      yellow outline_7: 1551590830786035083
+      yellow outline_8: 775738760081959529
+      yellow outline_9: -4901120367472827431
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2028 @@
+fileFormatVersion: 2
+guid: 4580a9cf985920944aee33033472d642
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1498432124613660188
+    second: branch_7_0
+  - first:
+      213: 1021359025714013568
+    second: branch_7_1
+  - first:
+      213: -2960417881652316004
+    second: branch_7_2
+  - first:
+      213: 7586166243662993612
+    second: branch_7_3
+  - first:
+      213: -1035442847670548728
+    second: branch_7_4
+  - first:
+      213: 1340705639796862580
+    second: branch_7_5
+  - first:
+      213: 6715315853070159140
+    second: branch_7_6
+  - first:
+      213: 3722415029011612407
+    second: branch_7_7
+  - first:
+      213: 5775679952020295011
+    second: branch_7_8
+  - first:
+      213: 6387905226653104977
+    second: branch_7_9
+  - first:
+      213: 5001083517737394924
+    second: branch_7_10
+  - first:
+      213: -5404316599530716543
+    second: branch_7_11
+  - first:
+      213: -408763920062718501
+    second: branch_7_12
+  - first:
+      213: 8311325999713330957
+    second: branch_7_13
+  - first:
+      213: -2727771717621099556
+    second: branch_7_14
+  - first:
+      213: 5078443623954106376
+    second: branch_7_15
+  - first:
+      213: 4820054184153511409
+    second: branch_7_16
+  - first:
+      213: -7294761126357084228
+    second: branch_7_17
+  - first:
+      213: 1095598992419799577
+    second: branch_7_18
+  - first:
+      213: 8356924964980559049
+    second: branch_7_19
+  - first:
+      213: 5370526347439614163
+    second: branch_7_20
+  - first:
+      213: 3515383969683409808
+    second: branch_7_21
+  - first:
+      213: 8600362162430951979
+    second: branch_7_22
+  - first:
+      213: 3614435245157667711
+    second: branch_7_23
+  - first:
+      213: -6051239068867669145
+    second: branch_7_24
+  - first:
+      213: 4877962278120047629
+    second: branch_7_25
+  - first:
+      213: 1906513257123017331
+    second: branch_7_26
+  - first:
+      213: -6837222335548479918
+    second: branch_7_27
+  - first:
+      213: 3586623671088655707
+    second: branch_7_28
+  - first:
+      213: 1490359367331726989
+    second: branch_7_29
+  - first:
+      213: 585643474143941959
+    second: branch_7_30
+  - first:
+      213: -5576068575080693780
+    second: branch_7_31
+  - first:
+      213: 414329941972818878
+    second: branch_7_32
+  - first:
+      213: 3303733622520173900
+    second: branch_7_33
+  - first:
+      213: 2320375668065080117
+    second: branch_7_34
+  - first:
+      213: -6286625809804123761
+    second: branch_7_35
+  - first:
+      213: -6590160247991423996
+    second: branch_7_36
+  - first:
+      213: -8356817209711764995
+    second: branch_7_37
+  - first:
+      213: 5965201843100419272
+    second: branch_7_38
+  - first:
+      213: 8472622898268185470
+    second: branch_7_39
+  - first:
+      213: 7903101920519538435
+    second: branch_7_40
+  - first:
+      213: -4553346504267857141
+    second: branch_7_41
+  - first:
+      213: 2012442489121472873
+    second: branch_7_42
+  - first:
+      213: -7459591095123993187
+    second: branch_7_43
+  - first:
+      213: 4734345342345803383
+    second: branch_7_44
+  - first:
+      213: -7552057220108323638
+    second: branch_7_45
+  - first:
+      213: 6463699266360709421
+    second: branch_7_46
+  - first:
+      213: 8245098833131314863
+    second: branch_7_47
+  - first:
+      213: -3353178559189350840
+    second: branch_7_48
+  - first:
+      213: -4837034917630368410
+    second: branch_7_49
+  - first:
+      213: 7675521695118197572
+    second: branch_7_50
+  - first:
+      213: -186005359283729750
+    second: branch_7_51
+  - first:
+      213: -8264372656074367419
+    second: branch_7_52
+  - first:
+      213: 3332100986893369913
+    second: branch_7_53
+  - first:
+      213: 6232138988132924127
+    second: branch_7_54
+  - first:
+      213: 1944745164762353652
+    second: branch_7_55
+  - first:
+      213: 8086972561696880155
+    second: branch_7_56
+  - first:
+      213: 865334824350758853
+    second: branch_7_57
+  - first:
+      213: 2214703278321426385
+    second: branch_7_58
+  - first:
+      213: -3575951287883147989
+    second: branch_7_59
+  - first:
+      213: 4590652831170880603
+    second: branch_7_60
+  - first:
+      213: -1788892444842415876
+    second: branch_7_61
+  - first:
+      213: 8704649946878252027
+    second: branch_7_62
+  - first:
+      213: 4838102761668307000
+    second: branch_7_63
+  - first:
+      213: 4284461877399360554
+    second: branch_7_64
+  - first:
+      213: -6924483774893091691
+    second: branch_7_65
+  - first:
+      213: 5937619433787066015
+    second: branch_7_66
+  - first:
+      213: -3767195039695523692
+    second: branch_7_67
+  - first:
+      213: 8119446616741257079
+    second: branch_7_68
+  - first:
+      213: -4354537232044668490
+    second: branch_7_69
+  - first:
+      213: 5569422226804734232
+    second: branch_7_70
+  - first:
+      213: 6126609252893447264
+    second: branch_7_71
+  - first:
+      213: -6540775103432551709
+    second: branch_7_72
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: branch_7_0
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 699
+        width: 101
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e17e54fbef743be0800000000000000
+      internalID: -1498432124613660188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_1
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 693
+        width: 228
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085a2db5f989c2e00800000000000000
+      internalID: 1021359025714013568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_2
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 695
+        width: 61
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9836612f9b7ae6d0800000000000000
+      internalID: -2960417881652316004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_3
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 694
+        width: 57
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc89790610a774960800000000000000
+      internalID: 7586166243662993612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_4
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 702
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807c06f473e51a1f0800000000000000
+      internalID: -1035442847670548728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_5
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 690
+        width: 45
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e64701da42b9210800000000000000
+      internalID: 1340705639796862580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_6
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 699
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42dcbc86038913d50800000000000000
+      internalID: 6715315853070159140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_7
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 690
+        width: 162
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f200d62fbca8a330800000000000000
+      internalID: 3722415029011612407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_8
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 707
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36dc384c056572050800000000000000
+      internalID: 5775679952020295011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_9
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 699
+        width: 120
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15bf48585f566a850800000000000000
+      internalID: 6387905226653104977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_10
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 701
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce26cc666fa676540800000000000000
+      internalID: 5001083517737394924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_11
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 689
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182893f9fa20005b0800000000000000
+      internalID: -5404316599530716543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_12
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 691
+        width: 95
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd5aa36167c35af0800000000000000
+      internalID: -408763920062718501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_13
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 697
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07a16126f2c75370800000000000000
+      internalID: 8311325999713330957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2157
+        height: 706
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd356de3312052ad0800000000000000
+      internalID: -2727771717621099556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_15
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 681
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808c1a9b1914a7640800000000000000
+      internalID: 5078443623954106376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_16
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 693
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5fa942eb544e240800000000000000
+      internalID: 4820054184153511409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_17
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 693
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb75826a76dc3ca90800000000000000
+      internalID: -7294761126357084228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_18
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 693
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91245779a79543f00800000000000000
+      internalID: 1095598992419799577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_19
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 693
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc82409af2c9f370800000000000000
+      internalID: 8356924964980559049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_20
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 693
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8a30c3241f78a40800000000000000
+      internalID: 5370526347439614163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_21
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 695
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b051a581729c030800000000000000
+      internalID: 3515383969683409808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_22
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 692
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22486fe1df9a5770800000000000000
+      internalID: 8600362162430951979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_23
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 689
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73564394bd092230800000000000000
+      internalID: 3614435245157667711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_24
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 699
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7635d21b02ea50ca0800000000000000
+      internalID: -6051239068867669145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_25
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 675
+        width: 127
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04c91fe8d002b340800000000000000
+      internalID: 4877962278120047629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_26
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 677
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372f36ac4bb457a10800000000000000
+      internalID: 1906513257123017331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_27
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 657
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256244fc28e4d11a0800000000000000
+      internalID: -6837222335548479918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_28
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 668
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d2f32e93f36c130800000000000000
+      internalID: 3586623671088655707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_29
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 629
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86cb75c2f1dea410800000000000000
+      internalID: 1490359367331726989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_30
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 626
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 745106903af902800800000000000000
+      internalID: 585643474143941959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_31
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 572
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cefb81b9c23dd92b0800000000000000
+      internalID: -5576068575080693780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_32
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 564
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb191313eeffb500800000000000000
+      internalID: 414329941972818878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_33
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 208
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4554dac93839dd20800000000000000
+      internalID: 3303733622520173900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_34
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 116
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5339a705061a33020800000000000000
+      internalID: 2320375668065080117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_35
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 112
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f81a2da422b61c8a0800000000000000
+      internalID: -6286625809804123761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_36
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 115
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c229dab2c0b84a0800000000000000
+      internalID: -6590160247991423996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_37
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 93
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9524a260f960c80800000000000000
+      internalID: -8356817209711764995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_38
+      rect:
+        serializedVersion: 2
+        x: 1806
+        y: 118
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c48187a877a8c250800000000000000
+      internalID: 5965201843100419272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_39
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 91
+        width: 73
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73ad17d2adc49570800000000000000
+      internalID: 8472622898268185470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_40
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 101
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307464403557dad60800000000000000
+      internalID: 7903101920519538435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_41
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 99
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0309d1aa734fc0c0800000000000000
+      internalID: -4553346504267857141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_42
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 104
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9610dfe08c1adeb10800000000000000
+      internalID: 2012442489121472873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_43
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 95
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d977deb653a7890800000000000000
+      internalID: -7459591095123993187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_44
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 87
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776fb865106c3b140800000000000000
+      internalID: 4734345342345803383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_45
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 73
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4f40888f3b13790800000000000000
+      internalID: -7552057220108323638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_46
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 86
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2112629c3ca3b950800000000000000
+      internalID: 6463699266360709421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_47
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 91
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae97ce44b97c6270800000000000000
+      internalID: 8245098833131314863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_48
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 77
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8460017cddd1771d0800000000000000
+      internalID: -3353178559189350840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_49
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 75
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6652b70ce566fdcb0800000000000000
+      internalID: -4837034917630368410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_50
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 81
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4430357a05ee48a60800000000000000
+      internalID: 7675521695118197572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_51
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 57
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa03997c1d2b6df0800000000000000
+      internalID: -186005359283729750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_52
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 74
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e5c371bdc0f4d80800000000000000
+      internalID: -8264372656074367419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_53
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 77
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932028f71300e3e20800000000000000
+      internalID: 3332100986893369913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_54
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 78
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda7682f3610d7650800000000000000
+      internalID: 6232138988132924127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_55
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 64
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff81547c6f1dfa10800000000000000
+      internalID: 1944745164762353652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_56
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 61
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16f540c2b2ba3070800000000000000
+      internalID: 8086972561696880155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_57
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 62
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7b3312079420c00800000000000000
+      internalID: 865334824350758853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_58
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 67
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dfdd3bc5e43cbe10800000000000000
+      internalID: 2214703278321426385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_59
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 63
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b25df97ff3baf5ec0800000000000000
+      internalID: -3575951287883147989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_60
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 31
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54e4197d6645bf30800000000000000
+      internalID: 4590652831170880603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_61
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 47
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8a9c3acc39c27e0800000000000000
+      internalID: -1788892444842415876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_62
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 49
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf31dc9e1012dc870800000000000000
+      internalID: 8704649946878252027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_63
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 21
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838631014d4642340800000000000000
+      internalID: 4838102761668307000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_64
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 39
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a249710a067757b30800000000000000
+      internalID: 4284461877399360554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_65
+      rect:
+        serializedVersion: 2
+        x: 1814
+        y: 13
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5949a88b1ba47ef90800000000000000
+      internalID: -6924483774893091691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_66
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 16
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f96855a8a69a66250800000000000000
+      internalID: 5937619433787066015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_67
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 17
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490b553221c38bbc0800000000000000
+      internalID: -3767195039695523692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_68
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 18
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f1c93eda11ea070800000000000000
+      internalID: 8119446616741257079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_69
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 19
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9c3c275739193c0800000000000000
+      internalID: -4354537232044668490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_70
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 15
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8197cd8d1009a4d40800000000000000
+      internalID: 5569422226804734232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_71
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 21
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064d554c7a6160550800000000000000
+      internalID: 6126609252893447264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: branch_7_72
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 15
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e21f2ca2bf7a35a0800000000000000
+      internalID: -6540775103432551709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      branch_7_0: -1498432124613660188
+      branch_7_1: 1021359025714013568
+      branch_7_10: 5001083517737394924
+      branch_7_11: -5404316599530716543
+      branch_7_12: -408763920062718501
+      branch_7_13: 8311325999713330957
+      branch_7_14: -2727771717621099556
+      branch_7_15: 5078443623954106376
+      branch_7_16: 4820054184153511409
+      branch_7_17: -7294761126357084228
+      branch_7_18: 1095598992419799577
+      branch_7_19: 8356924964980559049
+      branch_7_2: -2960417881652316004
+      branch_7_20: 5370526347439614163
+      branch_7_21: 3515383969683409808
+      branch_7_22: 8600362162430951979
+      branch_7_23: 3614435245157667711
+      branch_7_24: -6051239068867669145
+      branch_7_25: 4877962278120047629
+      branch_7_26: 1906513257123017331
+      branch_7_27: -6837222335548479918
+      branch_7_28: 3586623671088655707
+      branch_7_29: 1490359367331726989
+      branch_7_3: 7586166243662993612
+      branch_7_30: 585643474143941959
+      branch_7_31: -5576068575080693780
+      branch_7_32: 414329941972818878
+      branch_7_33: 3303733622520173900
+      branch_7_34: 2320375668065080117
+      branch_7_35: -6286625809804123761
+      branch_7_36: -6590160247991423996
+      branch_7_37: -8356817209711764995
+      branch_7_38: 5965201843100419272
+      branch_7_39: 8472622898268185470
+      branch_7_4: -1035442847670548728
+      branch_7_40: 7903101920519538435
+      branch_7_41: -4553346504267857141
+      branch_7_42: 2012442489121472873
+      branch_7_43: -7459591095123993187
+      branch_7_44: 4734345342345803383
+      branch_7_45: -7552057220108323638
+      branch_7_46: 6463699266360709421
+      branch_7_47: 8245098833131314863
+      branch_7_48: -3353178559189350840
+      branch_7_49: -4837034917630368410
+      branch_7_5: 1340705639796862580
+      branch_7_50: 7675521695118197572
+      branch_7_51: -186005359283729750
+      branch_7_52: -8264372656074367419
+      branch_7_53: 3332100986893369913
+      branch_7_54: 6232138988132924127
+      branch_7_55: 1944745164762353652
+      branch_7_56: 8086972561696880155
+      branch_7_57: 865334824350758853
+      branch_7_58: 2214703278321426385
+      branch_7_59: -3575951287883147989
+      branch_7_6: 6715315853070159140
+      branch_7_60: 4590652831170880603
+      branch_7_61: -1788892444842415876
+      branch_7_62: 8704649946878252027
+      branch_7_63: 4838102761668307000
+      branch_7_64: 4284461877399360554
+      branch_7_65: -6924483774893091691
+      branch_7_66: 5937619433787066015
+      branch_7_67: -3767195039695523692
+      branch_7_68: 8119446616741257079
+      branch_7_69: -4354537232044668490
+      branch_7_7: 3722415029011612407
+      branch_7_70: 5569422226804734232
+      branch_7_71: 6126609252893447264
+      branch_7_72: -6540775103432551709
+      branch_7_8: 5775679952020295011
+      branch_7_9: 6387905226653104977
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
