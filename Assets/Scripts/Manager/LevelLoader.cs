@@ -26,7 +26,7 @@ public class LevelLoader : MonoBehaviour
     [SerializeField] private TMPro.TextMeshProUGUI levelText;
     [SerializeField] private TMPro.TextMeshProUGUI movesText;
     [SerializeField] private BoosterCutColumn cutBooster;
-    [SerializeField] private BoosterAddMove addMoveBooster;
+    
     [SerializeField] private NewBoosterPanel newBoosterPanel;
     [SerializeField] private LevelData[] levels;
     [SerializeField] private bool loadOnStart = true;
@@ -131,8 +131,7 @@ public class LevelLoader : MonoBehaviour
         completionSent = false;
 
         currentMoves = currentLevelData.moveLimit;
-        addMoveBooster.maxMoveCount = currentMoves;
-        addMoveBooster.ControllBooster(currentMoves);
+      
         if (levelText != null)
             levelText.text = $"Level {(CurrentLevelIndex > 0 ? CurrentLevelIndex : currentLevelData.levelNumber)}";
 
@@ -230,7 +229,7 @@ public class LevelLoader : MonoBehaviour
         currentMoves-=moveCount;
 
        
-        addMoveBooster.ControllBooster(currentMoves);
+       
 
         if (currentMoves<6)
         {
@@ -256,7 +255,7 @@ public class LevelLoader : MonoBehaviour
         currentMoves += moveCount;
         if (movesText != null)
             movesText.text = currentMoves.ToString();
-        addMoveBooster.ControllBooster(currentMoves);
+       
         if (currentMoves >= 6)
         {
             LeanTween.cancel(movesText.gameObject);

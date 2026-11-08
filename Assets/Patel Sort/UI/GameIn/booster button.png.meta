@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: cbd4d6273635811428505f5dd1118403
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1172432642548582230
+    second: booster button bg_0
+  - first:
+      213: 2904562033979894621
+    second: booster button bg_1
+  - first:
+      213: -3272279276319525330
+    second: booster button bg_2
+  - first:
+      213: 5851285741557375677
+    second: booster button bg_3
+  - first:
+      213: -9194517672742438377
+    second: booster button bg_4
+  - first:
+      213: 4149547672712392897
+    second: booster button bg_5
+  - first:
+      213: 8571786723206442825
+    second: booster button bg_6
+  - first:
+      213: -6416170999437509396
+    second: booster button bg_7
+  - first:
+      213: -6765365328606032953
+    second: booster button bg_8
+  - first:
+      213: -1823038466633568071
+    second: booster button bg_9
+  - first:
+      213: 4325549823286986782
+    second: booster button bg_10
+  - first:
+      213: 8709795376281005072
+    second: booster button bg_11
+  - first:
+      213: 4533643326747288222
+    second: booster button bg_12
+  - first:
+      213: -1636369753019425426
+    second: booster button bg_13
+  - first:
+      213: -6668642045651957812
+    second: booster button bg_14
+  - first:
+      213: 5329329433346859289
+    second: booster button bg_15
+  - first:
+      213: -4447161937190201832
+    second: booster button bg_16
+  - first:
+      213: -3314947431473395868
+    second: booster button bg_17
+  - first:
+      213: -3266325110389287511
+    second: booster button bg_18
+  - first:
+      213: -902092443205310358
+    second: booster button bg_19
+  - first:
+      213: 7123777994815165034
+    second: booster button bg_20
+  - first:
+      213: 7876682494200219014
+    second: booster button bg_21
+  - first:
+      213: -8246111057965681708
+    second: booster button bg_22
+  - first:
+      213: -6630267492174014223
+    second: booster button bg_23
+  - first:
+      213: -2290378717246347563
+    second: booster button bg_24
+  - first:
+      213: -5106430682440524085
+    second: booster button bg_25
+  - first:
+      213: 2619691560707329267
+    second: booster button bg_26
+  - first:
+      213: -2438536089068008134
+    second: booster button bg_27
+  - first:
+      213: 9085503830194744824
+    second: booster button bg_28
+  - first:
+      213: 1171130541648607605
+    second: booster button bg_29
+  - first:
+      213: -3507347031666752850
+    second: booster button bg_30
+  - first:
+      213: 4252296412863750757
+    second: booster button bg_31
+  - first:
+      213: 3153535802961911138
+    second: booster button bg_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: booster button bg_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 37
+        width: 1145
+        height: 1069
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6574e2ec641554010800000000000000
+      internalID: 1172432642548582230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 640
+        width: 170
+        height: 504
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b2577e7c31f4820800000000000000
+      internalID: 2904562033979894621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_2
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1092
+        width: 354
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e263a11e5578692d0800000000000000
+      internalID: -3272279276319525330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_3
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1084
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2e5d86161f33150800000000000000
+      internalID: 5851285741557375677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_4
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 1084
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ab22b24e2866080800000000000000
+      internalID: -9194517672742438377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_5
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 1060
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c032928f97269930800000000000000
+      internalID: 4149547672712392897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_6
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 1053
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f21270c9a15f670800000000000000
+      internalID: 8571786723206442825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_7
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1050
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec3d58687e25f6a0800000000000000
+      internalID: -6416170999437509396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_8
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1028
+        width: 45
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb81bcf3189c12a0800000000000000
+      internalID: -6765365328606032953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_9
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 1034
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0fe686c2443b6e0800000000000000
+      internalID: -1823038466633568071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_10
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 891
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18464385a0770c30800000000000000
+      internalID: 4325549823286986782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_11
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 931
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ca19d8fb86fd870800000000000000
+      internalID: 8709795376281005072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_12
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 887
+        width: 83
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92a71dd59cbaee30800000000000000
+      internalID: 4533643326747288222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_13
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 294
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d551621627a49e0800000000000000
+      internalID: -1636369753019425426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_14
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 288
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc74ea634693473a0800000000000000
+      internalID: -6668642045651957812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_15
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 266
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9116ca532e495f940800000000000000
+      internalID: 5329329433346859289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_16
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 192
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816d32bb7c18842c0800000000000000
+      internalID: -4447161937190201832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_17
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 192
+        width: 53
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4674fe9dfd0fef1d0800000000000000
+      internalID: -3314947431473395868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_18
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 103
+        width: 158
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5de4a2e9eaba2d0800000000000000
+      internalID: -3266325110389287511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_19
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 134
+        width: 68
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68ee20d3bf1b73f0800000000000000
+      internalID: -902092443205310358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_20
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 65
+        width: 103
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62d3b7c75ebcd260800000000000000
+      internalID: 7123777994815165034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_21
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 115
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 685875bfef89f4d60800000000000000
+      internalID: 7876682494200219014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_22
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 142
+        width: 54
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3f88bbeadef8d80800000000000000
+      internalID: -8246111057965681708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_23
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 87
+        width: 98
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8d52338de8cf3a0800000000000000
+      internalID: -6630267492174014223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_24
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 122
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6aa6d01b0f630e0800000000000000
+      internalID: -2290378717246347563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_25
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 136
+        width: 61
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce1afe69505229b0800000000000000
+      internalID: -5106430682440524085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_26
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 125
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc8c0148930b5420800000000000000
+      internalID: 2619691560707329267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_27
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 67
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d812fc854982ed0800000000000000
+      internalID: -2438536089068008134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_28
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 69
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd6534b891361e70800000000000000
+      internalID: 9085503830194744824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_29
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 63
+        width: 17
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5797390d501b04010800000000000000
+      internalID: 1171130541648607605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_30
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 81
+        width: 45
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea28b791576635fc0800000000000000
+      internalID: -3507347031666752850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_31
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 109
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5626960de01330b30800000000000000
+      internalID: 4252296412863750757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: booster button bg_32
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 55
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d550aca1c93cb20800000000000000
+      internalID: 3153535802961911138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      booster button bg_0: 1172432642548582230
+      booster button bg_1: 2904562033979894621
+      booster button bg_10: 4325549823286986782
+      booster button bg_11: 8709795376281005072
+      booster button bg_12: 4533643326747288222
+      booster button bg_13: -1636369753019425426
+      booster button bg_14: -6668642045651957812
+      booster button bg_15: 5329329433346859289
+      booster button bg_16: -4447161937190201832
+      booster button bg_17: -3314947431473395868
+      booster button bg_18: -3266325110389287511
+      booster button bg_19: -902092443205310358
+      booster button bg_2: -3272279276319525330
+      booster button bg_20: 7123777994815165034
+      booster button bg_21: 7876682494200219014
+      booster button bg_22: -8246111057965681708
+      booster button bg_23: -6630267492174014223
+      booster button bg_24: -2290378717246347563
+      booster button bg_25: -5106430682440524085
+      booster button bg_26: 2619691560707329267
+      booster button bg_27: -2438536089068008134
+      booster button bg_28: 9085503830194744824
+      booster button bg_29: 1171130541648607605
+      booster button bg_3: 5851285741557375677
+      booster button bg_30: -3507347031666752850
+      booster button bg_31: 4252296412863750757
+      booster button bg_32: 3153535802961911138
+      booster button bg_4: -9194517672742438377
+      booster button bg_5: 4149547672712392897
+      booster button bg_6: 8571786723206442825
+      booster button bg_7: -6416170999437509396
+      booster button bg_8: -6765365328606032953
+      booster button bg_9: -1823038466633568071
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -31,7 +31,7 @@ public class PetalLevelLoader : MonoBehaviour
     [SerializeField] private TMPro.TextMeshProUGUI levelText;
     [SerializeField] private TMPro.TextMeshProUGUI movesText;
     [SerializeField] private BoosterCutColumn cutBooster;
-    [SerializeField] private BoosterAddMove addMoveBooster;
+    
     [SerializeField] private NewBoosterPanel newBoosterPanel;
     [SerializeField] private PetalLevelDataSO[] levels;
     [SerializeField] private bool loadOnStart = true;
@@ -129,8 +129,7 @@ public class PetalLevelLoader : MonoBehaviour
         completionSent = false;
 
 
-        addMoveBooster.maxMoveCount = currentMoves;
-        addMoveBooster.ControllBooster(currentMoves);
+       
         if (levelText != null)
             levelText.text = $"Level {(CurrentLevelIndex > 0 ? CurrentLevelIndex : currentLevelData.LevelNumber)}";
 
@@ -241,7 +240,7 @@ public class PetalLevelLoader : MonoBehaviour
         currentMoves -= moveCount;
 
 
-        addMoveBooster.ControllBooster(currentMoves);
+      
 
         if (currentMoves < 6)
         {
@@ -267,7 +266,7 @@ public class PetalLevelLoader : MonoBehaviour
         currentMoves += moveCount;
         if (movesText != null)
             movesText.text = currentMoves.ToString();
-        addMoveBooster.ControllBooster(currentMoves);
+      
         if (currentMoves >= 6)
         {
             LeanTween.cancel(movesText.gameObject);

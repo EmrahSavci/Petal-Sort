@@ -17,7 +17,9 @@ public class BoosterBackMove : BoosterBase,IBooster
       
         GetData();
 
-        buttonImage.sprite = closeSprite;
+        if (activeSprite != null) activeSprite.SetActive(false);
+        if (passiveSprite != null) passiveSprite.SetActive(true);
+        if (closeSprite != null) closeSprite.SetActive(true);
         isPurchased = false;
         if (boosterCountTextArea != null) boosterCountTextArea.SetActive(false);
         if (boosterMoneyarea != null) boosterMoneyarea.SetActive(false);
@@ -38,8 +40,10 @@ public class BoosterBackMove : BoosterBase,IBooster
         if (boosterOpenLevelIndex > GameData.LevelIndex) return;
         if (!isClickable)
         {
-            buttonImage.sprite = closeSprite;
-           isPurchased = false;
+            if (activeSprite != null) activeSprite.SetActive(false);
+            if (passiveSprite != null) passiveSprite.SetActive(true);
+            if (closeSprite != null) closeSprite.SetActive(true);
+            isPurchased = false;
             if (boosterCountTextArea != null) boosterCountTextArea.SetActive(false);
             if (boosterMoneyarea != null) boosterMoneyarea.SetActive(false);
             if (boosterOpenLevelArea != null) boosterOpenLevelArea.SetActive(false);
@@ -47,14 +51,18 @@ public class BoosterBackMove : BoosterBase,IBooster
             
         else if (boosterCount <= 0 || !isClickable)
         {
-            buttonImage.sprite = passiveSprite;
+            if (activeSprite != null) activeSprite.SetActive(false);
+            if (passiveSprite != null) passiveSprite.SetActive(true);
+            if (closeSprite != null) closeSprite.SetActive(false);
             isPurchased = true;
             if (boosterMoneyarea != null) boosterMoneyarea.SetActive(true);
         }
            
         else if (boosterCount >= 1 && isClickable)
         {
-            buttonImage.sprite = activeSprite;
+            if (activeSprite != null) activeSprite.SetActive(true);
+            if (passiveSprite != null) passiveSprite.SetActive(false);
+            if (closeSprite != null) closeSprite.SetActive(false);
             isPurchased = false;
             if (boosterCountTextArea != null) boosterCountTextArea.SetActive(true);
         }

@@ -1,0 +1,602 @@
+fileFormatVersion: 2
+guid: 245958ce7bfa7714eb80f7b197472a5a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4891354138983987932
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_0"
+  - first:
+      213: -4906800140897682205
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_1"
+  - first:
+      213: -7534653598566180258
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_2"
+  - first:
+      213: 4784666175415213653
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_3"
+  - first:
+      213: 6072212765208126465
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_4"
+  - first:
+      213: -3293541728841016572
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_5"
+  - first:
+      213: 363078813433590731
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_6"
+  - first:
+      213: 1166995483919757015
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_7"
+  - first:
+      213: -3662213537069603367
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_8"
+  - first:
+      213: -62877013119678721
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_9"
+  - first:
+      213: 8259652838485766707
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_10"
+  - first:
+      213: 601393472374689071
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_11"
+  - first:
+      213: 5276416910123149659
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_12"
+  - first:
+      213: 4911182943685724174
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_13"
+  - first:
+      213: -9102741034616276588
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_14"
+  - first:
+      213: -6939495051077801198
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_15"
+  - first:
+      213: 9022959739085555064
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_16"
+  - first:
+      213: 8389630328659820113
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_17"
+  - first:
+      213: -5236477723450210651
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_18"
+  - first:
+      213: 1561591004776922250
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_19"
+  - first:
+      213: 989492459928172467
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_20"
+  - first:
+      213: -4856656890535508222
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_21"
+  - first:
+      213: 6863682911032684164
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_22"
+  - first:
+      213: -3845212778072743393
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_23"
+  - first:
+      213: -2312830364320167763
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_24"
+  - first:
+      213: 2862056020216195177
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_25"
+  - first:
+      213: 8954066646626979656
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_26"
+  - first:
+      213: 4568326660822514415
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_27"
+  - first:
+      213: 2409131936280228799
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_28"
+  - first:
+      213: 2870771201450696492
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_29"
+  - first:
+      213: -3052569137145765680
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_30"
+  - first:
+      213: 2585129363678447942
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_31"
+  - first:
+      213: -3484168155853876604
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_32"
+  - first:
+      213: 4899893117802934530
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_33"
+  - first:
+      213: -4163371516527613532
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_34"
+  - first:
+      213: 3223922444910149407
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_35"
+  - first:
+      213: 4774930368299981578
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_36"
+  - first:
+      213: 8058527903470317019
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_37"
+  - first:
+      213: 5892841480165232989
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_38"
+  - first:
+      213: -9100620313507339470
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_39"
+  - first:
+      213: 7551637556981178789
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_40"
+  - first:
+      213: -2393049541661342748
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_41"
+  - first:
+      213: -3773997282148233921
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_42"
+  - first:
+      213: -1675090971438262488
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_43"
+  - first:
+      213: 6329917722153855807
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_44"
+  - first:
+      213: -6208829582183808677
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_45"
+  - first:
+      213: 636888648947802173
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_46"
+  - first:
+      213: -4800398009740959606
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_47"
+  - first:
+      213: 5415085873327571881
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_48"
+  - first:
+      213: -2253836705640442741
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_49"
+  - first:
+      213: 2940369804400951637
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_50"
+  - first:
+      213: 3727100974013790116
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_51"
+  - first:
+      213: 8373102322638441091
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_52"
+  - first:
+      213: -9052912414244597103
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_53"
+  - first:
+      213: -7610305983158627795
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_54"
+  - first:
+      213: 7354370301131987926
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_55"
+  - first:
+      213: -2076474424850958561
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_56"
+  - first:
+      213: 5448436144906819604
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_57"
+  - first:
+      213: -6239681256662020442
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_58"
+  - first:
+      213: 6765450417641556718
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_59"
+  - first:
+      213: 4151414767058918816
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_60"
+  - first:
+      213: 3676601245182353256
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_61"
+  - first:
+      213: -3503082041189687687
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_62"
+  - first:
+      213: -8598255672166406607
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_63"
+  - first:
+      213: 4921919249990700752
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_64"
+  - first:
+      213: 2323403950906946995
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_65"
+  - first:
+      213: 5357621710425479981
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_66"
+  - first:
+      213: 6069230307801533630
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_67"
+  - first:
+      213: -3054652578972090627
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_68"
+  - first:
+      213: -978673144114207558
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_69"
+  - first:
+      213: 4792962398590634973
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_70"
+  - first:
+      213: 2964046414227828681
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_71"
+  - first:
+      213: 4711208734194125349
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_72"
+  - first:
+      213: -4704848874926004664
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_73"
+  - first:
+      213: -1422613682384388246
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_74"
+  - first:
+      213: 2843701545430311197
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_75"
+  - first:
+      213: 5039013674082445547
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_76"
+  - first:
+      213: -7530654284015364598
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_77"
+  - first:
+      213: -7711757934814904188
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_78"
+  - first:
+      213: 3665252209749572678
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_79"
+  - first:
+      213: 3489918268771775735
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_80"
+  - first:
+      213: 6159513479210222229
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_81"
+  - first:
+      213: 2519710891606171531
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_82"
+  - first:
+      213: -5246702685745759709
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_83"
+  - first:
+      213: -6736078368556763696
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_84"
+  - first:
+      213: 6568699686947471627
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_85"
+  - first:
+      213: 6013717447315692167
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_86"
+  - first:
+      213: 7693087586712156946
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_87"
+  - first:
+      213: 3900003310158762218
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_88"
+  - first:
+      213: 5661556631797140335
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_89"
+  - first:
+      213: 2768800572479782746
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_90"
+  - first:
+      213: 8925948312866843616
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_91"
+  - first:
+      213: 6013122687836232751
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_92"
+  - first:
+      213: 7191218691827771511
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_93"
+  - first:
+      213: -2922639035585202894
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_94"
+  - first:
+      213: 6148706832711598419
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_95"
+  - first:
+      213: -396877752948930525
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_96"
+  - first:
+      213: -7932390865574680391
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_97"
+  - first:
+      213: -4450329605020435718
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_98"
+  - first:
+      213: 6163936895782201617
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_99"
+  - first:
+      213: 7983605475794632270
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_100"
+  - first:
+      213: 2505530442470531301
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_101"
+  - first:
+      213: -4774847667544501607
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_102"
+  - first:
+      213: 2966875499474964828
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_103"
+  - first:
+      213: 3241056819833137088
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_104"
+  - first:
+      213: 6354416165489704015
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_105"
+  - first:
+      213: -7775943697215937683
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_106"
+  - first:
+      213: -7709723700563486534
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_107"
+  - first:
+      213: -3916553253269622421
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_108"
+  - first:
+      213: -1307516268111241222
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_109"
+  - first:
+      213: -6846503380981403122
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_110"
+  - first:
+      213: 945225166688691651
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_111"
+  - first:
+      213: 7608977784635257028
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_112"
+  - first:
+      213: 7908601786113457860
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_113"
+  - first:
+      213: -3156702109773889512
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_114"
+  - first:
+      213: -4856415056154851128
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_115"
+  - first:
+      213: -5439713452041342275
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_116"
+  - first:
+      213: 3012871689129861078
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_117"
+  - first:
+      213: 2241557419292774078
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_118"
+  - first:
+      213: 2371892576927404940
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_119"
+  - first:
+      213: 1555918800117949575
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_120"
+  - first:
+      213: -372599580998559637
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_121"
+  - first:
+      213: 5019527807854369261
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_122"
+  - first:
+      213: 6152490264433552543
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_123"
+  - first:
+      213: 783821988968350149
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_124"
+  - first:
+      213: 7014257453988058967
+    second: "ChatGPT G\xF6rseli 8 Kas 2026 21_56_16-3_125"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Booster Passive_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d32532e6c6d153a43b0496c2a1970abb
+      internalID: -2017805504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster Passive_1
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d290de84f419dd4c83d05543283646d
+      internalID: 1721780318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster Passive_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c25fd56295f6f3c4aae3a7599f615668
+      internalID: 337246198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Booster Passive_3
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60f7e03a09af7c14dbc9d9b1a6994639
+      internalID: 979758677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 926d784966ed6ad42a9b53c1383fcae3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":2.0},"gridSpriteSize":{"x":1024.0,"y":1024.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Booster Passive_0: -2017805504
+      Booster Passive_1: 1721780318
+      Booster Passive_2: 337246198
+      Booster Passive_3: 979758677
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -45,7 +45,7 @@ public class BoosterBuyPanel : MonoBehaviour
         description.text = booster.purchaseDescription;
         price.text = booster.boosterBuyMoneyAmount.ToString();
         boosterBuyPrice = booster.boosterBuyMoneyAmount;
-        boosterIcon.sprite = booster.activeSprite;
+        boosterIcon.sprite = booster.boosterSprite;
         boosterIcon.preserveAspect = true;
         transform.SetAsLastSibling();
         gameObject.SetActive(true);

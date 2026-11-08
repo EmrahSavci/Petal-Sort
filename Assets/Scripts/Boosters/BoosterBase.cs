@@ -8,10 +8,12 @@ public class BoosterBase : MonoBehaviour
 
     public bool isClickableButton = false;
     public Button boosterButton;
-    public Image buttonImage;
-    public Sprite passiveSprite;
-    public Sprite activeSprite;
-    public Sprite closeSprite;
+    // public Image buttonImage;
+
+    public Sprite boosterSprite;
+    public GameObject passiveSprite;
+    public GameObject activeSprite;
+    public GameObject closeSprite;
     public TextMeshProUGUI boosterCountText;
 
     public GameObject boosterCountTextArea;
@@ -56,7 +58,9 @@ public class BoosterBase : MonoBehaviour
         if(boosterOpenLevelIndex>GameData.LevelIndex)
         {
             if (boosterOpenLevelText != null) boosterOpenLevelText.text = $"Lvl {boosterOpenLevelIndex}";
-            if (buttonImage != null) buttonImage.sprite = passiveSprite;
+            if(activeSprite != null) activeSprite.SetActive(false);
+            if (passiveSprite != null) passiveSprite.SetActive(true);
+            if(closeSprite != null) closeSprite.SetActive(true);
             if (boosterCountTextArea != null) boosterCountTextArea.SetActive(false);
             if (boosterMoneyarea != null) boosterMoneyarea.SetActive(false);
             if (boosterOpenLevelArea != null) boosterOpenLevelArea.SetActive(true);
@@ -67,7 +71,9 @@ public class BoosterBase : MonoBehaviour
         
         if (boosterCount <= 0)
         {
-            if (buttonImage != null) buttonImage.sprite = passiveSprite;
+            if (activeSprite != null) activeSprite.SetActive(false);
+            if (passiveSprite != null) passiveSprite.SetActive(true);
+            if (closeSprite != null) closeSprite.SetActive(false);
             if (boosterCountTextArea != null) boosterCountTextArea.SetActive(false);
             if (boosterMoneyarea != null) boosterMoneyarea.SetActive(true);
             if (boosterOpenLevelArea != null) boosterOpenLevelArea.SetActive(false);
@@ -77,7 +83,9 @@ public class BoosterBase : MonoBehaviour
             
         else
         {
-            if (buttonImage != null) buttonImage.sprite = activeSprite;
+            if (activeSprite != null) activeSprite.SetActive(true);
+            if (passiveSprite != null) passiveSprite.SetActive(false);
+            if (closeSprite != null) closeSprite.SetActive(false);
             if (boosterCountTextArea != null) boosterCountTextArea.SetActive(true);
             if (boosterMoneyarea != null) boosterMoneyarea.SetActive(false);
             if (boosterOpenLevelArea != null) boosterOpenLevelArea.SetActive(false);
@@ -87,7 +95,7 @@ public class BoosterBase : MonoBehaviour
          if(boosterOpenLevelIndex==GameData.LevelIndex && !isBoosterOpen)
         {
             isBoosterOpen = true;
-            LevelLoader.Instance.ShowNewBooster(activeSprite, purchaseTitle);
+            LevelLoader.Instance.ShowNewBooster(boosterSprite, purchaseTitle);
         }
             
     }
