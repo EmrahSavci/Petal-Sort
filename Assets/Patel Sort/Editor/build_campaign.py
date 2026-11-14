@@ -1,0 +1,387 @@
+"""Build deterministic campaign data and replay a booster-free witness for each level.
+
+Writes JSON only; Unity imports it into PetalLevelDataSO assets separately.
+Run with Python 3: build_campaign.py <output.json>
+"""
+import collections
+import copy
+import heapq
+import json
+import random
+import sys
+from pathlib import Path
+
+
+def same(row):
+    return len(row) == 4 and len(set(row)) == 1
+
+
+def reverse_block(colors, seed, empty_count, complexity):
+    """Undo legal pours from a sorted board; its reversed history is the solution."""
+    rng = random.Random(seed)
+    rows = [[c] * 4 for c in colors] + [[]]
+    key = lambda: tuple(tuple(r) for r in rows)
+    states, history, seen = [key()], [], {key(): 0}
+    best = None
+    for turn in range(8000):
+        options = []
+        for a, source in enumerate(rows):
+            if not source:
+                continue
+            color = source[-1]
+            run = 1
+            while run < len(source) and source[-run - 1] == color:
+                run += 1
+            # A forward pour must return onto the same color, or onto an empty row.
+            maximum = run if run == len(source) else run - 1
+            for b, target in enumerate(rows):
+                if a == b:
+                    continue
+                for count in range(1, min(maximum, 4 - len(target)) + 1):
+                    # The actual game pours the whole exposed run up to capacity.
+                    if target and target[-1] == color and len(source) != 4:
+                        continue
+                    # Completing a set retires a branch; never require it again later.
+                    if same(target + [color] * count):
+                        continue
+                    options.append((a, b, count))
+        if not options:
+            break
+        a, b, count = rng.choice(options)
+        rows[b].extend(rows[a][-count:])
+        del rows[a][-count:]
+        state = key()
+        # Remove reversible cycles so the witness avoids pointless repeated shuffling.
+        if state in seen:
+            at = seen[state]
+            for old in states[at + 1:]:
+                seen.pop(old, None)
+            states, history = states[:at + 1], history[:at]
+        else:
+            history.append((a, b, count))
+            seen[state] = len(history)
+            states.append(state)
+        shape = (sum(not r for r in rows) == empty_count
+                 and all(not r or len(r) >= 2 for r in rows)
+                 and not any(same(r) for r in rows))
+        if len(history) >= len(colors) and shape:
+            moves = [(b, a, n) for a, b, n in reversed(history)]
+            result = trace_visible(rows, moves)
+            if result is not None:
+                best = copy.deepcopy(rows), moves, result
+                if turn >= complexity * 3 and len(history) >= complexity:
+                    return best
+    if best is not None:
+        return best
+    raise ValueError("Could not build a reversible block")
+
+
+def trace_visible(start, moves):
+    """Track which initial flowers leave their branch before it is collected."""
+    rows = [[(color, (a, i)) for i, color in enumerate(r)] for a, r in enumerate(start)]
+    eligible, collected = set(), []
+    for a, b, expected in moves:
+        source, target = rows[a], rows[b]
+        if source is None or target is None or not source or len(target) == 4:
+            return None
+        color = source[-1][0]
+        if target and target[-1][0] != color:
+            return None
+        run = 1
+        while run < len(source) and source[-run - 1][0] == color:
+            run += 1
+        count = min(run, 4 - len(target))
+        if count != expected:
+            return None
+        flowers = source[-count:]
+        del source[-count:]
+        eligible.update(origin for _, origin in flowers if origin[0] == a)
+        target.extend(flowers)
+        if len(target) == 4 and len({f[0] for f in target}) == 1:
+            collected.append(color)
+            rows[b] = None
+    if any(r for r in rows):
+        return None
+    return eligible, collected
+
+
+def solve_mysteries(initial, limit=45000):
+    """Search actual mystery rules on small blocks, including retained gray flowers."""
+    def canonical(state):
+        return tuple(sorted((99,) if row is None else row for row in state))
+    def score(state):
+        gray = sum(value < 0 for row in state if row for value in row)
+        flowers = sum(len(row) for row in state if row)
+        runs = sum(sum(row[i] != row[i - 1] for i in range(1, len(row)))
+                   for row in state if row)
+        return gray * 1.7 + flowers * .9 + runs * .6
+    # A negative integer carries the true color of an unrevealed gray flower.
+    start = tuple(tuple(-(actual + 1) if visible == 10 else visible + 1
+                        for visible, actual in row) for row in initial)
+    nodes = [(start, 0, None, None, None)]
+    opened = [(score(start), 0, 0)]
+    best = {canonical(start): 0}
+    while opened and len(best) < limit:
+        _, cost, index = heapq.heappop(opened)
+        state = nodes[index][0]
+        if cost != best.get(canonical(state)):
+            continue
+        if not any(state):
+            moves, pots = [], []
+            while nodes[index][2] is not None:
+                _, _, parent, move, collected = nodes[index]
+                moves.append(move)
+                if collected is not None:
+                    pots.append(collected)
+                index = parent
+            return list(reversed(moves)), list(reversed(pots))
+        for a, source in enumerate(state):
+            if not source:
+                continue
+            color = source[-1]
+            run = 1
+            while run < len(source) and source[-run - 1] == color:
+                run += 1
+            for b, target in enumerate(state):
+                if a == b or target is None or len(target) == 4:
+                    continue
+                if target and target[-1] != color:
+                    continue
+                # Swapping a wholly visible group between empty rows changes nothing.
+                if not target and run == len(source):
+                    continue
+                count = min(run, 4 - len(target))
+                remaining = source[:-count]
+                if remaining and remaining[-1] < 0:
+                    remaining = remaining[:-1] + (-remaining[-1],)
+                arriving = target + (color,) * count
+                collected = color - 1 if same(arriving) else None
+                changed = list(state)
+                changed[a], changed[b] = remaining, None if collected is not None else arriving
+                changed = tuple(changed)
+                key = canonical(changed)
+                if cost + 1 >= best.get(key, 10**9):
+                    continue
+                best[key] = cost + 1
+                nodes.append((changed, cost + 1, index, (a, b, count), collected))
+                heapq.heappush(opened, (cost + 1 + score(changed), cost + 1, len(nodes) - 1))
+    raise ValueError("Mystery layout exceeded the search budget")
+
+
+def difficulty(level):
+    """Milestones introduce mechanics before increasing their frequency."""
+    # İlk bölümlerde de kısmen dolu dallar ve yoğun gri renklerle alan yönetimi öğretilir.
+    early_brush = {5: 1, 7: 1, 10: 2, 12: 1, 14: 2, 16: 1, 18: 2, 20: 2}
+    early_empty = level in {1, 4, 6, 9, 12, 15}
+    if level <= 4:
+        return [3, 2], 4, .72, 0, early_empty
+    if level <= 10:
+        return [3, 3], 5, .78, early_brush.get(level, 0), early_empty
+    if level <= 15:
+        return [4, 3], 5, .84, early_brush.get(level, 0), early_empty
+    if level <= 25:
+        # 21–25 de bu sırayı sürdürür; önceki kolay düzene ani dönüş yapılmaz.
+        return [4, 4], 6, .90, early_brush.get(level, 1 if level % 2 else 2), False
+    if level <= 40:
+        return [4, 3 + (level >= 34)], 5 + (level >= 36), .45, 1 if level < 34 else 2, True
+    if level <= 60:
+        return [4 + (level >= 56), 3, 3], 6 + (level >= 51), .60, 2, level < 51
+    if level <= 80:
+        return [4, 4, 3, 3 + (level >= 76)], 7 + (level >= 71), .78, 3, False
+    return [4, 4, 4, 4], 9, .94, 3 if level < 91 else 4, False
+
+
+def build(level, attempt):
+    rng = random.Random(20261111 + level * 7919 + attempt * 104729)
+    sizes, color_count, gray_rate, brush_count, has_empty = difficulty(level)
+    palette = list(range(9))
+    rng.shuffle(palette)
+    palette = palette[:color_count]
+    gate_color = palette[0]
+    rows, raw_moves, queue, hidden, block_ids = [], [], [], set(), []
+    block_collection_counts = []
+    for block, size in enumerate(sizes):
+        # Later blocks reuse a gate color; all other colors rotate across the palette.
+        rest = [c for c in palette if c != gate_color]
+        rng.shuffle(rest)
+        colors = [gate_color] + [rest[(block * 2 + i) % len(rest)] for i in range(size - 1)]
+        if level >= 81 and block == 0:
+            colors[-1] = gate_color
+        offset = len(rows)
+        initial, moves, (can_hide, pots) = reverse_block(
+            colors, rng.randrange(2**31), int(has_empty and block == 0),
+            5 + size * 2 + min(12, level // 8))
+        rows.extend(initial)
+        # Hide any covered slot, then independently solve its actual reveal mechanics.
+        candidates = [(a, i) for a, row in enumerate(initial) for i in range(len(row) - 1)]
+        rng.shuffle(candidates)
+        block_hidden = set(candidates[:round(len(candidates) * gray_rate)])
+        # Erken bölümlerde de üç gri ve bir açık çiçekli tam dallar bulunabilir.
+        if (3 <= level <= 25 or level >= 45) and block == 0:
+            full = [a for a, row in enumerate(initial) if len(row) == 4]
+            if not full:
+                raise ValueError("Need one full three-gray branch")
+            triple = rng.choice(full)
+            block_hidden.update((triple, i) for i in range(3))
+        if block_hidden:
+            mystery_rows = [[(10 if (a, i) in block_hidden else c, c)
+                             for i, c in enumerate(row)] for a, row in enumerate(initial)]
+            moves, pots = solve_mysteries(mystery_rows)
+        raw_moves.extend((a + offset, b + offset, n) for a, b, n in moves)
+        hidden.update((a + offset, i) for a, i in block_hidden)
+        block_ids.extend([block] * len(initial))
+        block_collection_counts.append(collections.Counter(queue))
+        queue.extend(pots)
+
+    # Brush dependencies are taken from already collected pots, never from locked rows.
+    brush_rows = [a for a, block in enumerate(block_ids) if block > 0 and rows[a]]
+    rng.shuffle(brush_rows)
+    brush_rows.sort(key=lambda a: block_ids[a], reverse=level >= 61)
+    brush = {}
+    for index, a in enumerate(brush_rows[:brush_count]):
+        block = block_ids[a]
+        available = block_collection_counts[block]
+        # Mix target colors and thresholds so several brushes need not open together.
+        alternatives = [c for c, count in available.items() if c != gate_color and count]
+        goal_color = alternatives[(level + index) % len(alternatives)] if index % 3 == 2 and alternatives else gate_color
+        maximum = available[goal_color]
+        threshold = min(maximum, 1 + (level >= 41) + (level >= 76))
+        if index > 0:
+            threshold = 1 + (level + index) % threshold
+        assert threshold > 0
+        brush[a] = [goal_color] * threshold
+
+    # Shuffle branch positions so independent dependencies are interleaved left and right.
+    order = list(range(len(rows)))
+    rng.shuffle(order)
+    old_to_new = {old: new for new, old in enumerate(order)}
+    level_rows = []
+    for old in order:
+        actual = rows[old]
+        level_rows.append({
+            "isEmptyColumn": not actual,
+            "BrushData": {"isHaveBrush": old in brush, "brushOpenColors": brush.get(old, [])},
+            "hiddenFlowerTargetColor": 0,
+            "hiddenFlowerColorsBottomToTop": actual,
+            "flowersLeftToRight": [10 if (old, i) in hidden else c for i, c in enumerate(actual)]})
+    # Her erken levelde hem iki hem üç çiçekli dal bulunur; yalnız tam dallar üretilmez.
+    if level <= 25:
+        lengths = {len(row["flowersLeftToRight"]) for row in level_rows}
+        assert 2 in lengths and 3 in lengths, "Early levels need both partial branch sizes"
+    level_data = {"LevelNumber": level, "ColumnCount": len(rows), "potColors": queue,
+                  "LevelData": level_rows}
+    plan = [(old_to_new[a], old_to_new[b], n) for a, b, n in raw_moves]
+    solution = replay(level_data, plan)
+    return {"data": level_data, "solution": solution,
+            "stats": {"level": level, "branches": len(rows), "pots": len(queue),
+                      "flowers": sum(map(len, rows)), "colors": len(set(queue)),
+                      "gray": len(hidden), "brush": len(brush),
+                      "empty": sum(not r for r in rows), "moves": len(solution)}}
+
+
+def replay(data, plan):
+    """Replay actual max-run pours, mystery reveals, two pots, and brush thresholds."""
+    rows = [list(zip(row["flowersLeftToRight"], row["hiddenFlowerColorsBottomToTop"]))
+            for row in data["LevelData"]]
+    goals = [row["BrushData"]["brushOpenColors"] for row in data["LevelData"]]
+    counts = collections.Counter()
+    queue = collections.deque(data["potColors"])
+    active = [queue.popleft() for _ in range(min(2, len(queue)))]
+    actual_counts = collections.Counter(c for row in rows for _, c in row)
+    assert actual_counts == collections.Counter({c: n * 4 for c, n in collections.Counter(data["potColors"]).items()})
+    assert all(not r or r[-1][0] != 10 for r in rows)
+    def unlocked(index):
+        goal = goals[index]
+        return not goal or sum(counts[c] for c in set(goal)) >= len(goal)
+    solution = []
+    for a, b, expected in plan:
+        remaining = expected
+        # Gray flowers split a formerly contiguous run; repeat legal taps as they reveal.
+        while remaining:
+            assert rows[a] is not None and rows[b] is not None
+            assert unlocked(a) and unlocked(b), "Brush dependency blocks solution"
+            source, target = rows[a], rows[b]
+            color = source[-1][0]
+            assert color != 10 and (not target or target[-1][0] == color)
+            run = 1
+            while run < len(source) and source[-run - 1][0] == color:
+                run += 1
+            count = min(run, 4 - len(target))
+            assert 0 < count <= remaining
+            target.extend(source[-count:])
+            del source[-count:]
+            if source and source[-1][0] == 10:
+                source[-1] = (source[-1][1], source[-1][1])
+            remaining -= count
+            solution.append({"from": a, "to": b, "count": count})
+            if len(target) == 4 and len({f[0] for f in target}) == 1:
+                assert color in active, "Solution needs a pot which is not visible"
+                index = active.index(color)
+                active.pop(index)
+                if queue:
+                    active.insert(index, queue.popleft())
+                counts[color] += 1
+                rows[b] = None
+    assert not any(rows) and not queue and not active, "Incomplete solution"
+    return solution
+
+
+def main(path):
+    levels = []
+    signatures = set()
+    for number in range(1, 101):
+        for attempt in range(200):
+            try:
+                level = build(number, attempt)
+                signature = json.dumps(level["data"]["LevelData"], sort_keys=True)
+                if signature in signatures:
+                    continue
+                signatures.add(signature)
+                levels.append(level)
+                print(json.dumps(level["stats"]), flush=True)
+                break
+            except (ValueError, AssertionError, IndexError):
+                continue
+        else:
+            raise RuntimeError("Failed to construct level " + str(number))
+    with open(path, "w", encoding="utf-8") as stream:
+        json.dump({"version": 1, "levels": levels}, stream, indent=2)
+    write_guide(levels, Path(path).with_name("CampaignGuide.md"))
+    print("PASS: 100 unique levels and 100 complete booster-free solutions.")
+
+
+def write_guide(levels, path):
+    """Keep the design milestones and verification scope alongside the level assets."""
+    lines = ["# Petal Sort: 100 Level Kampanyası", "",
+             "Her saksı için aynı renkten tam dört çiçek vardır. Gri çiçeklerin gerçek renkleri de toplama dahildir.",
+             "Her dal en fazla dört çiçek taşır. Gri çiçeklerin üzerinde en az bir görünür çiçek vardır.", "",
+             "- 1–4: 7 dal, yoğun gri çiçekler; bazı levellarda boş dal yok.",
+             "- 5–10: 8 dal; 5, 7 ve 10. levellarda bir veya iki brush.",
+             "- 11–15: 9 dal; 12 ve 14. levellarda brush, azalan boş dal kullanımı.",
+             "- 16–25: 10 dal, yoğun gri renkler ve hiç tam boş dal yok; 16, 18 ve 20 dahil seçili levellarda brush.",
+             "- İlk 25 levelin her birinde hem iki hem üç çiçekli dallar vardır; 3–25 arasında en az bir tam dal üç gri ve bir açık çiçek taşır.",
+             "- 26–40: 9–10 dal; bir veya iki brush, önce ulaşılabilen saksılardan açılır.",
+             "- 41–50: 13 dal; daha çok gri ve iki brush.",
+             "- 51–60: 13–14 dal; tam boş dal yok, 2–3 çiçekli dallar çalışma alanıdır.",
+             "- 61–80: 18–19 dal; üç brush ve yoğun gizli renkler.",
+             "- 81–100: 20 dal, 16 saksı, 64 çiçek; son on levelde dört brush.",
+             "- 45 ve sonrasında en az bir dört çiçekli dalda üç gri çiçek bulunur.", "",
+             "## Çözüm doğrulaması", "",
+             "CampaignSolutions.json her levelin başlangıcını ve boostersız çözümünü içerir. from/to sıfır tabanlı dal indeksleridir; count taşınan çiçek sayısıdır.",
+             "Çözüm, kapasiteye kadar otomatik grup taşıma, açık uçtaki grinin açılması, iki aktif saksı, dalın toplandıktan sonra kaldırılması ve brush koşullarını denetler.",
+             "Brush gereksinimleri renk başına tamamlanan dörtlü/saksı sayısıdır; aynı rengin listede tekrarı hedef sayıyı artırır.",
+             "Tablodaki hamle sayısı doğrulanmış yolun uzunluğudur; en kısa çözüm iddiası değildir. Elle asset düzenlenirse kayıtlı çözüm yeniden doğrulanmalıdır.", "",
+             "GameScene içindeki PetalLevelLoader listesi Level_1–Level_100 sırasındadır; test level zorlaması kapalıdır. Tutorial ayrı PetalTutorial.asset olarak kalır.",
+             "Eski kullanıcı örneği Reference/OriginalLevel_1.asset içinde korunmuştur.", "",
+             "## Level tablosu", "",
+             "| Level | Dal | Saksı | Renk | Gri | Brush | Boş dal | Çözüm hamlesi |",
+             "|---:|---:|---:|---:|---:|---:|---:|---:|"]
+    for item in levels:
+        s = item["stats"]
+        lines.append("| " + " | ".join(str(s[k]) for k in
+                     ("level", "branches", "pots", "colors", "gray", "brush", "empty", "moves")) + " |")
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])

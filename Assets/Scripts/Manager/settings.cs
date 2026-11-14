@@ -48,7 +48,7 @@ public class settings : MonoBehaviour
         sound.toggle.onValueChanged.AddListener(SetSound);
         music.toggle.onValueChanged.AddListener(SetMusic);
         vibration.toggle.onValueChanged.AddListener(SetVibration);
-        closeButton.onClick.AddListener(Close);
+       // closeButton.onClick.AddListener(Close);
         homeButton.onClick.AddListener(Home);
         restartButton.onClick.AddListener(Restart);
     }
@@ -60,7 +60,7 @@ public class settings : MonoBehaviour
         sound.toggle.onValueChanged.RemoveListener(SetSound);
         music.toggle.onValueChanged.RemoveListener(SetMusic);
         vibration.toggle.onValueChanged.RemoveListener(SetVibration);
-        closeButton.onClick.RemoveListener(Close);
+       // closeButton.onClick.RemoveListener(Close);
         homeButton.onClick.RemoveListener(Home);
         restartButton.onClick.RemoveListener(Restart);
     }
@@ -75,10 +75,10 @@ public class settings : MonoBehaviour
     public void Open()
     {
         LoadSettings();
-        transform.SetAsLastSibling();
-        panelGroup.alpha = 1;
-        panelGroup.interactable = true;
-        panelGroup.blocksRaycasts = true;
+        //transform.SetAsLastSibling();
+        //panelGroup.alpha = 1;
+        //panelGroup.interactable = true;
+        //panelGroup.blocksRaycasts = true;
         
        
         homeButton.gameObject.SetActive(LevelFlow.startingLevel);

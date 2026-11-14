@@ -1,0 +1,468 @@
+fileFormatVersion: 2
+guid: 80e436a79cabd2943a1566b9e31b4fcd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8748099145237142368
+    second: Petal_Sort_Selected_Beyaz_3x4_0
+  - first:
+      213: -1639751002532511422
+    second: Petal_Sort_Selected_Beyaz_3x4_1
+  - first:
+      213: -2102744954053292972
+    second: Petal_Sort_Selected_Beyaz_3x4_2
+  - first:
+      213: 7975922147745100293
+    second: Petal_Sort_Selected_Beyaz_3x4_3
+  - first:
+      213: -5599264369179779282
+    second: Petal_Sort_Selected_Beyaz_3x4_4
+  - first:
+      213: -8246125538853572988
+    second: Petal_Sort_Selected_Beyaz_3x4_5
+  - first:
+      213: -8962054343804283579
+    second: Petal_Sort_Selected_Beyaz_3x4_6
+  - first:
+      213: 2765744005381377463
+    second: Petal_Sort_Selected_Beyaz_3x4_7
+  - first:
+      213: 3280475686149359091
+    second: Petal_Sort_Selected_Beyaz_3x4_8
+  - first:
+      213: -4751617767210485631
+    second: Petal_Sort_Selected_Beyaz_3x4_9
+  - first:
+      213: -741358224208937248
+    second: Petal_Sort_Selected_Beyaz_3x4_10
+  - first:
+      213: -4249987602537004035
+    second: Petal_Sort_Selected_Beyaz_3x4_11
+  - first:
+      213: 4835549438026291863
+    second: Petal_Sort_Selected_Beyaz_3x4_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Beyaz_3x4_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1086
+        height: 1448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a4ed344d22889680800000000000000
+      internalID: -8748099145237142368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Beyaz_3x4_1
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 1109
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24185f5a62f6e39e0800000000000000
+      internalID: -1639751002532511422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Beyaz_3x4_2
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 1081
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c8868ea9c81d2e0800000000000000
+      internalID: -2102744954053292972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Beyaz_3x4_3
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1044
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50274846fea20be60800000000000000
+      internalID: 7975922147745100293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Beyaz_3x4_4
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 1044
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f998fe8ba6b42b0800000000000000
+      internalID: -5599264369179779282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Beyaz_3x4_5
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 844
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e2b532380ef8d80800000000000000
+      internalID: -8246125538853572988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Beyaz_3x4_6
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 850
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5459ccbae0360a380800000000000000
+      internalID: -8962054343804283579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Beyaz_3x4_7
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 823
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd4c64f485e16620800000000000000
+      internalID: 2765744005381377463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Beyaz_3x4_8
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 691
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f50d3f7147968d20800000000000000
+      internalID: 3280475686149359091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Beyaz_3x4_9
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 558
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188fbfcd0dcde0eb0800000000000000
+      internalID: -4751617767210485631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Beyaz_3x4_10
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 403
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee36ba7f9a26b5f0800000000000000
+      internalID: -741358224208937248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Beyaz_3x4_11
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 173
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df3c7fafac20505c0800000000000000
+      internalID: -4249987602537004035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Beyaz_3x4_12
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 168
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a956318925b1340800000000000000
+      internalID: 4835549438026291863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Petal_Sort_Selected_Beyaz_3x4_0: -8748099145237142368
+      Petal_Sort_Selected_Beyaz_3x4_1: -1639751002532511422
+      Petal_Sort_Selected_Beyaz_3x4_10: -741358224208937248
+      Petal_Sort_Selected_Beyaz_3x4_11: -4249987602537004035
+      Petal_Sort_Selected_Beyaz_3x4_12: 4835549438026291863
+      Petal_Sort_Selected_Beyaz_3x4_2: -2102744954053292972
+      Petal_Sort_Selected_Beyaz_3x4_3: 7975922147745100293
+      Petal_Sort_Selected_Beyaz_3x4_4: -5599264369179779282
+      Petal_Sort_Selected_Beyaz_3x4_5: -8246125538853572988
+      Petal_Sort_Selected_Beyaz_3x4_6: -8962054343804283579
+      Petal_Sort_Selected_Beyaz_3x4_7: 2765744005381377463
+      Petal_Sort_Selected_Beyaz_3x4_8: 3280475686149359091
+      Petal_Sort_Selected_Beyaz_3x4_9: -4751617767210485631
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -8,7 +8,7 @@ using UnityEngine.UI;
 
 public class LevelFlow : MonoBehaviour
 {
-    [SerializeField] private LevelLoader loader;
+    [SerializeField] private PetalLevelLoader loader;
     [SerializeField] private FirstGameTutorial firstGameTutorial;
     [SerializeField] private GameObject mainMenu;
     [SerializeField] private GameObject gameIn;
@@ -131,7 +131,7 @@ public class LevelFlow : MonoBehaviour
         foreach (var p in confettiRoot.GetComponentsInChildren<ParticleSystem>(true))
             p.Stop(false, ParticleSystemStopBehavior.StopEmittingAndClear);
         confettiRoot.SetActive(false);
-        if (settingsPanel != null) settingsPanel.Close();
+        if (settingsPanel != null) settingsPanel.gameObject.SetActive(false);
         if (boosterPanel != null) boosterPanel.Close();
     }
     public void ShowMenu()
@@ -150,7 +150,7 @@ public class LevelFlow : MonoBehaviour
         levelInfoArea.SetActive(false);
         foreach (var old in legacyMenu) if(old != null) old.SetActive(false);
         mainMenu.SetActive(true);
-        topPanel.SetActive(true);
+        
         RefreshMenu();
     }
     public async void PlaySavedLevel()
@@ -175,6 +175,7 @@ public class LevelFlow : MonoBehaviour
         
         RefreshRewardButton();
         bool tutorial = firstGameTutorial != null && firstGameTutorial.ShouldStart;
+        // İlk oyunda ayrı öğretici leveli açılır; bitmişse kayıtlı kampanya leveli yüklenir.
         if (tutorial) { running = true; firstGameTutorial.Begin(loader, this); }
         else running = loader.LoadLevel(GameData.LevelIndex);
         foreach(var booster in gameIn.GetComponentsInChildren<BoosterBase>(true)) booster.BoosterData();
@@ -204,27 +205,27 @@ public class LevelFlow : MonoBehaviour
             loadingPanel.blocksRaycasts = false;
             isLoading = true;
             levelInfoArea.SetActive(true);
-            topPanel.SetActive(true);
+            
         });
          
     }
     public async void OnLevelCompleted()
     {
         if (firstGameTutorial != null && firstGameTutorial.IsActive) return;
-        if (!running || completed) return;
+        if ( completed) return;
         completed = true;
         gameInput.interactable = false;
         gameInput.blocksRaycasts = false;
         rewardClaim = new RewardClaim { amount = Mathf.Max(0, levelRewardCoins) };
         startingLevel = false;
         rewardText.text = rewardClaim.amount.ToString();
-        topPanel.SetActive(false);
+        
         celebration = StartCoroutine(Celebrate());
         YsoCorp.GameUtils.YCManager.instance.OnGameFinished(true);
     }
     private void OnLevelFailed()
     {
-        if (!running || completed) return;
+        if ( completed) return;
         completed = true;
         gameInput.interactable = false;
         gameInput.blocksRaycasts = false;
@@ -248,7 +249,7 @@ public class LevelFlow : MonoBehaviour
         bool adClosed = false;
         if (interstitialAds != null && interstitialAds.TryShow(() => adClosed = true))
             yield return new WaitUntil(() => adClosed);
-        if (!running || !completed) yield break;
+        if (!completed) yield break;
        // completePanel.transform.SetAsLastSibling();
         completePanel.SetActive(true);
         RefreshRewardButton();

@@ -1,0 +1,620 @@
+fileFormatVersion: 2
+guid: fed727abf1c61384680f3eebfbd65571
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7089103382774101911
+    second: Flower Type_3 Idle_0
+  - first:
+      213: 2827097365004078055
+    second: Flower Type_3 Idle_1
+  - first:
+      213: -471488365191755240
+    second: Flower Type_3 Idle_2
+  - first:
+      213: -496677924078772012
+    second: Flower Type_3 Idle_3
+  - first:
+      213: 6000053001153120739
+    second: Flower Type_3 Idle_4
+  - first:
+      213: -8159797411788495722
+    second: Flower Type_3 Idle_5
+  - first:
+      213: -8837630932443598932
+    second: Flower Type_3 Idle_6
+  - first:
+      213: 1848076044072879894
+    second: Flower Type_3 Idle_7
+  - first:
+      213: -9129495368223344439
+    second: Flower Type_3 Idle_8
+  - first:
+      213: -5150314484909108275
+    second: Flower Type_3 Idle_9
+  - first:
+      213: 8557821659082854125
+    second: Flower Type_3 Idle_10
+  - first:
+      213: 87155125034277683
+    second: Flower Type_3 Idle_11
+  - first:
+      213: 4672981950887345083
+    second: Flower Type_3 Idle_12
+  - first:
+      213: 6000898606326899411
+    second: Flower Type_3 Idle_13
+  - first:
+      213: -327363257238723594
+    second: Flower Type_3 Idle_14
+  - first:
+      213: -61706871602806628
+    second: Flower Type_3 Idle_15
+  - first:
+      213: 155418389938161512
+    second: Flower Type_3 Idle_16
+  - first:
+      213: 1254713577887717491
+    second: Flower Type_3 Idle_17
+  - first:
+      213: 3042115174919834862
+    second: Flower Type_3 Idle_18
+  - first:
+      213: 6948676235469802367
+    second: Flower Type_3 Idle_19
+  - first:
+      213: -1542967935286011582
+    second: Flower Type_3 Idle_20
+  - first:
+      213: 1797898334704623445
+    second: Flower Type_3 Idle_21
+  - first:
+      213: 1528393828086088203
+    second: Flower Type_3 Idle_22
+  - first:
+      213: -2728782207030533044
+    second: Flower Type_3 Idle_23
+  - first:
+      213: -5242018890757519110
+    second: Flower Type_3 Idle_24
+  - first:
+      213: -3026259184722823724
+    second: Flower Type_3 Idle_25
+  - first:
+      213: -1467227558175445801
+    second: Flower Type_3 Idle_26
+  - first:
+      213: 187918845285805155
+    second: Flower Type_3 Idle_27
+  - first:
+      213: -9093857374236523126
+    second: Flower Type_3 Idle_28
+  - first:
+      213: -6080985426756610942
+    second: Flower Type_3 Idle_29
+  - first:
+      213: 3432033934712446057
+    second: Flower Type_3 Idle_30
+  - first:
+      213: 8769040402185405252
+    second: Flower Type_3 Idle_31
+  - first:
+      213: -3401325925922638860
+    second: Flower Type_3 Idle_32
+  - first:
+      213: -1469209345747555603
+    second: Flower Type_3 Idle_33
+  - first:
+      213: -4498961976336701971
+    second: Flower Type_3 Idle_34
+  - first:
+      213: -5913882012496051825
+    second: Flower Type_3 Idle_35
+  - first:
+      213: -3502578313421704133
+    second: Flower Type_3 Idle_36
+  - first:
+      213: -2965208022499402754
+    second: Flower Type_3 Idle_37
+  - first:
+      213: -3980851675175398964
+    second: Flower Type_3 Idle_38
+  - first:
+      213: 577336405729594898
+    second: Flower Type_3 Idle_39
+  - first:
+      213: 8699982506476885306
+    second: Flower Type_3 Idle_40
+  - first:
+      213: -1290626110828251632
+    second: Flower Type_3 Idle_41
+  - first:
+      213: 8748963974247518879
+    second: Flower Type_3 Idle_42
+  - first:
+      213: 8111305688115639138
+    second: Flower Type_3 Idle_43
+  - first:
+      213: 803890431219744214
+    second: Flower Type_3 Idle_44
+  - first:
+      213: 781157292474645697
+    second: Flower Type_3 Idle_45
+  - first:
+      213: -2458602434630819096
+    second: Flower Type_3 Idle_46
+  - first:
+      213: 7549588040377236233
+    second: Flower Type_3 Idle_47
+  - first:
+      213: -4529091880212772510
+    second: Flower Type_3 Idle_48
+  - first:
+      213: 4442168207076444493
+    second: Flower Type_3 Idle_49
+  - first:
+      213: 6392877733055609189
+    second: Flower Type_3 Idle_50
+  - first:
+      213: 8320831873103738890
+    second: Flower Type_3 Idle_51
+  - first:
+      213: -4771289259373015598
+    second: Flower Type_3 Idle_52
+  - first:
+      213: 1963988406819929089
+    second: Flower Type_3 Idle_53
+  - first:
+      213: 5439436602414099074
+    second: Flower Type_3 Idle_54
+  - first:
+      213: -5401283740622719974
+    second: Flower Type_3 Idle_55
+  - first:
+      213: 147251814841981295
+    second: Flower Type_3 Idle_56
+  - first:
+      213: -5020102292152992915
+    second: Flower Type_3 Idle_57
+  - first:
+      213: 2617994065296438325
+    second: Flower Type_3 Idle_58
+  - first:
+      213: 7398444260518837690
+    second: Flower Type_3 Idle_59
+  - first:
+      213: -2819300810337734992
+    second: Flower Type_3 Idle_60
+  - first:
+      213: 5472448945331527793
+    second: Flower Type_3 Idle_61
+  - first:
+      213: -4261548863591381710
+    second: Flower Type_3 Idle_62
+  - first:
+      213: 7589131112773650347
+    second: Flower Type_3 Idle_63
+  - first:
+      213: 3483613048944975811
+    second: Flower Type_3 Idle_64
+  - first:
+      213: -6752572995027454660
+    second: Flower Type_3 Idle_65
+  - first:
+      213: 7870200170595294822
+    second: Flower Type_3 Idle_66
+  - first:
+      213: -8685138188122463564
+    second: Flower Type_3 Idle_67
+  - first:
+      213: -8184660354991884256
+    second: Flower Type_3 Idle_68
+  - first:
+      213: 639375014316441386
+    second: Flower Type_3 Idle_69
+  - first:
+      213: -5016576693330337861
+    second: Flower Type_3 Idle_70
+  - first:
+      213: -5732409731156519493
+    second: Flower Type_3 Idle_71
+  - first:
+      213: -1480067417515030461
+    second: Flower Type_3 Idle_72
+  - first:
+      213: 6608331494388540093
+    second: Flower Type_3 Idle_73
+  - first:
+      213: 5568647417261390009
+    second: Flower Type_3 Idle_74
+  - first:
+      213: -2825457970861437192
+    second: Flower Type_3 Idle_75
+  - first:
+      213: -3251749582865575150
+    second: Flower Type_3 Idle_76
+  - first:
+      213: -3893039535219683563
+    second: Flower Type_3 Idle_77
+  - first:
+      213: 3212774667712055953
+    second: Flower Type_3 Idle_78
+  - first:
+      213: -8765478841386441413
+    second: Flower Type_3 Idle_79
+  - first:
+      213: -5115316634069550153
+    second: Flower Type_3 Idle_80
+  - first:
+      213: -7944875056460906130
+    second: Flower Type_3 Idle_81
+  - first:
+      213: 3695407605708962156
+    second: Flower Type_3 Idle_82
+  - first:
+      213: -3891102486691943939
+    second: Flower Type_3 Idle_83
+  - first:
+      213: 1758729728706647346
+    second: Flower Type_3 Idle_84
+  - first:
+      213: 8285188408193076451
+    second: Flower Type_3 Idle_85
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Flower Type_3 Idle_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 627
+        width: 276
+        height: 349
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968cab578027e9d90800000000000000
+      internalID: -7089103382774101911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flower Type_3 Idle_1
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 628
+        width: 276
+        height: 349
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebc28a231edb3720800000000000000
+      internalID: 2827097365004078055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flower Type_3 Idle_2
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 627
+        width: 275
+        height: 349
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a040574dfe479f0800000000000000
+      internalID: -471488365191755240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flower Type_3 Idle_3
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 630
+        width: 276
+        height: 349
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0a18f3f027b19f0800000000000000
+      internalID: -496677924078772012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flower Type_3 Idle_4
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 626
+        width: 276
+        height: 349
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e98f373a68744350800000000000000
+      internalID: 6000053001153120739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flower Type_3 Idle_5
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 175
+        width: 274
+        height: 349
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694e1378c7392ce80800000000000000
+      internalID: -8159797411788495722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flower Type_3 Idle_6
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 175
+        width: 276
+        height: 349
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cafe1bf9d7d6a5580800000000000000
+      internalID: -8837630932443598932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flower Type_3 Idle_7
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 175
+        width: 276
+        height: 349
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6178fdcde5fa5a910800000000000000
+      internalID: 1848076044072879894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flower Type_3 Idle_8
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 175
+        width: 273
+        height: 349
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8397e25548d4180800000000000000
+      internalID: -9129495368223344439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flower Type_3 Idle_9
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 175
+        width: 276
+        height: 349
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3917573486688b0800000000000000
+      internalID: -5150314484909108275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c7087d5a2c5129343a41abcc30f773fc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":2.0},"gridSpriteSize":{"x":280.0,"y":561.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Flower Type_3 Idle_0: -7089103382774101911
+      Flower Type_3 Idle_1: 2827097365004078055
+      Flower Type_3 Idle_2: -471488365191755240
+      Flower Type_3 Idle_3: -496677924078772012
+      Flower Type_3 Idle_4: 6000053001153120739
+      Flower Type_3 Idle_5: -8159797411788495722
+      Flower Type_3 Idle_6: -8837630932443598932
+      Flower Type_3 Idle_7: 1848076044072879894
+      Flower Type_3 Idle_8: -9129495368223344439
+      Flower Type_3 Idle_9: -5150314484909108275
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

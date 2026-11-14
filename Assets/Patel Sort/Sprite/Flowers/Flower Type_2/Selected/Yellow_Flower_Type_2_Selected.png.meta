@@ -1,0 +1,468 @@
+fileFormatVersion: 2
+guid: c9df3b70bdecb9f48893c91c9b3e28ec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3864026404996791280
+    second: Petal_Sort_Selected_Sari_3x4_0
+  - first:
+      213: 4667314651511216987
+    second: Petal_Sort_Selected_Sari_3x4_1
+  - first:
+      213: 4418198035082510760
+    second: Petal_Sort_Selected_Sari_3x4_2
+  - first:
+      213: 2751510503004115745
+    second: Petal_Sort_Selected_Sari_3x4_3
+  - first:
+      213: -2145649108646486556
+    second: Petal_Sort_Selected_Sari_3x4_4
+  - first:
+      213: -6805784016949681161
+    second: Petal_Sort_Selected_Sari_3x4_5
+  - first:
+      213: 4057445376562118050
+    second: Petal_Sort_Selected_Sari_3x4_6
+  - first:
+      213: 1804014194583303798
+    second: Petal_Sort_Selected_Sari_3x4_7
+  - first:
+      213: -5811168267168215796
+    second: Petal_Sort_Selected_Sari_3x4_8
+  - first:
+      213: 4473828480845646370
+    second: Petal_Sort_Selected_Sari_3x4_9
+  - first:
+      213: -2035276680732622559
+    second: Petal_Sort_Selected_Sari_3x4_10
+  - first:
+      213: -2287032090185057011
+    second: Petal_Sort_Selected_Sari_3x4_11
+  - first:
+      213: -1897185864166481284
+    second: Petal_Sort_Selected_Sari_3x4_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Sari_3x4_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1086
+        height: 1448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb3098fa87cf9530800000000000000
+      internalID: 3864026404996791280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Sari_3x4_1
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 1109
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b5d4272f1a5c040800000000000000
+      internalID: 4667314651511216987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Sari_3x4_2
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 1081
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a10c6c44b7905d30800000000000000
+      internalID: 4418198035082510760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Sari_3x4_3
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1044
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123115f69345f2620800000000000000
+      internalID: 2751510503004115745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Sari_3x4_4
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 1044
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed1e7af08f1932e0800000000000000
+      internalID: -2145649108646486556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Sari_3x4_5
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 844
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3eea3ce7ffc81a0800000000000000
+      internalID: -6805784016949681161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Sari_3x4_6
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 850
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad398d9211fe4830800000000000000
+      internalID: 4057445376562118050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Sari_3x4_7
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 823
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67676e51a55290910800000000000000
+      internalID: 1804014194583303798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Sari_3x4_8
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 691
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d8a69ff359a5fa0800000000000000
+      internalID: -5811168267168215796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Sari_3x4_9
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 558
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a84dacc4b361e30800000000000000
+      internalID: 4473828480845646370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Sari_3x4_10
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 403
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121cb4964ae31c3e0800000000000000
+      internalID: -2035276680732622559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Sari_3x4_11
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 173
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0db9926e64d240e0800000000000000
+      internalID: -2287032090185057011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Sari_3x4_12
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 168
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72e67d1287dba5e0800000000000000
+      internalID: -1897185864166481284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Petal_Sort_Selected_Sari_3x4_0: 3864026404996791280
+      Petal_Sort_Selected_Sari_3x4_1: 4667314651511216987
+      Petal_Sort_Selected_Sari_3x4_10: -2035276680732622559
+      Petal_Sort_Selected_Sari_3x4_11: -2287032090185057011
+      Petal_Sort_Selected_Sari_3x4_12: -1897185864166481284
+      Petal_Sort_Selected_Sari_3x4_2: 4418198035082510760
+      Petal_Sort_Selected_Sari_3x4_3: 2751510503004115745
+      Petal_Sort_Selected_Sari_3x4_4: -2145649108646486556
+      Petal_Sort_Selected_Sari_3x4_5: -6805784016949681161
+      Petal_Sort_Selected_Sari_3x4_6: 4057445376562118050
+      Petal_Sort_Selected_Sari_3x4_7: 1804014194583303798
+      Petal_Sort_Selected_Sari_3x4_8: -5811168267168215796
+      Petal_Sort_Selected_Sari_3x4_9: 4473828480845646370
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

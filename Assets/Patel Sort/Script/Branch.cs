@@ -42,7 +42,7 @@ public class Branch : MonoBehaviour,IPointerClickHandler
     public bool IsSleep = false;
     public bool HideFlowersAfterComplete => hideFlowersAfterComplete;
     public bool isEmptyColumn = false;
-    public bool IsHaveBrush => brushOpenData != null && brushOpenData.isHaveBrush;
+    public bool IsHaveBrush => brushOpenData != null && brushOpenData.isHaveBrush && !brushOpened;
     [Header("Mix Animation")]
     [SerializeField] private float mixDuration = 0.55f;
     [SerializeField] private float mixCurveWidth = 180f;
@@ -62,6 +62,30 @@ public class Branch : MonoBehaviour,IPointerClickHandler
     [SerializeField] private Image brushOpenFlowerImage;
     [SerializeField] private TextMeshProUGUI brushOpenFlowerCountText;
     [SerializeField] private BranchBrushData brushOpenData;
+    private FlowerClickMoveController brushEventSource;
+    private bool brushOpened;
+
+    private void OnEnable() => SubscribeBrushEvent();
+    private void OnDisable() => UnsubscribeBrushEvent();
+    private void OnDestroy() => UnsubscribeBrushEvent();
+
+    private void SubscribeBrushEvent()
+    {
+        UnsubscribeBrushEvent();
+        if (!isActiveAndEnabled || !IsHaveBrush || brushOpenFlowerCount <= 0)
+            return;
+        brushEventSource = FlowerClickMoveController.Instance;
+        if (brushEventSource != null)
+            brushEventSource.OnBranchBrushOpen += SetBrushActive;
+    }
+
+    private void UnsubscribeBrushEvent()
+    {
+        // Use the original publisher even if the singleton has since changed.
+        if (!ReferenceEquals(brushEventSource, null))
+            brushEventSource.OnBranchBrushOpen -= SetBrushActive;
+        brushEventSource = null;
+    }
     public Vector3 MovePointWorldPosition
     {
         get
@@ -106,11 +130,11 @@ public class Branch : MonoBehaviour,IPointerClickHandler
     {
         ClearColumn();
         loadedFlowerDatabase = spriteDatabase;
-        brushOpenData = columnData.BrushData;
         gameObject.SetActive(true);
 
         if (columnData == null)
             return;
+        brushOpenData = columnData.BrushData;
 
        
 
@@ -148,30 +172,32 @@ public class Branch : MonoBehaviour,IPointerClickHandler
             isEmptyColumn = true;
             FlowerClickMoveController.Instance.isHaveEmptyColumn = true;
         }
-        if (brushOpenData.isHaveBrush)
+        if (IsHaveBrush)
         {
             brushParent.SetActive(true);
             brushOpenFlowerImage.sprite= brushOpenData.collectFlowerSprite;
 
             brushOpenFlowerCount = brushOpenData.flowerCollectionCount;
             brushOpenFlowerCountText.text ="X"+ brushOpenFlowerCount.ToString();
-            FlowerClickMoveController.Instance.OnBranchBrushOpen += SetBrushActive;
+            SubscribeBrushEvent();
         }
 
         Arrange(false);
     }
     public void SetBrushActive(FlowerColorId colorId)
     {
-        if (brushOpenData == null)
+        if (this == null || !isActiveAndEnabled || !IsHaveBrush || brushOpenFlowerCount <= 0)
             return;
         if(brushOpenData.brushOpenColors.Contains(colorId))
         {
-            brushParent.SetActive(true);
+           // brushParent.SetActive(true);
             brushOpenFlowerCount--;
             brushOpenFlowerCountText.text = "X" + brushOpenFlowerCount.ToString();
-
+            Debug.Log("Branch Name: " + gameObject.name + ", Flower Count: " + brushOpenFlowerCount);
             if (brushOpenFlowerCount <= 0)
             {
+                brushOpened = true;
+                UnsubscribeBrushEvent();
                 foreach (var leaf in brushLeaves)
                 {
                     leaf.Play();
@@ -180,14 +206,12 @@ public class Branch : MonoBehaviour,IPointerClickHandler
                 {
                   LeanTween.scale(brush, Vector3.zero, 0.5f).setEaseInBack().setOnComplete(() =>
                     {
-                        brush.SetActive(false);
+                        if (brush != null) brush.SetActive(false);
                     });
                 }
                 
                 brushOpenInfoArea.SetActive(false);
                 SoundManager.Instance.PlayBranchBrushSound();
-                brushOpenData.isHaveBrush = false;
-                FlowerClickMoveController.Instance.OnBranchBrushOpen -= SetBrushActive;
             }
            
         }
@@ -195,6 +219,9 @@ public class Branch : MonoBehaviour,IPointerClickHandler
     }
     public void ClearColumn()
     {
+        UnsubscribeBrushEvent();
+        brushOpened = false;
+        brushOpenFlowerCount = 0;
         Flowers.Clear();
 
         if (flowerContainer == null)
@@ -696,6 +723,7 @@ public class Branch : MonoBehaviour,IPointerClickHandler
         if (image != null && spriteDatabase != null)
         {
             topFlower.GetData(spriteDatabase.GetData(newColorId));
+            SoundManager.Instance.PlayGrayFlowerOpenSound();
             //image.sprite = spriteDatabase.GetData(newColorId).IdleSprite;
         }
 

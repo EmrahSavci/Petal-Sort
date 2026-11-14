@@ -1,21 +1,9 @@
-﻿public enum FlowerColorId
+public enum FlowerType
 {
-    Blue,
-    Pink,
-    Yellow,
-    Orange,
-    Red,
-    Purple,
-    Green,
-    Cyan,
-    White,
-    Black,
-
-    Gray,
-    Rainbow,
-    
-    Freeze = 14,
-    Empty = 13,
-    lavante = 12,
-
+    None,
+    Rose,
+    Tulip,
+    Daisy,
+    Sunflower,
+    Lily
 }

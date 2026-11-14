@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: 8c63faaef66b988478f8ab9fe5c84232
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2798846854487951463
+    second: Type_4 Sleep_0
+  - first:
+      213: 3710331143636045119
+    second: Type_4 Sleep_1
+  - first:
+      213: 4423446855076756389
+    second: Type_4 Sleep_2
+  - first:
+      213: 1753068550471387324
+    second: Type_4 Sleep_3
+  - first:
+      213: 8178811026132420796
+    second: Type_4 Sleep_4
+  - first:
+      213: 603416054092077480
+    second: Type_4 Sleep_5
+  - first:
+      213: -6913096707336546558
+    second: Type_4 Sleep_6
+  - first:
+      213: -5350867269769987160
+    second: Type_4 Sleep_7
+  - first:
+      213: -1916880923869534312
+    second: Type_4 Sleep_8
+  - first:
+      213: 486921703760309373
+    second: Type_4 Sleep_9
+  - first:
+      213: 7809650429691243423
+    second: Type_4 Sleep_10
+  - first:
+      213: -635379943290925286
+    second: Type_4 Sleep_11
+  - first:
+      213: -2124234997088229030
+    second: Type_4 Sleep_12
+  - first:
+      213: 3427154033759773991
+    second: Type_4 Sleep_13
+  - first:
+      213: 2326420444210771713
+    second: Type_4 Sleep_14
+  - first:
+      213: 380043890291075194
+    second: Type_4 Sleep_15
+  - first:
+      213: 6994997948117280504
+    second: Type_4 Sleep_16
+  - first:
+      213: 4135901736394399618
+    second: Type_4 Sleep_17
+  - first:
+      213: 381776386051236096
+    second: Type_4 Sleep_18
+  - first:
+      213: 2681888368000425268
+    second: Type_4 Sleep_19
+  - first:
+      213: 6720046088547544965
+    second: Type_4 Sleep_20
+  - first:
+      213: -8724019915942756481
+    second: Type_4 Sleep_21
+  - first:
+      213: -6940857253324122659
+    second: Type_4 Sleep_22
+  - first:
+      213: 5247291318233606535
+    second: Type_4 Sleep_23
+  - first:
+      213: -7450538134623491965
+    second: Type_4 Sleep_24
+  - first:
+      213: 8088188898686080722
+    second: Type_4 Sleep_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Type_4 Sleep_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1237
+        height: 1254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 997b6816d9f7829d0800000000000000
+      internalID: -2798846854487951463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_1
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1176
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3dce77548ebd7330800000000000000
+      internalID: 3710331143636045119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_2
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 1205
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ab3baf6a7d336d30800000000000000
+      internalID: 4423446855076756389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_3
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1187
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb881c9fe86245810800000000000000
+      internalID: 1753068550471387324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_4
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 1175
+        width: 86
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8cba98b49f08170800000000000000
+      internalID: 8178811026132420796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_5
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 1163
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a91de344b3cf5800800000000000000
+      internalID: 603416054092077480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_6
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1140
+        width: 56
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207584dfb2fbf00a0800000000000000
+      internalID: -6913096707336546558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_7
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 939
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab78197196edb5b0800000000000000
+      internalID: -5350867269769987160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_8
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 778
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897a800b4fed565e0800000000000000
+      internalID: -1916880923869534312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_9
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 753
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7caf02b5b4e1c600800000000000000
+      internalID: 486921703760309373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_10
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 722
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b29b140b3716c60800000000000000
+      internalID: 7809650429691243423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_11
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 571
+        width: 114
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f8cb6de4dae27f0800000000000000
+      internalID: -635379943290925286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_12
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 661
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a596a1b56833582e0800000000000000
+      internalID: -2124234997088229030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_13
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 527
+        width: 52
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7256cc49f62bf8f20800000000000000
+      internalID: 3427154033759773991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_14
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 375
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107b36f611b194020800000000000000
+      internalID: 2326420444210771713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_15
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 369
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a786bd797ef264500800000000000000
+      internalID: 380043890291075194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_16
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 192
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6ed1e9299331160800000000000000
+      internalID: 6994997948117280504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_17
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 186
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28f95bf57bca56930800000000000000
+      internalID: 4135901736394399618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_18
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 179
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0016732b9975c4500800000000000000
+      internalID: 381776386051236096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_19
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 168
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ddaede24bf73520800000000000000
+      internalID: 2681888368000425268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_20
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 128
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f212e2056624d50800000000000000
+      internalID: 6720046088547544965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_21
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 81
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f7cc8bb1e0ee680800000000000000
+      internalID: -8724019915942756481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_22
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 50
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd51ce23a1f1daf90800000000000000
+      internalID: -6940857253324122659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_23
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 35
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7892e4017af12d840800000000000000
+      internalID: 5247291318233606535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_24
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 55
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388e34c8a0f5a9890800000000000000
+      internalID: -7450538134623491965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Type_4 Sleep_25
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 25
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6117643f40f3070800000000000000
+      internalID: 8088188898686080722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Type_4 Sleep_0: -2798846854487951463
+      Type_4 Sleep_1: 3710331143636045119
+      Type_4 Sleep_10: 7809650429691243423
+      Type_4 Sleep_11: -635379943290925286
+      Type_4 Sleep_12: -2124234997088229030
+      Type_4 Sleep_13: 3427154033759773991
+      Type_4 Sleep_14: 2326420444210771713
+      Type_4 Sleep_15: 380043890291075194
+      Type_4 Sleep_16: 6994997948117280504
+      Type_4 Sleep_17: 4135901736394399618
+      Type_4 Sleep_18: 381776386051236096
+      Type_4 Sleep_19: 2681888368000425268
+      Type_4 Sleep_2: 4423446855076756389
+      Type_4 Sleep_20: 6720046088547544965
+      Type_4 Sleep_21: -8724019915942756481
+      Type_4 Sleep_22: -6940857253324122659
+      Type_4 Sleep_23: 5247291318233606535
+      Type_4 Sleep_24: -7450538134623491965
+      Type_4 Sleep_25: 8088188898686080722
+      Type_4 Sleep_3: 1753068550471387324
+      Type_4 Sleep_4: 8178811026132420796
+      Type_4 Sleep_5: 603416054092077480
+      Type_4 Sleep_6: -6913096707336546558
+      Type_4 Sleep_7: -5350867269769987160
+      Type_4 Sleep_8: -1916880923869534312
+      Type_4 Sleep_9: 486921703760309373
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

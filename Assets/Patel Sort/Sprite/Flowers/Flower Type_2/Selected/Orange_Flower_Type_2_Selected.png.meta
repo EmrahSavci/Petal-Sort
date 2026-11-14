@@ -1,0 +1,468 @@
+fileFormatVersion: 2
+guid: 69384217a0ea2304e99394f1765591fc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -435380155446674600
+    second: Petal_Sort_Selected_Turuncu_3x4_0
+  - first:
+      213: -7926274785727243410
+    second: Petal_Sort_Selected_Turuncu_3x4_1
+  - first:
+      213: 4102590147510072313
+    second: Petal_Sort_Selected_Turuncu_3x4_2
+  - first:
+      213: -2035943510760586442
+    second: Petal_Sort_Selected_Turuncu_3x4_3
+  - first:
+      213: 3652165427647920452
+    second: Petal_Sort_Selected_Turuncu_3x4_4
+  - first:
+      213: 760052003674165334
+    second: Petal_Sort_Selected_Turuncu_3x4_5
+  - first:
+      213: -3783139788254028932
+    second: Petal_Sort_Selected_Turuncu_3x4_6
+  - first:
+      213: 3966504681122480706
+    second: Petal_Sort_Selected_Turuncu_3x4_7
+  - first:
+      213: 5140812532017617736
+    second: Petal_Sort_Selected_Turuncu_3x4_8
+  - first:
+      213: -6663602162392482548
+    second: Petal_Sort_Selected_Turuncu_3x4_9
+  - first:
+      213: 8804077294024945242
+    second: Petal_Sort_Selected_Turuncu_3x4_10
+  - first:
+      213: -6746999103872056703
+    second: Petal_Sort_Selected_Turuncu_3x4_11
+  - first:
+      213: 715061015268165890
+    second: Petal_Sort_Selected_Turuncu_3x4_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Turuncu_3x4_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1086
+        height: 1448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85bb85c2e0835f9f0800000000000000
+      internalID: -435380155446674600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Turuncu_3x4_1
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 1109
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b979cd317300290800000000000000
+      internalID: -7926274785727243410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Turuncu_3x4_2
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 1081
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3fa51b0045fe830800000000000000
+      internalID: 4102590147510072313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Turuncu_3x4_3
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1044
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6338a52f920eeb3e0800000000000000
+      internalID: -2035943510760586442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Turuncu_3x4_4
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 1044
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449baef3b191fa230800000000000000
+      internalID: 3652165427647920452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Turuncu_3x4_5
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 844
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65092d9354f3c8a00800000000000000
+      internalID: 760052003674165334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Turuncu_3x4_6
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 850
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bd87118669f7bc0800000000000000
+      internalID: -3783139788254028932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Turuncu_3x4_7
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 823
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242ca36fdfadb0730800000000000000
+      internalID: 3966504681122480706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Turuncu_3x4_8
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 691
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b59cbb2c5d75740800000000000000
+      internalID: 5140812532017617736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Turuncu_3x4_9
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 558
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d321a73212683a0800000000000000
+      internalID: -6663602162392482548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Turuncu_3x4_10
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 403
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e607527ad5e2a70800000000000000
+      internalID: 8804077294024945242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Turuncu_3x4_11
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 173
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182c3d9ef08dd52a0800000000000000
+      internalID: -6746999103872056703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Turuncu_3x4_12
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 168
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2090acf64386ce900800000000000000
+      internalID: 715061015268165890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Petal_Sort_Selected_Turuncu_3x4_0: -435380155446674600
+      Petal_Sort_Selected_Turuncu_3x4_1: -7926274785727243410
+      Petal_Sort_Selected_Turuncu_3x4_10: 8804077294024945242
+      Petal_Sort_Selected_Turuncu_3x4_11: -6746999103872056703
+      Petal_Sort_Selected_Turuncu_3x4_12: 715061015268165890
+      Petal_Sort_Selected_Turuncu_3x4_2: 4102590147510072313
+      Petal_Sort_Selected_Turuncu_3x4_3: -2035943510760586442
+      Petal_Sort_Selected_Turuncu_3x4_4: 3652165427647920452
+      Petal_Sort_Selected_Turuncu_3x4_5: 760052003674165334
+      Petal_Sort_Selected_Turuncu_3x4_6: -3783139788254028932
+      Petal_Sort_Selected_Turuncu_3x4_7: 3966504681122480706
+      Petal_Sort_Selected_Turuncu_3x4_8: 5140812532017617736
+      Petal_Sort_Selected_Turuncu_3x4_9: -6663602162392482548
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

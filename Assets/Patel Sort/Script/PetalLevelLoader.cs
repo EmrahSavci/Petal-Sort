@@ -36,12 +36,14 @@ public class PetalLevelLoader : MonoBehaviour
     [SerializeField] private PetalLevelDataSO[] levels;
     [SerializeField] private bool loadOnStart = true;
     public int CurrentLevelIndex { get; private set; }
-    public event Action LevelCompleted;
+    public  Action LevelCompleted;
     public event Action LevelFailed;
     private readonly HashSet<Branch> finishedColumns = new HashSet<Branch>();
     private bool completionSent;
     // Tutorial raporlarını kampanya levellarından ayrı tutar.
     private bool analyticsTutorial;
+    // Öğretici açıkken booster tanıtımlarının parmak yönlendirmesini örtmesini engelleriz.
+    public bool IsTutorial => analyticsTutorial;
     public System.Collections.Generic.IReadOnlyList<Branch> ActiveColumns => sceneColumns;
     public void LoadTutorial(PetalLevelDataSO data) { analyticsTutorial = true; CurrentLevelIndex = 0; currentLevelData = data; LoadCurrentLevel(); if (levelText != null) levelText.text = "Tutorial"; }
     public bool HasLevel(int index) => levels != null && index > 0 && index <= levels.Length && levels[index - 1] != null;
@@ -180,7 +182,7 @@ public class PetalLevelLoader : MonoBehaviour
             columnsParent[i].GetComponent<VerticalLayoutGroup>().enabled = enabled;
         }
     }
-    public const int MaxColumnCount = 8;
+    public const int MaxColumnCount = 25;
     public bool CanAddExtraColumn => currentLevelData != null && sceneColumns.Count < MaxColumnCount;
 
     public void AddExtraColumn()
@@ -191,6 +193,7 @@ public class PetalLevelLoader : MonoBehaviour
         sceneColumns.Add(column);
         PetalLevelData extraColumn = new PetalLevelData();
         extraColumn.isEmptyColumn = true;
+        extraColumn.BrushData = new BranchBrushData();
         column.LoadColumnData(
             extraColumn,
             extraColumn.hiddenFlowerTargetColor,

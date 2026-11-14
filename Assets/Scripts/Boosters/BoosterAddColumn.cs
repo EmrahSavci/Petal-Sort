@@ -9,13 +9,13 @@ public class BoosterAddColumn : BoosterBase,IBooster
         if (OpenPurchaseIfEmpty() || !isClickableButton)
             return;
 
-        if (boosterCount<=0 || !isClickableButton || LevelLoader.Instance == null || !LevelLoader.Instance.CanAddExtraColumn) return;
+        if (boosterCount<=0 || !isClickableButton || PetalLevelLoader.Instance == null || !PetalLevelLoader.Instance.CanAddExtraColumn) return;
 
         
         boosterCount--;
-        
-        
-        LevelLoader.Instance.AddExtraColumn();
+
+
+        PetalLevelLoader.Instance.AddExtraColumn();
 
         PlayerPrefs.SetInt(boosterDataKey, boosterCount);
 
@@ -43,7 +43,7 @@ public class BoosterAddColumn : BoosterBase,IBooster
     public override void BoosterData()
     {
         base.BoosterData();
-        bool hasSpace = LevelLoader.Instance == null || LevelLoader.Instance.CanAddExtraColumn;
+        bool hasSpace = PetalLevelLoader.Instance == null || PetalLevelLoader.Instance.CanAddExtraColumn;
         if (boosterButton != null) boosterButton.interactable = hasSpace;
         if (!hasSpace)
         {

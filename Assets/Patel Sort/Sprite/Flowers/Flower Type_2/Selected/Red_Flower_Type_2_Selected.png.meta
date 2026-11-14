@@ -1,0 +1,468 @@
+fileFormatVersion: 2
+guid: 3be3baf2187862844be83d9b1fe14d74
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1851941946848456824
+    second: Petal_Sort_Selected_Kirmizi_3x4_0
+  - first:
+      213: -4289974301208755601
+    second: Petal_Sort_Selected_Kirmizi_3x4_1
+  - first:
+      213: -6121113493794889253
+    second: Petal_Sort_Selected_Kirmizi_3x4_2
+  - first:
+      213: -1433397597600133003
+    second: Petal_Sort_Selected_Kirmizi_3x4_3
+  - first:
+      213: -2334311550767247534
+    second: Petal_Sort_Selected_Kirmizi_3x4_4
+  - first:
+      213: -3895682990010560427
+    second: Petal_Sort_Selected_Kirmizi_3x4_5
+  - first:
+      213: -5833285756481199562
+    second: Petal_Sort_Selected_Kirmizi_3x4_6
+  - first:
+      213: 8339603575614381054
+    second: Petal_Sort_Selected_Kirmizi_3x4_7
+  - first:
+      213: -2188607713905764095
+    second: Petal_Sort_Selected_Kirmizi_3x4_8
+  - first:
+      213: 1415078884795186243
+    second: Petal_Sort_Selected_Kirmizi_3x4_9
+  - first:
+      213: -3206345413889409712
+    second: Petal_Sort_Selected_Kirmizi_3x4_10
+  - first:
+      213: -5991580997528735014
+    second: Petal_Sort_Selected_Kirmizi_3x4_11
+  - first:
+      213: 7103821138819330579
+    second: Petal_Sort_Selected_Kirmizi_3x4_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Kirmizi_3x4_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1086
+        height: 1448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88fc3718c949c46e0800000000000000
+      internalID: -1851941946848456824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Kirmizi_3x4_1
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 1109
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62c5e03a13f674c0800000000000000
+      internalID: -4289974301208755601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Kirmizi_3x4_2
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 1081
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1618c55bf6d0ba0800000000000000
+      internalID: -6121113493794889253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Kirmizi_3x4_3
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1044
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570552dba7c8b1ce0800000000000000
+      internalID: -1433397597600133003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Kirmizi_3x4_4
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 1044
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f4d65230cda9fd0800000000000000
+      internalID: -2334311550767247534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Kirmizi_3x4_5
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 844
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55093e6f5f0cfe9c0800000000000000
+      internalID: -3895682990010560427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Kirmizi_3x4_6
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 850
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 632a793b2810c0fa0800000000000000
+      internalID: -5833285756481199562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Kirmizi_3x4_7
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 823
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb921454493cb370800000000000000
+      internalID: 8339603575614381054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Kirmizi_3x4_8
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 691
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10997f341e080a1e0800000000000000
+      internalID: -2188607713905764095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Kirmizi_3x4_9
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 558
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c7f519fbe53a310800000000000000
+      internalID: 1415078884795186243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Kirmizi_3x4_10
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 403
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d3be185d5c083d0800000000000000
+      internalID: -3206345413889409712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Kirmizi_3x4_11
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 173
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2b157d3d0a9dca0800000000000000
+      internalID: -5991580997528735014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Kirmizi_3x4_12
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 168
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312bc3720b7d59260800000000000000
+      internalID: 7103821138819330579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Petal_Sort_Selected_Kirmizi_3x4_0: -1851941946848456824
+      Petal_Sort_Selected_Kirmizi_3x4_1: -4289974301208755601
+      Petal_Sort_Selected_Kirmizi_3x4_10: -3206345413889409712
+      Petal_Sort_Selected_Kirmizi_3x4_11: -5991580997528735014
+      Petal_Sort_Selected_Kirmizi_3x4_12: 7103821138819330579
+      Petal_Sort_Selected_Kirmizi_3x4_2: -6121113493794889253
+      Petal_Sort_Selected_Kirmizi_3x4_3: -1433397597600133003
+      Petal_Sort_Selected_Kirmizi_3x4_4: -2334311550767247534
+      Petal_Sort_Selected_Kirmizi_3x4_5: -3895682990010560427
+      Petal_Sort_Selected_Kirmizi_3x4_6: -5833285756481199562
+      Petal_Sort_Selected_Kirmizi_3x4_7: 8339603575614381054
+      Petal_Sort_Selected_Kirmizi_3x4_8: -2188607713905764095
+      Petal_Sort_Selected_Kirmizi_3x4_9: 1415078884795186243
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

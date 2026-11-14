@@ -1,0 +1,468 @@
+fileFormatVersion: 2
+guid: c5c160d342e32ef43ad0a36ff5c2046d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8527361825323676398
+    second: Petal_Sort_Selected_Pembe_3x4_0
+  - first:
+      213: 8732004124045565715
+    second: Petal_Sort_Selected_Pembe_3x4_1
+  - first:
+      213: 6173117354722473272
+    second: Petal_Sort_Selected_Pembe_3x4_2
+  - first:
+      213: 4162186921669053106
+    second: Petal_Sort_Selected_Pembe_3x4_3
+  - first:
+      213: 2516545774134356288
+    second: Petal_Sort_Selected_Pembe_3x4_4
+  - first:
+      213: 4042387679539125343
+    second: Petal_Sort_Selected_Pembe_3x4_5
+  - first:
+      213: 1276909029817721427
+    second: Petal_Sort_Selected_Pembe_3x4_6
+  - first:
+      213: -4818170760411788108
+    second: Petal_Sort_Selected_Pembe_3x4_7
+  - first:
+      213: 8324389656247470177
+    second: Petal_Sort_Selected_Pembe_3x4_8
+  - first:
+      213: 7095029722152839265
+    second: Petal_Sort_Selected_Pembe_3x4_9
+  - first:
+      213: -1584767727880127629
+    second: Petal_Sort_Selected_Pembe_3x4_10
+  - first:
+      213: -3545254355515754249
+    second: Petal_Sort_Selected_Pembe_3x4_11
+  - first:
+      213: -7327376569651316423
+    second: Petal_Sort_Selected_Pembe_3x4_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Pembe_3x4_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1086
+        height: 1448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2f4a57666475670800000000000000
+      internalID: 8527361825323676398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Pembe_3x4_1
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 1109
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f5bf69c7f4e2970800000000000000
+      internalID: 8732004124045565715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Pembe_3x4_2
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 1081
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835380d07815ba550800000000000000
+      internalID: 6173117354722473272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Pembe_3x4_3
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1044
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba4cdaf3fe03c930800000000000000
+      internalID: 4162186921669053106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Pembe_3x4_4
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 1044
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049e9406c019ce220800000000000000
+      internalID: 2516545774134356288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Pembe_3x4_5
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 844
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c58535d22791830800000000000000
+      internalID: 4042387679539125343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Pembe_3x4_6
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 850
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35226cc4ffd78b110800000000000000
+      internalID: 1276909029817721427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Pembe_3x4_7
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 823
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc4b7e983b622db0800000000000000
+      internalID: -4818170760411788108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Pembe_3x4_8
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 691
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1680190b94c268370800000000000000
+      internalID: 8324389656247470177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Pembe_3x4_9
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 558
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16822c3f0fb967260800000000000000
+      internalID: 7095029722152839265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Pembe_3x4_10
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 403
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37bb330e526c10ae0800000000000000
+      internalID: -1584767727880127629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Pembe_3x4_11
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 173
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8b31d72f9bccec0800000000000000
+      internalID: -3545254355515754249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petal_Sort_Selected_Pembe_3x4_12
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 168
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 939b96ef4ddef4a90800000000000000
+      internalID: -7327376569651316423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Petal_Sort_Selected_Pembe_3x4_0: 8527361825323676398
+      Petal_Sort_Selected_Pembe_3x4_1: 8732004124045565715
+      Petal_Sort_Selected_Pembe_3x4_10: -1584767727880127629
+      Petal_Sort_Selected_Pembe_3x4_11: -3545254355515754249
+      Petal_Sort_Selected_Pembe_3x4_12: -7327376569651316423
+      Petal_Sort_Selected_Pembe_3x4_2: 6173117354722473272
+      Petal_Sort_Selected_Pembe_3x4_3: 4162186921669053106
+      Petal_Sort_Selected_Pembe_3x4_4: 2516545774134356288
+      Petal_Sort_Selected_Pembe_3x4_5: 4042387679539125343
+      Petal_Sort_Selected_Pembe_3x4_6: 1276909029817721427
+      Petal_Sort_Selected_Pembe_3x4_7: -4818170760411788108
+      Petal_Sort_Selected_Pembe_3x4_8: 8324389656247470177
+      Petal_Sort_Selected_Pembe_3x4_9: 7095029722152839265
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

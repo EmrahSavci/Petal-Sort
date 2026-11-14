@@ -27,9 +27,12 @@ public class PetalPotManager : MonoBehaviour
     public Action OnPotCompleted;
 
     public PotPositionState completedPotState;
+    // Eski levelin bekleyen saksı işlemleri yeni leveli değiştirmemelidir.
+    private int levelVersion;
+    private bool completionSent;
     private void OnEnable()
     {
-
+       
     }
     void Awake()
     {
@@ -41,7 +44,17 @@ public class PetalPotManager : MonoBehaviour
     public void InitializePotManager(PetalLevelDataSO levelData)
     {
         levelDataSO = levelData;
+        // Yeni yükleme önceki gecikmeli işlemleri geçersiz kılar ve eski saksıları temizler.
+        levelVersion++;
+        completionSent = false;
+        foreach (var oldPot in GetComponentsInChildren<PetalPot>(true))
+        {
+            oldPot.gameObject.SetActive(false);
+            Destroy(oldPot.gameObject);
+        }
         PetalPotList.Clear();
+        // Aktif saksı listesi de temizlenir; tutorialdan kampanyaya eski referans taşınmaz.
+        PotList.Clear();
         currentPotIndex = 0;
         int spawnPos = 0;
         foreach (var colorId in levelData.potColors)
@@ -54,12 +67,14 @@ public class PetalPotManager : MonoBehaviour
             PetalPotList.Add(petal);
             spawnPos++;
         }
-        for (int i = 0; i < showPotCount; i++)
+        // Saksı sayısı iki adetten az olan verilerde de dizi sınırları korunur.
+        for (int i = 0; i < Mathf.Min(showPotCount, PetalPotList.Count); i++)
             ShowNextPot(PetalPotList[i].PotPositionState);
     }
     public void ShowNextPot(PotPositionState state)
     {
-        if (PotList.Count < showPotCount)
+        // Kuyruk bittiyse mevcut saksıları korur, listenin dışına erişmeyiz.
+        if (PotList.Count < showPotCount && currentPotIndex < PetalPotList.Count)
         {
             ShowCurrentPot(PetalPotList[currentPotIndex].FlowerColorId, state);
             PotList.Add(PetalPotList[currentPotIndex]);
@@ -97,11 +112,23 @@ public class PetalPotManager : MonoBehaviour
     {
         if (PotList.Contains(pot))
         {
+            // Pozisyon ve level sürümü bu işlem için saklanır; eşzamanlı tamamlanmalar karışmaz.
+            int version = levelVersion;
+            PotPositionState state = pot.PotPositionState;
             completedPotState = pot.PotPositionState;
             PotList.Remove(pot);
             await Task.Delay(1500);
-            ShowNextPot(completedPotState);
+            // Bu sırada level değişmiş veya yönetici silinmişse eski işlemi sonlandırırız.
+            if (this == null || version != levelVersion) return;
+            ShowNextPot(state);
+            // Tutorial bir sonraki dokunuşu ancak yeni saksı yerini aldıktan sonra gösterir.
             OnPotCompleted?.Invoke();
+            // İlk saksıda değil, kuyruk ve aktif saksılar tamamen bittiğinde level tamamlanır.
+            if (!completionSent && currentPotIndex == PetalPotList.Count && PotList.Count == 0)
+            {
+                completionSent = true;
+                PetalLevelLoader.Instance.LevelCompleted?.Invoke();
+            }
         }
     }
 

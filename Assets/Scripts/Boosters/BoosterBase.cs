@@ -59,8 +59,8 @@ public class BoosterBase : MonoBehaviour
         {
             if (boosterOpenLevelText != null) boosterOpenLevelText.text = $"Lvl {boosterOpenLevelIndex}";
             if(activeSprite != null) activeSprite.SetActive(false);
-            if (passiveSprite != null) passiveSprite.SetActive(true);
-            if(closeSprite != null) closeSprite.SetActive(true);
+            if (passiveSprite != null) passiveSprite.SetActive(false);
+            if(closeSprite != null) closeSprite.SetActive(false);
             if (boosterCountTextArea != null) boosterCountTextArea.SetActive(false);
             if (boosterMoneyarea != null) boosterMoneyarea.SetActive(false);
             if (boosterOpenLevelArea != null) boosterOpenLevelArea.SetActive(true);
@@ -92,10 +92,11 @@ public class BoosterBase : MonoBehaviour
             isClickableButton = true;
             isPurchased = false;
         }
-         if(boosterOpenLevelIndex==GameData.LevelIndex && !isBoosterOpen)
+        // Booster tanıtımını tutorial bitene kadar erteler, normal levelde tekrar değerlendirilmesini sağlarız.
+         if(boosterOpenLevelIndex==GameData.LevelIndex && !isBoosterOpen && !PetalLevelLoader.Instance.IsTutorial)
         {
             isBoosterOpen = true;
-            LevelLoader.Instance.ShowNewBooster(boosterSprite, purchaseTitle);
+            PetalLevelLoader.Instance.ShowNewBooster(boosterSprite, purchaseTitle);
         }
             
     }

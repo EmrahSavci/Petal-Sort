@@ -10,8 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5c1027ebb81d4be49beeb7728f748ee3, type: 3}
-  m_Name: FlowerData
+  m_Name: Flower_Type_1
   m_EditorClassIdentifier: Assembly-CSharp::FlowerDataSO
+  FlowerType: 1
   flowerDatas:
   - ColorId: 0
     SleepSprite: {fileID: 21300000, guid: c7f984d2b74008a4794c1e23e64c50d6, type: 3}
@@ -40,7 +41,7 @@ MonoBehaviour:
     ParticleColor: {r: 0.8078432, g: 0.08235294, b: 0.15686275, a: 1}
   - ColorId: 5
     SleepSprite: {fileID: 21300000, guid: 61c7860d57f986046a99cf4a38cab738, type: 3}
-    IdleSprite: {fileID: 21300000, guid: 8f14db91125e23a419c0300c92dfa0a4, type: 3}
+    IdleSprite: {fileID: 21300000, guid: 091943c1e83c719409f473c1a8d41a5d, type: 3}
     SelectSprite: {fileID: 21300000, guid: d3c99f2c1f3d08b4193e29b2bd993707, type: 3}
     ParticleColor: {r: 0.7372549, g: 0.39607847, b: 0.9725491, a: 1}
   - ColorId: 6

@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: 1643222fa31218c45b005b7cc0293130
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7016910324622012934
+    second: Gray_Flower_Type_4_Idle_0
+  - first:
+      213: 8945603412803950549
+    second: Gray_Flower_Type_4_Idle_1
+  - first:
+      213: 3360988814673546693
+    second: Gray_Flower_Type_4_Idle_2
+  - first:
+      213: 1484923221258426412
+    second: Gray_Flower_Type_4_Idle_3
+  - first:
+      213: -3356386382771334959
+    second: Gray_Flower_Type_4_Idle_4
+  - first:
+      213: -7934351792431804611
+    second: Gray_Flower_Type_4_Idle_5
+  - first:
+      213: -5479310555283967190
+    second: Gray_Flower_Type_4_Idle_6
+  - first:
+      213: -1656909735133808223
+    second: Gray_Flower_Type_4_Idle_7
+  - first:
+      213: 5319383301983034313
+    second: Gray_Flower_Type_4_Idle_8
+  - first:
+      213: -2674255285574821164
+    second: Gray_Flower_Type_4_Idle_9
+  - first:
+      213: 6605674774983170842
+    second: Gray_Flower_Type_4_Idle_10
+  - first:
+      213: 4760047250551741214
+    second: Gray_Flower_Type_4_Idle_11
+  - first:
+      213: -3215128865901959086
+    second: Gray_Flower_Type_4_Idle_12
+  - first:
+      213: 3041722127850349221
+    second: Gray_Flower_Type_4_Idle_13
+  - first:
+      213: -7348509993813229748
+    second: Gray_Flower_Type_4_Idle_14
+  - first:
+      213: -7262136223716904364
+    second: Gray_Flower_Type_4_Idle_15
+  - first:
+      213: 6519096513669051758
+    second: Gray_Flower_Type_4_Idle_16
+  - first:
+      213: 6128824393886368846
+    second: Gray_Flower_Type_4_Idle_17
+  - first:
+      213: -3716947617409869626
+    second: Gray_Flower_Type_4_Idle_18
+  - first:
+      213: -3202670301252658297
+    second: Gray_Flower_Type_4_Idle_19
+  - first:
+      213: 5144583371680198328
+    second: Gray_Flower_Type_4_Idle_20
+  - first:
+      213: -4723516286559073475
+    second: Gray_Flower_Type_4_Idle_21
+  - first:
+      213: -220624583325358165
+    second: Gray_Flower_Type_4_Idle_22
+  - first:
+      213: -8387981098498564549
+    second: Gray_Flower_Type_4_Idle_23
+  - first:
+      213: 809553526029721542
+    second: Gray_Flower_Type_4_Idle_24
+  - first:
+      213: -8895160002281391681
+    second: Gray_Flower_Type_4_Idle_25
+  - first:
+      213: 5455084718581413445
+    second: Gray_Flower_Type_4_Idle_26
+  - first:
+      213: -2711268983752913100
+    second: Gray_Flower_Type_4_Idle_27
+  - first:
+      213: -5747911952661720107
+    second: Gray_Flower_Type_4_Idle_28
+  - first:
+      213: 5951900927518293893
+    second: Gray_Flower_Type_4_Idle_29
+  - first:
+      213: -2172020658500711592
+    second: Gray_Flower_Type_4_Idle_30
+  - first:
+      213: 8942401351559377860
+    second: Gray_Flower_Type_4_Idle_31
+  - first:
+      213: -2140654589297811931
+    second: Gray_Flower_Type_4_Idle_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1185
+        height: 1254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602bdd753c2116160800000000000000
+      internalID: 7016910324622012934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 1004
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d793b978ea252c70800000000000000
+      internalID: 8945603412803950549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 955
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd8da80581a4ae20800000000000000
+      internalID: 3360988814673546693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 899
+        width: 54
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2856d16dc18b9410800000000000000
+      internalID: 1484923221258426412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_4
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 902
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0d4f52e58bb61d0800000000000000
+      internalID: -3356386382771334959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_5
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 931
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f4e11351583e190800000000000000
+      internalID: -7934351792431804611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_6
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 931
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a233042a41495f3b0800000000000000
+      internalID: -5479310555283967190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_7
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 881
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a97674ef597109e0800000000000000
+      internalID: -1656909735133808223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_8
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 885
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cbd7da0eee32d940800000000000000
+      internalID: 5319383301983034313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_9
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 771
+        width: 36
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da1a909cf223ead0800000000000000
+      internalID: -2674255285574821164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_10
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 866
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b51a0a5321cab50800000000000000
+      internalID: 6605674774983170842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_11
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 850
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b163b21c51f0240800000000000000
+      internalID: 4760047250551741214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_12
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 650
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2582fc8b4519163d0800000000000000
+      internalID: -3215128865901959086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_13
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 648
+        width: 123
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a227f7d82e563a20800000000000000
+      internalID: 3041722127850349221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_14
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 602
+        width: 74
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4fba5e3819d40a90800000000000000
+      internalID: -7348509993813229748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_15
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 383
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4527bdab495b73b90800000000000000
+      internalID: -7262136223716904364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_16
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 399
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e653bb15dbb787a50800000000000000
+      internalID: 6519096513669051758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_17
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 364
+        width: 44
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4488587055fd0550800000000000000
+      internalID: 6128824393886368846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_18
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 377
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c8dc8fc5dfba6cc0800000000000000
+      internalID: -3716947617409869626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_19
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 168
+        width: 53
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b54295454dd83d0800000000000000
+      internalID: -3202670301252658297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_20
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 256
+        width: 43
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be2162c15b356740800000000000000
+      internalID: 5144583371680198328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_21
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 276
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bcfd0b6f2b27eb0800000000000000
+      internalID: -4723516286559073475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_22
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 272
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba76c224c1f20fcf0800000000000000
+      internalID: -220624583325358165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_23
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 240
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e5d41e1a7e79b80800000000000000
+      internalID: -8387981098498564549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_24
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 227
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf9aa984ac1c3b00800000000000000
+      internalID: 809553526029721542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_25
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 226
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb931c34b1b0e8480800000000000000
+      internalID: -8895160002281391681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_26
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 168
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546f4b636aa54bb40800000000000000
+      internalID: 5455084718581413445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 90
+        width: 7
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f8fd46933af5ad0800000000000000
+      internalID: -2711268983752913100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_28
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 117
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3506568805b30b0800000000000000
+      internalID: -5747911952661720107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_29
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 95
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58fbb0beb56699250800000000000000
+      internalID: 5951900927518293893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_30
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 85
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b414d08be6bd1e0800000000000000
+      internalID: -2172020658500711592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_31
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 37
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c37bae76aac91c70800000000000000
+      internalID: 8942401351559377860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gray_Flower_Type_4_Idle_32
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 11
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e18122efdda42e0800000000000000
+      internalID: -2140654589297811931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gray_Flower_Type_4_Idle_0: 7016910324622012934
+      Gray_Flower_Type_4_Idle_1: 8945603412803950549
+      Gray_Flower_Type_4_Idle_10: 6605674774983170842
+      Gray_Flower_Type_4_Idle_11: 4760047250551741214
+      Gray_Flower_Type_4_Idle_12: -3215128865901959086
+      Gray_Flower_Type_4_Idle_13: 3041722127850349221
+      Gray_Flower_Type_4_Idle_14: -7348509993813229748
+      Gray_Flower_Type_4_Idle_15: -7262136223716904364
+      Gray_Flower_Type_4_Idle_16: 6519096513669051758
+      Gray_Flower_Type_4_Idle_17: 6128824393886368846
+      Gray_Flower_Type_4_Idle_18: -3716947617409869626
+      Gray_Flower_Type_4_Idle_19: -3202670301252658297
+      Gray_Flower_Type_4_Idle_2: 3360988814673546693
+      Gray_Flower_Type_4_Idle_20: 5144583371680198328
+      Gray_Flower_Type_4_Idle_21: -4723516286559073475
+      Gray_Flower_Type_4_Idle_22: -220624583325358165
+      Gray_Flower_Type_4_Idle_23: -8387981098498564549
+      Gray_Flower_Type_4_Idle_24: 809553526029721542
+      Gray_Flower_Type_4_Idle_25: -8895160002281391681
+      Gray_Flower_Type_4_Idle_26: 5455084718581413445
+      Gray_Flower_Type_4_Idle_27: -2711268983752913100
+      Gray_Flower_Type_4_Idle_28: -5747911952661720107
+      Gray_Flower_Type_4_Idle_29: 5951900927518293893
+      Gray_Flower_Type_4_Idle_3: 1484923221258426412
+      Gray_Flower_Type_4_Idle_30: -2172020658500711592
+      Gray_Flower_Type_4_Idle_31: 8942401351559377860
+      Gray_Flower_Type_4_Idle_32: -2140654589297811931
+      Gray_Flower_Type_4_Idle_4: -3356386382771334959
+      Gray_Flower_Type_4_Idle_5: -7934351792431804611
+      Gray_Flower_Type_4_Idle_6: -5479310555283967190
+      Gray_Flower_Type_4_Idle_7: -1656909735133808223
+      Gray_Flower_Type_4_Idle_8: 5319383301983034313
+      Gray_Flower_Type_4_Idle_9: -2674255285574821164
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

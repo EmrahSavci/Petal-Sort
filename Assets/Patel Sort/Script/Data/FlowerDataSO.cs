@@ -5,6 +5,7 @@ using UnityEngine;
 [CreateAssetMenu(fileName ="FlowerData",menuName ="Petal Sort/Flower Data")]
 public class FlowerDataSO : ScriptableObject
 {
+    public FlowerType FlowerType;
     public List<FlowerData> flowerDatas = new List<FlowerData>();
 
     public FlowerData GetData(FlowerColorId colorId)

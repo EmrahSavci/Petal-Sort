@@ -13,50 +13,34 @@ MonoBehaviour:
   m_Name: Level_1
   m_EditorClassIdentifier: Assembly-CSharp::PetalLevelDataSO
   LevelNumber: 1
-  ColumnCount: 10
-  potColors: 0000000001000000000000000200000005000000010000000800000005000000
+  ColumnCount: 7
+  potColors: 0800000004000000070000000400000007000000
   FlowerColumn: {fileID: 519116750240542672, guid: a9e65e11d46f4174eb928d9a36bdcb4b, type: 3}
   LevelData:
   - isEmptyColumn: 0
     BrushData:
-      isHaveBrush: 1
-      brushOpenColors: 08000000
-      collectFlowerSprite: {fileID: 405343361, guid: ba3ae9cc883d97848a15f69374c41744, type: 3}
+      isHaveBrush: 0
+      brushOpenColors: 
+      collectFlowerSprite: {fileID: 0}
     hiddenFlowerTargetColor: 0
-    hiddenFlowerColorsBottomToTop: 
-    flowersLeftToRight: 000000000000000000000000
+    hiddenFlowerColorsBottomToTop: 07000000040000000800000008000000
+    flowersLeftToRight: 0a0000000a0000000a00000008000000
   - isEmptyColumn: 0
     BrushData:
       isHaveBrush: 0
       brushOpenColors: 
       collectFlowerSprite: {fileID: 0}
     hiddenFlowerTargetColor: 0
-    hiddenFlowerColorsBottomToTop: 050000000500000000000000
-    flowersLeftToRight: 0a000000050000000000000008000000
+    hiddenFlowerColorsBottomToTop: 08000000070000000700000007000000
+    flowersLeftToRight: 0a000000070000000a00000007000000
   - isEmptyColumn: 0
     BrushData:
       isHaveBrush: 0
       brushOpenColors: 
       collectFlowerSprite: {fileID: 0}
     hiddenFlowerTargetColor: 0
-    hiddenFlowerColorsBottomToTop: 010000000100000008000000
-    flowersLeftToRight: 0a000000080000000100000000000000
-  - isEmptyColumn: 0
-    BrushData:
-      isHaveBrush: 0
-      brushOpenColors: 
-      collectFlowerSprite: {fileID: 0}
-    hiddenFlowerTargetColor: 0
-    hiddenFlowerColorsBottomToTop: 
-    flowersLeftToRight: 020000000200000002000000
-  - isEmptyColumn: 0
-    BrushData:
-      isHaveBrush: 0
-      brushOpenColors: 
-      collectFlowerSprite: {fileID: 0}
-    hiddenFlowerTargetColor: 0
-    hiddenFlowerColorsBottomToTop: 0500000001000000
-    flowersLeftToRight: 0a0000000a00000000000000
+    hiddenFlowerColorsBottomToTop: 04000000040000000400000008000000
+    flowersLeftToRight: 0a000000040000000400000008000000
   - isEmptyColumn: 1
     BrushData:
       isHaveBrush: 0
@@ -71,29 +55,21 @@ MonoBehaviour:
       brushOpenColors: 
       collectFlowerSprite: {fileID: 0}
     hiddenFlowerTargetColor: 0
-    hiddenFlowerColorsBottomToTop: 010000000000000000000000
-    flowersLeftToRight: 0a000000000000000000000001000000
+    hiddenFlowerColorsBottomToTop: 070000000700000004000000
+    flowersLeftToRight: 0a0000000700000004000000
   - isEmptyColumn: 0
     BrushData:
       isHaveBrush: 0
       brushOpenColors: 
       collectFlowerSprite: {fileID: 0}
     hiddenFlowerTargetColor: 0
-    hiddenFlowerColorsBottomToTop: 
-    flowersLeftToRight: 080000000800000005000000
+    hiddenFlowerColorsBottomToTop: 0400000004000000
+    flowersLeftToRight: 0a00000004000000
   - isEmptyColumn: 0
     BrushData:
       isHaveBrush: 0
       brushOpenColors: 
       collectFlowerSprite: {fileID: 0}
     hiddenFlowerTargetColor: 0
-    hiddenFlowerColorsBottomToTop: 010000000100000001000000
-    flowersLeftToRight: 0a000000010000000100000005000000
-  - isEmptyColumn: 0
-    BrushData:
-      isHaveBrush: 0
-      brushOpenColors: 
-      collectFlowerSprite: {fileID: 0}
-    hiddenFlowerTargetColor: 0
-    hiddenFlowerColorsBottomToTop: 050000000500000005000000
-    flowersLeftToRight: 0a000000050000000200000005000000
+    hiddenFlowerColorsBottomToTop: 070000000700000004000000
+    flowersLeftToRight: 0a0000000a00000004000000

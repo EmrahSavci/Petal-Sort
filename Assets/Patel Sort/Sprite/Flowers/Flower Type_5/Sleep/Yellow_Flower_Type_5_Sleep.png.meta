@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: 50309620d1c16f74ea684e20ec4a8c1c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5432571812612601243
+    second: Sumbul_Sleep_Sari_1x1_0
+  - first:
+      213: -8184164883059252024
+    second: Sumbul_Sleep_Sari_1x1_1
+  - first:
+      213: -7397752942736458764
+    second: Sumbul_Sleep_Sari_1x1_2
+  - first:
+      213: -7236113108436065295
+    second: Sumbul_Sleep_Sari_1x1_3
+  - first:
+      213: 5238617783363653876
+    second: Sumbul_Sleep_Sari_1x1_4
+  - first:
+      213: 2131744153861630907
+    second: Sumbul_Sleep_Sari_1x1_5
+  - first:
+      213: 716401469536509653
+    second: Sumbul_Sleep_Sari_1x1_6
+  - first:
+      213: 7276316154490140359
+    second: Sumbul_Sleep_Sari_1x1_7
+  - first:
+      213: 2267778644540771711
+    second: Sumbul_Sleep_Sari_1x1_8
+  - first:
+      213: 2976751938225014839
+    second: Sumbul_Sleep_Sari_1x1_9
+  - first:
+      213: -3067078177834151400
+    second: Sumbul_Sleep_Sari_1x1_10
+  - first:
+      213: 6344741423298850733
+    second: Sumbul_Sleep_Sari_1x1_11
+  - first:
+      213: 3270268407574796063
+    second: Sumbul_Sleep_Sari_1x1_12
+  - first:
+      213: -8801895062221399787
+    second: Sumbul_Sleep_Sari_1x1_13
+  - first:
+      213: 1787961750805568615
+    second: Sumbul_Sleep_Sari_1x1_14
+  - first:
+      213: -5659733644852782102
+    second: Sumbul_Sleep_Sari_1x1_15
+  - first:
+      213: -4610962163189976640
+    second: Sumbul_Sleep_Sari_1x1_16
+  - first:
+      213: 4814534495752362110
+    second: Sumbul_Sleep_Sari_1x1_17
+  - first:
+      213: -8941362060128191180
+    second: Sumbul_Sleep_Sari_1x1_18
+  - first:
+      213: -4183601066525879847
+    second: Sumbul_Sleep_Sari_1x1_19
+  - first:
+      213: -8753583010311936596
+    second: Sumbul_Sleep_Sari_1x1_20
+  - first:
+      213: -6845282660054656097
+    second: Sumbul_Sleep_Sari_1x1_21
+  - first:
+      213: -4073318959204413481
+    second: Sumbul_Sleep_Sari_1x1_22
+  - first:
+      213: -5195335210041902324
+    second: Sumbul_Sleep_Sari_1x1_23
+  - first:
+      213: 4964940175407574203
+    second: Sumbul_Sleep_Sari_1x1_24
+  - first:
+      213: 7202239369101097079
+    second: Sumbul_Sleep_Sari_1x1_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1144
+        height: 1247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b95f293d74f546b40800000000000000
+      internalID: 5432571812612601243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_1
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1237
+        width: 40
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4e60286610c6e80800000000000000
+      internalID: -8184164883059252024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_2
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 1219
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fbb710c4e6e55990800000000000000
+      internalID: -7397752942736458764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_3
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1082
+        width: 212
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3ee196779249b90800000000000000
+      internalID: -7236113108436065295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_4
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 881
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f05f6b5e1f43b840800000000000000
+      internalID: 5238617783363653876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_5
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 907
+        width: 52
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb20f2730a759d10800000000000000
+      internalID: 2131744153861630907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_6
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 831
+        width: 126
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de9a44475b21f900800000000000000
+      internalID: 716401469536509653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_7
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 869
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c632ddadfaaaf460800000000000000
+      internalID: 7276316154490140359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_8
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 842
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7dc11979a4c87f10800000000000000
+      internalID: 2267778644540771711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_9
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 793
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7388b56cd1c8f4920800000000000000
+      internalID: 2976751938225014839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_10
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 730
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 812d7d7b5ac8f65d0800000000000000
+      internalID: -3067078177834151400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_11
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 650
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf2f6765bc0d0850800000000000000
+      internalID: 6344741423298850733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_12
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 644
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f179da14ac3526d20800000000000000
+      internalID: 3270268407574796063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_13
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 634
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519570a431369d580800000000000000
+      internalID: -8801895062221399787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_14
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 554
+        width: 86
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c50c44dbd10d810800000000000000
+      internalID: 1787961750805568615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_15
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 429
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb193f8c369471b0800000000000000
+      internalID: -5659733644852782102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_16
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 371
+        width: 39
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c17b4ea7529200c0800000000000000
+      internalID: -4610962163189976640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_17
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 403
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e781f2a8d99a0d240800000000000000
+      internalID: 4814534495752362110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_18
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 246
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d77e56496e9e380800000000000000
+      internalID: -8941362060128191180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_19
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 23
+        width: 174
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d197c3eefcd0f5c0800000000000000
+      internalID: -4183601066525879847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_20
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 224
+        width: 30
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5667e61a6058680800000000000000
+      internalID: -8753583010311936596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_21
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 17
+        width: 150
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b1d4440bba001a0800000000000000
+      internalID: -6845282660054656097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_22
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 162
+        width: 50
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dfc1cbecf9a877c0800000000000000
+      internalID: -4073318959204413481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_23
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 136
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b7f5c072676e7b0800000000000000
+      internalID: -5195335210041902324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_24
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 99
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbceb3eb8c207e440800000000000000
+      internalID: 4964940175407574203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Sari_1x1_25
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 37
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778ba9e0c8e73f360800000000000000
+      internalID: 7202239369101097079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sumbul_Sleep_Sari_1x1_0: 5432571812612601243
+      Sumbul_Sleep_Sari_1x1_1: -8184164883059252024
+      Sumbul_Sleep_Sari_1x1_10: -3067078177834151400
+      Sumbul_Sleep_Sari_1x1_11: 6344741423298850733
+      Sumbul_Sleep_Sari_1x1_12: 3270268407574796063
+      Sumbul_Sleep_Sari_1x1_13: -8801895062221399787
+      Sumbul_Sleep_Sari_1x1_14: 1787961750805568615
+      Sumbul_Sleep_Sari_1x1_15: -5659733644852782102
+      Sumbul_Sleep_Sari_1x1_16: -4610962163189976640
+      Sumbul_Sleep_Sari_1x1_17: 4814534495752362110
+      Sumbul_Sleep_Sari_1x1_18: -8941362060128191180
+      Sumbul_Sleep_Sari_1x1_19: -4183601066525879847
+      Sumbul_Sleep_Sari_1x1_2: -7397752942736458764
+      Sumbul_Sleep_Sari_1x1_20: -8753583010311936596
+      Sumbul_Sleep_Sari_1x1_21: -6845282660054656097
+      Sumbul_Sleep_Sari_1x1_22: -4073318959204413481
+      Sumbul_Sleep_Sari_1x1_23: -5195335210041902324
+      Sumbul_Sleep_Sari_1x1_24: 4964940175407574203
+      Sumbul_Sleep_Sari_1x1_25: 7202239369101097079
+      Sumbul_Sleep_Sari_1x1_3: -7236113108436065295
+      Sumbul_Sleep_Sari_1x1_4: 5238617783363653876
+      Sumbul_Sleep_Sari_1x1_5: 2131744153861630907
+      Sumbul_Sleep_Sari_1x1_6: 716401469536509653
+      Sumbul_Sleep_Sari_1x1_7: 7276316154490140359
+      Sumbul_Sleep_Sari_1x1_8: 2267778644540771711
+      Sumbul_Sleep_Sari_1x1_9: 2976751938225014839
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

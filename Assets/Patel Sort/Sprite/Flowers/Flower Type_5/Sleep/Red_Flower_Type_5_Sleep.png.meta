@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: 3a166e463fff0834b93f82844c15880c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -593448405230615987
+    second: Sumbul_Sleep_Kirmizi_1x1_0
+  - first:
+      213: -1165134728323952589
+    second: Sumbul_Sleep_Kirmizi_1x1_1
+  - first:
+      213: -5111572861915749657
+    second: Sumbul_Sleep_Kirmizi_1x1_2
+  - first:
+      213: -30886776930632786
+    second: Sumbul_Sleep_Kirmizi_1x1_3
+  - first:
+      213: 4989473299022981980
+    second: Sumbul_Sleep_Kirmizi_1x1_4
+  - first:
+      213: 3253123033274672144
+    second: Sumbul_Sleep_Kirmizi_1x1_5
+  - first:
+      213: 6428311605743460227
+    second: Sumbul_Sleep_Kirmizi_1x1_6
+  - first:
+      213: 8902917621879087410
+    second: Sumbul_Sleep_Kirmizi_1x1_7
+  - first:
+      213: 5682730069411604558
+    second: Sumbul_Sleep_Kirmizi_1x1_8
+  - first:
+      213: -3857057817750669751
+    second: Sumbul_Sleep_Kirmizi_1x1_9
+  - first:
+      213: 2431408379999537620
+    second: Sumbul_Sleep_Kirmizi_1x1_10
+  - first:
+      213: 347883718227075823
+    second: Sumbul_Sleep_Kirmizi_1x1_11
+  - first:
+      213: 1312397377619039886
+    second: Sumbul_Sleep_Kirmizi_1x1_12
+  - first:
+      213: -953603700773437045
+    second: Sumbul_Sleep_Kirmizi_1x1_13
+  - first:
+      213: 1914143344929595131
+    second: Sumbul_Sleep_Kirmizi_1x1_14
+  - first:
+      213: -429339485259423222
+    second: Sumbul_Sleep_Kirmizi_1x1_15
+  - first:
+      213: 8626007981989679549
+    second: Sumbul_Sleep_Kirmizi_1x1_16
+  - first:
+      213: -3492997935325506051
+    second: Sumbul_Sleep_Kirmizi_1x1_17
+  - first:
+      213: 3528699050444719201
+    second: Sumbul_Sleep_Kirmizi_1x1_18
+  - first:
+      213: -4393074584541146536
+    second: Sumbul_Sleep_Kirmizi_1x1_19
+  - first:
+      213: -3983102211827300592
+    second: Sumbul_Sleep_Kirmizi_1x1_20
+  - first:
+      213: 2056413963146806710
+    second: Sumbul_Sleep_Kirmizi_1x1_21
+  - first:
+      213: -3287582277367745509
+    second: Sumbul_Sleep_Kirmizi_1x1_22
+  - first:
+      213: 1783011984700878380
+    second: Sumbul_Sleep_Kirmizi_1x1_23
+  - first:
+      213: -5750115988787104015
+    second: Sumbul_Sleep_Kirmizi_1x1_24
+  - first:
+      213: -1057950035718737859
+    second: Sumbul_Sleep_Kirmizi_1x1_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1144
+        height: 1247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4205b5d1d5a3c7f0800000000000000
+      internalID: -593448405230615987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_1
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1237
+        width: 40
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33097c2432c94dfe0800000000000000
+      internalID: -1165134728323952589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_2
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 1219
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e22cf9709b0019b0800000000000000
+      internalID: -5111572861915749657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_3
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1082
+        width: 212
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eabfac8d3a4429ff0800000000000000
+      internalID: -30886776930632786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_4
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 881
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5baf84b78b2e3540800000000000000
+      internalID: 4989473299022981980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_5
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 907
+        width: 52
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0146af8b92a652d20800000000000000
+      internalID: 3253123033274672144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_6
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 831
+        width: 126
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f1cd5c853f53950800000000000000
+      internalID: 6428311605743460227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_7
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 869
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2312bac48648d8b70800000000000000
+      internalID: 8902917621879087410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_8
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 842
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e48a5b5c3ec1dde40800000000000000
+      internalID: 5682730069411604558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_9
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 793
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946f3dea95af87ac0800000000000000
+      internalID: -3857057817750669751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_10
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 730
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d9c7c91a091eb120800000000000000
+      internalID: 2431408379999537620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_11
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 650
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe22118066ee3d400800000000000000
+      internalID: 347883718227075823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_12
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 644
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8613292672963210800000000000000
+      internalID: 1312397377619039886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_13
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 634
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81c6ee8c7e14c2f0800000000000000
+      internalID: -953603700773437045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_14
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 554
+        width: 86
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfed4bb0b37609a10800000000000000
+      internalID: 1914143344929595131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_15
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 429
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02201d430eaa0af0800000000000000
+      internalID: -429339485259423222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_16
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 371
+        width: 39
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1dd2c9e8cb5b770800000000000000
+      internalID: 8626007981989679549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_17
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 403
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df510cf62e0668fc0800000000000000
+      internalID: -3492997935325506051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_18
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 246
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 164040d271578f030800000000000000
+      internalID: 3528699050444719201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_19
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 23
+        width: 174
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852d0acd0f9a803c0800000000000000
+      internalID: -4393074584541146536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_20
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 224
+        width: 30
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01706f744ad29b8c0800000000000000
+      internalID: -3983102211827300592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_21
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 17
+        width: 150
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5c488aa99d98c10800000000000000
+      internalID: 2056413963146806710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_22
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 162
+        width: 50
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1430ab46592062d0800000000000000
+      internalID: -3287582277367745509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_23
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 136
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e2c5a04f78eb810800000000000000
+      internalID: 1783011984700878380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_24
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 99
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6fc0f39fb7330b0800000000000000
+      internalID: -5750115988787104015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Kirmizi_1x1_25
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 37
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d307fda3c086151f0800000000000000
+      internalID: -1057950035718737859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sumbul_Sleep_Kirmizi_1x1_0: -593448405230615987
+      Sumbul_Sleep_Kirmizi_1x1_1: -1165134728323952589
+      Sumbul_Sleep_Kirmizi_1x1_10: 2431408379999537620
+      Sumbul_Sleep_Kirmizi_1x1_11: 347883718227075823
+      Sumbul_Sleep_Kirmizi_1x1_12: 1312397377619039886
+      Sumbul_Sleep_Kirmizi_1x1_13: -953603700773437045
+      Sumbul_Sleep_Kirmizi_1x1_14: 1914143344929595131
+      Sumbul_Sleep_Kirmizi_1x1_15: -429339485259423222
+      Sumbul_Sleep_Kirmizi_1x1_16: 8626007981989679549
+      Sumbul_Sleep_Kirmizi_1x1_17: -3492997935325506051
+      Sumbul_Sleep_Kirmizi_1x1_18: 3528699050444719201
+      Sumbul_Sleep_Kirmizi_1x1_19: -4393074584541146536
+      Sumbul_Sleep_Kirmizi_1x1_2: -5111572861915749657
+      Sumbul_Sleep_Kirmizi_1x1_20: -3983102211827300592
+      Sumbul_Sleep_Kirmizi_1x1_21: 2056413963146806710
+      Sumbul_Sleep_Kirmizi_1x1_22: -3287582277367745509
+      Sumbul_Sleep_Kirmizi_1x1_23: 1783011984700878380
+      Sumbul_Sleep_Kirmizi_1x1_24: -5750115988787104015
+      Sumbul_Sleep_Kirmizi_1x1_25: -1057950035718737859
+      Sumbul_Sleep_Kirmizi_1x1_3: -30886776930632786
+      Sumbul_Sleep_Kirmizi_1x1_4: 4989473299022981980
+      Sumbul_Sleep_Kirmizi_1x1_5: 3253123033274672144
+      Sumbul_Sleep_Kirmizi_1x1_6: 6428311605743460227
+      Sumbul_Sleep_Kirmizi_1x1_7: 8902917621879087410
+      Sumbul_Sleep_Kirmizi_1x1_8: 5682730069411604558
+      Sumbul_Sleep_Kirmizi_1x1_9: -3857057817750669751
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

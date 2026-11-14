@@ -1,0 +1,520 @@
+fileFormatVersion: 2
+guid: 2b2f94679de88a94883bd901a76e4bfa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8793003660535866008
+    second: Red_Flower_3_Idle_0
+  - first:
+      213: 5118004904213536091
+    second: Red_Flower_3_Idle_1
+  - first:
+      213: -7084787653030067272
+    second: Red_Flower_3_Idle_2
+  - first:
+      213: -7631022354855570225
+    second: Red_Flower_3_Idle_3
+  - first:
+      213: -1784457629660846672
+    second: Red_Flower_3_Idle_4
+  - first:
+      213: -6672844301445768086
+    second: Red_Flower_3_Idle_5
+  - first:
+      213: 7074669117989580731
+    second: Red_Flower_3_Idle_6
+  - first:
+      213: 4840706160744963478
+    second: Red_Flower_3_Idle_7
+  - first:
+      213: 5799146809097882402
+    second: Red_Flower_3_Idle_8
+  - first:
+      213: 8028665358429833262
+    second: Red_Flower_3_Idle_9
+  - first:
+      213: 3665362609680894494
+    second: Red_Flower_3_Idle_10
+  - first:
+      213: 227966372837986700
+    second: Red_Flower_3_Idle_11
+  - first:
+      213: -739082120310286842
+    second: Red_Flower_3_Idle_12
+  - first:
+      213: -8433866256089106215
+    second: Red_Flower_3_Idle_13
+  - first:
+      213: 1630469649293552645
+    second: Red_Flower_3_Idle_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Red_Flower_3_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 0
+        width: 1203
+        height: 1134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89223feed36070a70800000000000000
+      internalID: 8793003660535866008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Flower_3_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 1114
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5dda52185ec60740800000000000000
+      internalID: 5118004904213536091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Flower_3_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 1124
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b3c1189a27cdad90800000000000000
+      internalID: -7084787653030067272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Flower_3_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 909
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4d4c16999291690800000000000000
+      internalID: -7631022354855570225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Flower_3_Idle_4
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 134
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b564538d355c37e0800000000000000
+      internalID: -1784457629660846672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Flower_3_Idle_5
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 130
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6cd5da467b4563a0800000000000000
+      internalID: -6672844301445768086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Flower_3_Idle_6
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 124
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbfe13164164e2260800000000000000
+      internalID: 7074669117989580731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Flower_3_Idle_7
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 117
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d9f352b94ad2340800000000000000
+      internalID: 4840706160744963478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Flower_3_Idle_8
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 110
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b8e943c45ba7050800000000000000
+      internalID: 5799146809097882402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Flower_3_Idle_9
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 111
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28c1b51b9c8b6f60800000000000000
+      internalID: 8028665358429833262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Flower_3_Idle_10
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 111
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a4703afdbfdd230800000000000000
+      internalID: 3665362609680894494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Flower_3_Idle_11
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 89
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c811eb15536e92300800000000000000
+      internalID: 227966372837986700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Flower_3_Idle_12
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 101
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60610173ab04eb5f0800000000000000
+      internalID: -739082120310286842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Flower_3_Idle_13
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 87
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d8b7aa1353e4fa80800000000000000
+      internalID: -8433866256089106215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red_Flower_3_Idle_14
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 79
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ca237e18790a610800000000000000
+      internalID: 1630469649293552645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Red_Flower_3_Idle_0: 8793003660535866008
+      Red_Flower_3_Idle_1: 5118004904213536091
+      Red_Flower_3_Idle_10: 3665362609680894494
+      Red_Flower_3_Idle_11: 227966372837986700
+      Red_Flower_3_Idle_12: -739082120310286842
+      Red_Flower_3_Idle_13: -8433866256089106215
+      Red_Flower_3_Idle_14: 1630469649293552645
+      Red_Flower_3_Idle_2: -7084787653030067272
+      Red_Flower_3_Idle_3: -7631022354855570225
+      Red_Flower_3_Idle_4: -1784457629660846672
+      Red_Flower_3_Idle_5: -6672844301445768086
+      Red_Flower_3_Idle_6: 7074669117989580731
+      Red_Flower_3_Idle_7: 4840706160744963478
+      Red_Flower_3_Idle_8: 5799146809097882402
+      Red_Flower_3_Idle_9: 8028665358429833262
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

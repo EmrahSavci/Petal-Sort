@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: 2df9a99ce7cda394cb18883cbb7364a6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2447041924215363145
+    second: Sumbul_Sleep_Pembe_1x1_0
+  - first:
+      213: 4959290944989846026
+    second: Sumbul_Sleep_Pembe_1x1_1
+  - first:
+      213: -773699288814309616
+    second: Sumbul_Sleep_Pembe_1x1_2
+  - first:
+      213: -6794507169976278772
+    second: Sumbul_Sleep_Pembe_1x1_3
+  - first:
+      213: -1472855144650127472
+    second: Sumbul_Sleep_Pembe_1x1_4
+  - first:
+      213: -8136218701075189885
+    second: Sumbul_Sleep_Pembe_1x1_5
+  - first:
+      213: 8109148544441292318
+    second: Sumbul_Sleep_Pembe_1x1_6
+  - first:
+      213: 5317940881680424109
+    second: Sumbul_Sleep_Pembe_1x1_7
+  - first:
+      213: -15060455530703478
+    second: Sumbul_Sleep_Pembe_1x1_8
+  - first:
+      213: 7320473304032383458
+    second: Sumbul_Sleep_Pembe_1x1_9
+  - first:
+      213: 4513987212588416489
+    second: Sumbul_Sleep_Pembe_1x1_10
+  - first:
+      213: 419215995856838166
+    second: Sumbul_Sleep_Pembe_1x1_11
+  - first:
+      213: -2878446232026783818
+    second: Sumbul_Sleep_Pembe_1x1_12
+  - first:
+      213: -2224887946273407276
+    second: Sumbul_Sleep_Pembe_1x1_13
+  - first:
+      213: -3046850890648301740
+    second: Sumbul_Sleep_Pembe_1x1_14
+  - first:
+      213: -460961089102468972
+    second: Sumbul_Sleep_Pembe_1x1_15
+  - first:
+      213: 3542565973873413264
+    second: Sumbul_Sleep_Pembe_1x1_16
+  - first:
+      213: 61367751359806555
+    second: Sumbul_Sleep_Pembe_1x1_17
+  - first:
+      213: 993224208555186539
+    second: Sumbul_Sleep_Pembe_1x1_18
+  - first:
+      213: 2787446783903388539
+    second: Sumbul_Sleep_Pembe_1x1_19
+  - first:
+      213: -5516796607743575727
+    second: Sumbul_Sleep_Pembe_1x1_20
+  - first:
+      213: 7942434250910123438
+    second: Sumbul_Sleep_Pembe_1x1_21
+  - first:
+      213: -8414524992218520365
+    second: Sumbul_Sleep_Pembe_1x1_22
+  - first:
+      213: 7317000695060463630
+    second: Sumbul_Sleep_Pembe_1x1_23
+  - first:
+      213: 4063094117878841598
+    second: Sumbul_Sleep_Pembe_1x1_24
+  - first:
+      213: 5632727675497371227
+    second: Sumbul_Sleep_Pembe_1x1_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1144
+        height: 1247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9a7acb55c5a0ed0800000000000000
+      internalID: -2447041924215363145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_1
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1237
+        width: 40
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a5ee9c6d0f2d440800000000000000
+      internalID: 4959290944989846026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_2
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 1219
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f204798944345f0800000000000000
+      internalID: -773699288814309616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_3
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1082
+        width: 212
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0128bd4abf05b1a0800000000000000
+      internalID: -6794507169976278772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_4
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 881
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097c589ac0e5f8be0800000000000000
+      internalID: -1472855144650127472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_5
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 907
+        width: 52
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38fe58be238561f80800000000000000
+      internalID: -8136218701075189885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_6
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 831
+        width: 126
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e169c4613ab798070800000000000000
+      internalID: 8109148544441292318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_7
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 869
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dacd6156e0f1dc940800000000000000
+      internalID: 5317940881680424109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_8
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 842
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a85dfe1789e7acff0800000000000000
+      internalID: -15060455530703478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_9
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 793
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1949a3fab879560800000000000000
+      internalID: 7320473304032383458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_10
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 730
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9edfcf62477e4ae30800000000000000
+      internalID: 4513987212588416489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_11
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 650
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e55352aba51d500800000000000000
+      internalID: 419215995856838166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_12
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 644
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf5bf21764bd08d0800000000000000
+      internalID: -2878446232026783818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_13
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 634
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de3359633c9f11e0800000000000000
+      internalID: -2224887946273407276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_14
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 554
+        width: 86
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f4353024967b5d0800000000000000
+      internalID: -3046850890648301740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_15
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 429
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49825cce4565a99f0800000000000000
+      internalID: -460961089102468972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_16
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 371
+        width: 39
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c4c12ebf8b92130800000000000000
+      internalID: 3542565973873413264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_17
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 403
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c377c05a50ad000800000000000000
+      internalID: 61367751359806555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_18
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 246
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b691045c724a8cd00800000000000000
+      internalID: 993224208555186539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_19
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 23
+        width: 174
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73ddd8d4100fa620800000000000000
+      internalID: 2787446783903388539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_20
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 224
+        width: 30
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1593d59e6b66073b0800000000000000
+      internalID: -5516796607743575727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_21
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 17
+        width: 150
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5c461ded1393e60800000000000000
+      internalID: 7942434250910123438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_22
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 162
+        width: 50
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d42b250a1a993b80800000000000000
+      internalID: -8414524992218520365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_23
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 136
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e008d527d553b8560800000000000000
+      internalID: 7317000695060463630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_24
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 99
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0c521b292036830800000000000000
+      internalID: 4063094117878841598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sumbul_Sleep_Pembe_1x1_25
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 37
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5658863af77b2e40800000000000000
+      internalID: 5632727675497371227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sumbul_Sleep_Pembe_1x1_0: -2447041924215363145
+      Sumbul_Sleep_Pembe_1x1_1: 4959290944989846026
+      Sumbul_Sleep_Pembe_1x1_10: 4513987212588416489
+      Sumbul_Sleep_Pembe_1x1_11: 419215995856838166
+      Sumbul_Sleep_Pembe_1x1_12: -2878446232026783818
+      Sumbul_Sleep_Pembe_1x1_13: -2224887946273407276
+      Sumbul_Sleep_Pembe_1x1_14: -3046850890648301740
+      Sumbul_Sleep_Pembe_1x1_15: -460961089102468972
+      Sumbul_Sleep_Pembe_1x1_16: 3542565973873413264
+      Sumbul_Sleep_Pembe_1x1_17: 61367751359806555
+      Sumbul_Sleep_Pembe_1x1_18: 993224208555186539
+      Sumbul_Sleep_Pembe_1x1_19: 2787446783903388539
+      Sumbul_Sleep_Pembe_1x1_2: -773699288814309616
+      Sumbul_Sleep_Pembe_1x1_20: -5516796607743575727
+      Sumbul_Sleep_Pembe_1x1_21: 7942434250910123438
+      Sumbul_Sleep_Pembe_1x1_22: -8414524992218520365
+      Sumbul_Sleep_Pembe_1x1_23: 7317000695060463630
+      Sumbul_Sleep_Pembe_1x1_24: 4063094117878841598
+      Sumbul_Sleep_Pembe_1x1_25: 5632727675497371227
+      Sumbul_Sleep_Pembe_1x1_3: -6794507169976278772
+      Sumbul_Sleep_Pembe_1x1_4: -1472855144650127472
+      Sumbul_Sleep_Pembe_1x1_5: -8136218701075189885
+      Sumbul_Sleep_Pembe_1x1_6: 8109148544441292318
+      Sumbul_Sleep_Pembe_1x1_7: 5317940881680424109
+      Sumbul_Sleep_Pembe_1x1_8: -15060455530703478
+      Sumbul_Sleep_Pembe_1x1_9: 7320473304032383458
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
