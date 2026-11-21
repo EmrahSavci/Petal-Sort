@@ -87,6 +87,14 @@ public class LevelFlow : MonoBehaviour
        LoadingScene();
         levelEarnCoinText.text =levelRewardCoins.ToString();
     }
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            loader.LevelCompleted?.Invoke();
+        }
+
+    }
     async void LoadingScene()
     {
         loadingText.AnimateLoadingText();
@@ -131,7 +139,7 @@ public class LevelFlow : MonoBehaviour
         foreach (var p in confettiRoot.GetComponentsInChildren<ParticleSystem>(true))
             p.Stop(false, ParticleSystemStopBehavior.StopEmittingAndClear);
         confettiRoot.SetActive(false);
-        if (settingsPanel != null) settingsPanel.gameObject.SetActive(false);
+       // if (settingsPanel != null) settingsPanel.gameObject.SetActive(false);
         if (boosterPanel != null) boosterPanel.Close();
     }
     public void ShowMenu()
@@ -235,15 +243,15 @@ public class LevelFlow : MonoBehaviour
         SoundManager.Instance.PlayLoseSound();
     }
 
-    private IEnumerator Celebrate()
+    private   IEnumerator Celebrate()
     {
-        confettiRoot.SetActive(true);
-        foreach (var t in confettiRoot.GetComponentsInChildren<Transform>(true)) t.gameObject.SetActive(true);
-        foreach (var p in confettiRoot.GetComponentsInChildren<ParticleSystem>(true))
-        {
-            p.Stop(false, ParticleSystemStopBehavior.StopEmittingAndClear);
-            p.Play(false);
-        }
+        //confettiRoot.SetActive(true);
+        //foreach (var t in confettiRoot.GetComponentsInChildren<Transform>(true)) t.gameObject.SetActive(true);
+        //foreach (var p in confettiRoot.GetComponentsInChildren<ParticleSystem>(true))
+        //{
+        //    p.Stop(false, ParticleSystemStopBehavior.StopEmittingAndClear);
+        //    p.Play(false);
+        //}
         if (SoundManager.Instance != null) SoundManager.Instance.PlayWinSound();
         yield return new WaitForSecondsRealtime(confettiDelay);
         bool adClosed = false;
@@ -251,6 +259,12 @@ public class LevelFlow : MonoBehaviour
             yield return new WaitUntil(() => adClosed);
         if (!completed) yield break;
        // completePanel.transform.SetAsLastSibling();
+
+       completePanel.GetComponent<LevelCompletePanel>().ShowNewFlowerPanel(
+            FlowerOpenManager.Instance.GetFlowerOpenSprite(GameData.GetFlowerIndex()),
+            FlowerOpenManager.Instance.GetFlowerSilhouetteSprite(GameData.GetFlowerIndex()),
+            GameData.LevelIndex
+        );
         completePanel.SetActive(true);
         RefreshRewardButton();
         celebration = null;

@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: b4a2c93d2728b514aae766f8c3c3b99a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2178614280000137911
+    second: 09_White_Beyaz_0
+  - first:
+      213: -2331123564362207771
+    second: 09_White_Beyaz_1
+  - first:
+      213: -6776848597108704282
+    second: 09_White_Beyaz_2
+  - first:
+      213: -2305762719348035532
+    second: 09_White_Beyaz_3
+  - first:
+      213: 813608083586811683
+    second: 09_White_Beyaz_4
+  - first:
+      213: 7275107876842113858
+    second: 09_White_Beyaz_5
+  - first:
+      213: 5491556581120911212
+    second: 09_White_Beyaz_6
+  - first:
+      213: 811789344526961093
+    second: 09_White_Beyaz_7
+  - first:
+      213: 5467738194984189553
+    second: 09_White_Beyaz_8
+  - first:
+      213: 8527961235378770663
+    second: 09_White_Beyaz_9
+  - first:
+      213: -3140682706540525234
+    second: 09_White_Beyaz_10
+  - first:
+      213: -6491958546095507413
+    second: 09_White_Beyaz_11
+  - first:
+      213: -8358298746862856357
+    second: 09_White_Beyaz_12
+  - first:
+      213: -9013531858842261218
+    second: 09_White_Beyaz_13
+  - first:
+      213: 4738745118378832143
+    second: 09_White_Beyaz_14
+  - first:
+      213: 8676120188539488285
+    second: 09_White_Beyaz_15
+  - first:
+      213: -6248309822919713754
+    second: 09_White_Beyaz_16
+  - first:
+      213: -917556108560894651
+    second: 09_White_Beyaz_17
+  - first:
+      213: 837311151737975897
+    second: 09_White_Beyaz_18
+  - first:
+      213: 1842258351272729401
+    second: 09_White_Beyaz_19
+  - first:
+      213: -2338306941708433510
+    second: 09_White_Beyaz_20
+  - first:
+      213: 8677388080372223724
+    second: 09_White_Beyaz_21
+  - first:
+      213: 7383879383514891915
+    second: 09_White_Beyaz_22
+  - first:
+      213: -4639065051636393805
+    second: 09_White_Beyaz_23
+  - first:
+      213: 2231537003793445207
+    second: 09_White_Beyaz_24
+  - first:
+      213: -7174917789033006599
+    second: 09_White_Beyaz_25
+  - first:
+      213: -8852461051192696345
+    second: 09_White_Beyaz_26
+  - first:
+      213: 1374820147937212192
+    second: 09_White_Beyaz_27
+  - first:
+      213: 6760061717013445492
+    second: 09_White_Beyaz_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 09_White_Beyaz_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1239
+        height: 1234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9459ff9ead104c1e0800000000000000
+      internalID: -2178614280000137911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_1
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 1193
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ede5a2187f26afd0800000000000000
+      internalID: -2331123564362207771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_2
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 1189
+        width: 43
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb3bb03b1cc3f1a0800000000000000
+      internalID: -6776848597108704282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_3
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 1092
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430fbe0f5094000e0800000000000000
+      internalID: -2305762719348035532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_4
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 1080
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3270498cd348a4b00800000000000000
+      internalID: 813608083586811683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_5
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 1036
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b02dd911066f460800000000000000
+      internalID: 7275107876842113858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_6
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 1070
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67aba17d9de53c40800000000000000
+      internalID: 5491556581120911212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_7
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 1076
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c90af89b1e044b00800000000000000
+      internalID: 811789344526961093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_8
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 1047
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e3ed44bee41eb40800000000000000
+      internalID: 5467738194984189553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_9
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 1015
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e29d0d7f87695670800000000000000
+      internalID: 8527961235378770663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_10
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 953
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49807ce7bd0a64d0800000000000000
+      internalID: -3140682706540525234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_11
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 947
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b287a63291ee7e5a0800000000000000
+      internalID: -6491958546095507413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_12
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 879
+        width: 21
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5795aae29b510c80800000000000000
+      internalID: -8358298746862856357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 890
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e196a06b78089e280800000000000000
+      internalID: -9013531858842261218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_14
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 899
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f013616049763c140800000000000000
+      internalID: 4738745118378832143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_15
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 857
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d18cd7ae755c76870800000000000000
+      internalID: 8676120188539488285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_16
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 833
+        width: 38
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c594e225b8949a0800000000000000
+      internalID: -6248309822919713754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_17
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 524
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545fcb7a49f2443f0800000000000000
+      internalID: -917556108560894651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 333
+        width: 5
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954b0d56e0abe9b00800000000000000
+      internalID: 837311151737975897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_19
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 294
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b9b14b534019910800000000000000
+      internalID: 1842258351272729401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_20
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 294
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9783a3b93aac8fd0800000000000000
+      internalID: -2338306941708433510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_21
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 290
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee8bccfb764c6870800000000000000
+      internalID: 8677388080372223724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_22
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 288
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b864cb68d2fc87660800000000000000
+      internalID: 7383879383514891915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_23
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 216
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b898431aeabe9fb0800000000000000
+      internalID: -4639065051636393805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_24
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 210
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7517f3ee41308fe10800000000000000
+      internalID: 2231537003793445207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_25
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 214
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f97e0409429d6c90800000000000000
+      internalID: -7174917789033006599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_26
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 115
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1ada7839db52580800000000000000
+      internalID: -8852461051192696345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_27
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027f8d3f3a7541310800000000000000
+      internalID: 1374820147937212192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_White_Beyaz_28
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 87
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47bbd46b05090dd50800000000000000
+      internalID: 6760061717013445492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      09_White_Beyaz_0: -2178614280000137911
+      09_White_Beyaz_1: -2331123564362207771
+      09_White_Beyaz_10: -3140682706540525234
+      09_White_Beyaz_11: -6491958546095507413
+      09_White_Beyaz_12: -8358298746862856357
+      09_White_Beyaz_13: -9013531858842261218
+      09_White_Beyaz_14: 4738745118378832143
+      09_White_Beyaz_15: 8676120188539488285
+      09_White_Beyaz_16: -6248309822919713754
+      09_White_Beyaz_17: -917556108560894651
+      09_White_Beyaz_18: 837311151737975897
+      09_White_Beyaz_19: 1842258351272729401
+      09_White_Beyaz_2: -6776848597108704282
+      09_White_Beyaz_20: -2338306941708433510
+      09_White_Beyaz_21: 8677388080372223724
+      09_White_Beyaz_22: 7383879383514891915
+      09_White_Beyaz_23: -4639065051636393805
+      09_White_Beyaz_24: 2231537003793445207
+      09_White_Beyaz_25: -7174917789033006599
+      09_White_Beyaz_26: -8852461051192696345
+      09_White_Beyaz_27: 1374820147937212192
+      09_White_Beyaz_28: 6760061717013445492
+      09_White_Beyaz_3: -2305762719348035532
+      09_White_Beyaz_4: 813608083586811683
+      09_White_Beyaz_5: 7275107876842113858
+      09_White_Beyaz_6: 5491556581120911212
+      09_White_Beyaz_7: 811789344526961093
+      09_White_Beyaz_8: 5467738194984189553
+      09_White_Beyaz_9: 8527961235378770663
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: 9bf66138f3d7e4e4cb8c66a34afe9d5a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6840353654160687165
+    second: New flower Title_0
+  - first:
+      213: 2091410628285505788
+    second: New flower Title_1
+  - first:
+      213: -3509081786533517546
+    second: New flower Title_2
+  - first:
+      213: -5351742282042364955
+    second: New flower Title_3
+  - first:
+      213: 5801764861480826598
+    second: New flower Title_4
+  - first:
+      213: -8177967092054100296
+    second: New flower Title_5
+  - first:
+      213: -2671268629399653619
+    second: New flower Title_6
+  - first:
+      213: 91253011811904091
+    second: New flower Title_7
+  - first:
+      213: 4247474363712035647
+    second: New flower Title_8
+  - first:
+      213: -3068001584228876261
+    second: New flower Title_9
+  - first:
+      213: 3573680968826259303
+    second: New flower Title_10
+  - first:
+      213: 3286752123247675185
+    second: New flower Title_11
+  - first:
+      213: 5336386119733097752
+    second: New flower Title_12
+  - first:
+      213: 8078023380569578791
+    second: New flower Title_13
+  - first:
+      213: -2458338725705111196
+    second: New flower Title_14
+  - first:
+      213: -8961619326441403003
+    second: New flower Title_15
+  - first:
+      213: -168296127015367220
+    second: New flower Title_16
+  - first:
+      213: 3842168706100283942
+    second: New flower Title_17
+  - first:
+      213: -8258900638750284989
+    second: New flower Title_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: New flower Title_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1527
+        height: 993
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d300b4e1861ddee50800000000000000
+      internalID: 6840353654160687165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New flower Title_1
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 983
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf02f6ab2ee260d10800000000000000
+      internalID: 2091410628285505788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New flower Title_2
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 991
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61760e105bc3d4fc0800000000000000
+      internalID: -3509081786533517546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New flower Title_3
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 975
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb2d6dcfbacab5b0800000000000000
+      internalID: -5351742282042364955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New flower Title_4
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 967
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e678e60762048050800000000000000
+      internalID: 5801764861480826598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New flower Title_5
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 975
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6f74d2246028e80800000000000000
+      internalID: -8177967092054100296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New flower Title_6
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 951
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d033df4a55fbdead0800000000000000
+      internalID: -2671268629399653619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New flower Title_7
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 959
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5aabb97122344100800000000000000
+      internalID: 91253011811904091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New flower Title_8
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 961
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b52a10e6f02fa30800000000000000
+      internalID: 4247474363712035647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New flower Title_9
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 944
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10c3b960d44c65d0800000000000000
+      internalID: -3068001584228876261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New flower Title_10
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 928
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767867f28e3489130800000000000000
+      internalID: 3573680968826259303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New flower Title_11
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 927
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13740f264a3ec9d20800000000000000
+      internalID: 3286752123247675185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New flower Title_12
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 885
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815340b07e6ae0a40800000000000000
+      internalID: 5336386119733097752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New flower Title_13
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 197
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d56262777ea1070800000000000000
+      internalID: 8078023380569578791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New flower Title_14
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 51
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469a2cc24f932edd0800000000000000
+      internalID: -2458338725705111196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New flower Title_15
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 46
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d4f2b04bee1a380800000000000000
+      internalID: -8961619326441403003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New flower Title_16
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 47
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdcc2c60971aadf0800000000000000
+      internalID: -168296127015367220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New flower Title_17
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 39
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62aca3ed410225530800000000000000
+      internalID: 3842168706100283942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New flower Title_18
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 31
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343ea0860ad726d80800000000000000
+      internalID: -8258900638750284989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      New flower Title_0: 6840353654160687165
+      New flower Title_1: 2091410628285505788
+      New flower Title_10: 3573680968826259303
+      New flower Title_11: 3286752123247675185
+      New flower Title_12: 5336386119733097752
+      New flower Title_13: 8078023380569578791
+      New flower Title_14: -2458338725705111196
+      New flower Title_15: -8961619326441403003
+      New flower Title_16: -168296127015367220
+      New flower Title_17: 3842168706100283942
+      New flower Title_18: -8258900638750284989
+      New flower Title_2: -3509081786533517546
+      New flower Title_3: -5351742282042364955
+      New flower Title_4: 5801764861480826598
+      New flower Title_5: -8177967092054100296
+      New flower Title_6: -2671268629399653619
+      New flower Title_7: 91253011811904091
+      New flower Title_8: 4247474363712035647
+      New flower Title_9: -3068001584228876261
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

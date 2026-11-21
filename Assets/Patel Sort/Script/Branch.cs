@@ -1,4 +1,6 @@
-﻿using System.Collections;
+﻿using Cysharp.Threading.Tasks;
+using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using TMPro;
@@ -704,22 +706,26 @@ public class Branch : MonoBehaviour,IPointerClickHandler
         return topFlower.colorId;
     }
 
-    public bool TryChangeTopGrayFlowerColor(
+    public async void TryChangeTopGrayFlowerColor(
         FlowerColorId newColorId,
         FlowerDataSO spriteDatabase)
     {
         PetalFlower topFlower = GetTopFlower();
 
         if (topFlower == null)
-            return false;
+            return;
 
         if (topFlower.colorId != FlowerColorId.Gray)
-            return false;
+            return;
 
         topFlower.colorId = newColorId;
 
         Image image = topFlower.GetComponent<Image>();
-
+        topFlower.flowerFallEffect.Play();
+        topFlower.greenPlantAnimation.enabled = true;
+        topFlower.greenPlantAnimation.Play("OpenFlower");
+        await UniTask.Delay(TimeSpan.FromSeconds(0.6f));
+        topFlower.greenPlantAnimation.enabled = false;
         if (image != null && spriteDatabase != null)
         {
             topFlower.GetData(spriteDatabase.GetData(newColorId));
@@ -727,7 +733,7 @@ public class Branch : MonoBehaviour,IPointerClickHandler
             //image.sprite = spriteDatabase.GetData(newColorId).IdleSprite;
         }
 
-        return true;
+       
     }
     #endregion
 }

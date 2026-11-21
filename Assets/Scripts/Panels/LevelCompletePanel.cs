@@ -1,6 +1,9 @@
 using Cysharp.Threading.Tasks;
 using System.Threading.Tasks;
+using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class LevelCompletePanel : MonoBehaviour
 {
@@ -13,6 +16,13 @@ public class LevelCompletePanel : MonoBehaviour
     [SerializeField] private GameObject mainMenuButton;
     [SerializeField] private GameObject nextButton;
 
+    [Space(10)]
+    [Header("New Flower References")]
+    [SerializeField] private NewFlowerOpenPanel newFlowerPanel;
+    [SerializeField] private Image newFlowerFillImage;
+    [SerializeField] private Image newFlowerSilhouetteImage;
+    [SerializeField] private TextMeshProUGUI percentText;
+    bool isAnimationPlaying = false;
     private void OnEnable()
     {   
         ResetEffect();
@@ -28,9 +38,9 @@ public class LevelCompletePanel : MonoBehaviour
         lightEffect.transform.localScale = Vector3.zero;
         for (int i = 0; i < stars.Length; i++)
             stars[i].transform.localScale = Vector3.zero;
-        rewardButton.transform.localScale = Vector3.zero;
+       // rewardButton.transform.localScale = Vector3.zero;
         mainMenuButton.transform.localScale = Vector3.zero;
-        nextButton.transform.localScale = Vector3.zero;
+        //nextButton.transform.localScale = Vector3.zero;
     }
     async void ShowEffect()
     {
@@ -47,8 +57,47 @@ public class LevelCompletePanel : MonoBehaviour
         //    LeanTween.scale(rewardButton, Vector3.one * 1.1f, 0.5f).setLoopPingPong();
         //});
 
-        await UniTask.Delay(500);
-        LeanTween.scale(mainMenuButton, Vector3.one, 0.5f).setEase(LeanTweenType.easeOutBack).setDelay(1.2f);
-        LeanTween.scale(nextButton, Vector3.one, 0.5f).setEase(LeanTweenType.easeOutBack).setDelay(1.4f);
+        await UniTask.WaitUntil(() => isAnimationPlaying);
+        rewardButton.SetActive(true);
+        nextButton.SetActive(true);
+       // LeanTween.scale(mainMenuButton, Vector3.one, 0.5f).setEase(LeanTweenType.easeOutBack).setDelay(1.2f);
+       // LeanTween.scale(nextButton, Vector3.one, 0.5f).setEase(LeanTweenType.easeOutBack).setDelay(1.4f);
+    }
+    public async void ShowNewFlowerPanel(Sprite flowerSprite,Sprite flowerSilhouetteSprite,int levelIndex)
+    {
+        isAnimationPlaying = true;
+        await UniTask.Delay(1000);
+        newFlowerFillImage.sprite = flowerSprite;
+        newFlowerSilhouetteImage.sprite = flowerSilhouetteSprite;
+        int currentPercent = ((levelIndex % 10)-1) * 10; 
+        percentText.text = currentPercent.ToString("0%");
+        newFlowerFillImage.fillAmount = currentPercent / 100f;
+        FillAnimation(currentPercent);
+
+    }
+    void FillAnimation(float currentPercent)
+    {
+        float targetPercent = currentPercent+10;
+        LeanTween.value(gameObject, currentPercent, targetPercent, 1f).setOnUpdate((float val) =>
+        {
+            currentPercent = val;
+            newFlowerFillImage.fillAmount = currentPercent/100f;
+            percentText.text = "%"+(currentPercent).ToString("0");
+        }).setOnComplete(() =>
+        {
+            isAnimationPlaying = false;
+            if (targetPercent >= 10)
+            {
+                gameObject.SetActive(false);
+                newFlowerPanel.gameObject.SetActive(true);
+                newFlowerPanel.GetComponent<Animator>().Play("Open");
+                newFlowerPanel.SetFlowerData(flowerSprite: FlowerOpenManager.Instance.GetFlowerOpenSprite(GameData.GetFlowerIndex()), flowerName: FlowerOpenManager.Instance.GetFlowerOpenSprite(GameData.GetFlowerIndex()).name);
+                GameData.SetFlowerIndex(GameData.GetFlowerIndex() + 1);
+            }
+            else
+            {
+                newFlowerPanel.gameObject.SetActive(false);
+            }
+        });
     }
 }

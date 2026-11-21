@@ -1,0 +1,407 @@
+fileFormatVersion: 2
+guid: 38bce2c5e56652b47be3d53186c57381
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9122639371244566315
+    second: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_0"
+  - first:
+      213: -6168560359230404663
+    second: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_1"
+  - first:
+      213: 3414266981496465164
+    second: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_2"
+  - first:
+      213: 9050920309388047355
+    second: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_3"
+  - first:
+      213: 4210918946788880859
+    second: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_4"
+  - first:
+      213: 3584901090159198064
+    second: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_5"
+  - first:
+      213: -3142320325566655098
+    second: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_6"
+  - first:
+      213: 729205663478510768
+    second: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_7"
+  - first:
+      213: 4880567795610699646
+    second: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_8"
+  - first:
+      213: 3089000669401272254
+    second: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_9"
+  - first:
+      213: 777412278084927360
+    second: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_10"
+  - first:
+      213: -5620756938179002914
+    second: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_11"
+  - first:
+      213: -6384305302750234052
+    second: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_12"
+  - first:
+      213: 445325201404144675
+    second: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_13"
+  - first:
+      213: -7320170851095351302
+    second: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_14"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_0"
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 551
+        width: 307
+        height: 392
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d889fe53dfd56180800000000000000
+      internalID: -9122639371244566315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_1"
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 552
+        width: 307
+        height: 392
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c70484290fd46aa0800000000000000
+      internalID: -6168560359230404663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_2"
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 552
+        width: 307
+        height: 392
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c072178eab9e16f20800000000000000
+      internalID: 3414266981496465164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_3"
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 552
+        width: 307
+        height: 392
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3717b41145b9d70800000000000000
+      internalID: 9050920309388047355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_4"
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 549
+        width: 307
+        height: 392
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd13051c870307a30800000000000000
+      internalID: 4210918946788880859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_5"
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 97
+        width: 307
+        height: 392
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f79d14c8020c130800000000000000
+      internalID: 3584901090159198064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_6"
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 103
+        width: 307
+        height: 392
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6851c18005c3464d0800000000000000
+      internalID: -3142320325566655098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_7"
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 106
+        width: 307
+        height: 392
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b4f6dbffa8ae1a00800000000000000
+      internalID: 729205663478510768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_8"
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 107
+        width: 307
+        height: 392
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77469f3d824bb340800000000000000
+      internalID: 4880567795610699646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_9"
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 110
+        width: 307
+        height: 392
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf4b9a1eb55eda20800000000000000
+      internalID: 3089000669401272254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 334bbdcc6ef29234bb86c1a6dd3fdfe5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":2.0},"gridSpriteSize":{"x":307.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_0": -9122639371244566315
+      "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_1": -6168560359230404663
+      "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_2": 3414266981496465164
+      "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_3": 9050920309388047355
+      "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_4": 4210918946788880859
+      "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_5": 3584901090159198064
+      "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_6": -3142320325566655098
+      "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_7": 729205663478510768
+      "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_8": 4880567795610699646
+      "Uykulu Lotus \xC7i\xE7ekleri Izgara Seti_9": 3089000669401272254
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

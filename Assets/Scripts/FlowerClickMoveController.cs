@@ -500,7 +500,7 @@ public class FlowerClickMoveController : MonoBehaviour
         {
             PetalFlower flower = moveGroupBottomToTop[i];
             flower.SetSelected(true);
-            flower.CancelSelectImageAnimation();
+           // flower.CancelSelectImageAnimation();
             // DEGISIKLIK: Bos hedef dalin 0, 1, 2... slotlarina sirayla gider.
             // Kismen dolu hedefte ise ilk bos slottan devam eder.
             int targetSlotIndex = targetStartIndex + i;

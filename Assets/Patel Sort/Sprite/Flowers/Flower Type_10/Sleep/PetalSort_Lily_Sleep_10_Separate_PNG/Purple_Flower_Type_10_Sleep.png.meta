@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: 2fe6e9968d0ca5840b4093aa50699cd8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2645612180716500136
+    second: 08_Purple_Mor_0
+  - first:
+      213: -5956608952238234389
+    second: 08_Purple_Mor_1
+  - first:
+      213: -3101504440469633710
+    second: 08_Purple_Mor_2
+  - first:
+      213: -7468433876147524010
+    second: 08_Purple_Mor_3
+  - first:
+      213: 2025612542193900475
+    second: 08_Purple_Mor_4
+  - first:
+      213: 2335611782209320560
+    second: 08_Purple_Mor_5
+  - first:
+      213: 4284890965884121938
+    second: 08_Purple_Mor_6
+  - first:
+      213: 1807495720322325579
+    second: 08_Purple_Mor_7
+  - first:
+      213: 6108892522488560738
+    second: 08_Purple_Mor_8
+  - first:
+      213: -6445326742634551931
+    second: 08_Purple_Mor_9
+  - first:
+      213: 5376674314105609053
+    second: 08_Purple_Mor_10
+  - first:
+      213: 378431147135693597
+    second: 08_Purple_Mor_11
+  - first:
+      213: 2478208942992794015
+    second: 08_Purple_Mor_12
+  - first:
+      213: -8154819876937190208
+    second: 08_Purple_Mor_13
+  - first:
+      213: 7300733834871080137
+    second: 08_Purple_Mor_14
+  - first:
+      213: -5244363872468429040
+    second: 08_Purple_Mor_15
+  - first:
+      213: 4108878439512473685
+    second: 08_Purple_Mor_16
+  - first:
+      213: -5564670797992040753
+    second: 08_Purple_Mor_17
+  - first:
+      213: -5116242854854848311
+    second: 08_Purple_Mor_18
+  - first:
+      213: 3997181659186343591
+    second: 08_Purple_Mor_19
+  - first:
+      213: 5979628367757714359
+    second: 08_Purple_Mor_20
+  - first:
+      213: -6446110021232493302
+    second: 08_Purple_Mor_21
+  - first:
+      213: 8011575762374017658
+    second: 08_Purple_Mor_22
+  - first:
+      213: -636077170391370657
+    second: 08_Purple_Mor_23
+  - first:
+      213: 315500103496905296
+    second: 08_Purple_Mor_24
+  - first:
+      213: -3308653309776232008
+    second: 08_Purple_Mor_25
+  - first:
+      213: -12608004727971644
+    second: 08_Purple_Mor_26
+  - first:
+      213: -1959381781895177377
+    second: 08_Purple_Mor_27
+  - first:
+      213: 2409293226411333247
+    second: 08_Purple_Mor_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 08_Purple_Mor_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1239
+        height: 1234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4bd05e24a17b420800000000000000
+      internalID: 2645612180716500136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_1
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 1193
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4ade7a7bfd55da0800000000000000
+      internalID: -5956608952238234389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_2
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 1189
+        width: 43
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255c284d42e35f4d0800000000000000
+      internalID: -3101504440469633710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_3
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 1092
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65eabb785faca5890800000000000000
+      internalID: -7468433876147524010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_4
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 1080
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb1b0effdb6c1c10800000000000000
+      internalID: 2025612542193900475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_5
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 1036
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 076bdc39a82c96020800000000000000
+      internalID: 2335611782209320560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_6
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 1070
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253bdc291adf67b30800000000000000
+      internalID: 4284890965884121938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_7
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 1076
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4cd9d6f7c3851910800000000000000
+      internalID: 1807495720322325579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_8
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 1047
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c78f5026527c450800000000000000
+      internalID: 6108892522488560738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_9
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 1015
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58521f3f9799d86a0800000000000000
+      internalID: -6445326742634551931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_10
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 953
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b5b354dc8cd9a40800000000000000
+      internalID: 5376674314105609053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_11
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 947
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1377f09f15704500800000000000000
+      internalID: 378431147135693597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_12
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 879
+        width: 21
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91284e47ed546220800000000000000
+      internalID: 2478208942992794015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 890
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c43ddb278244de80800000000000000
+      internalID: -8154819876937190208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_14
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 899
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c48a2bedba615560800000000000000
+      internalID: 7300733834871080137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_15
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 857
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01790a408d64837b0800000000000000
+      internalID: -5244363872468429040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_16
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 833
+        width: 38
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5500764cb2ba50930800000000000000
+      internalID: 4108878439512473685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_17
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 524
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6e1b1646156c2b0800000000000000
+      internalID: -5564670797992040753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 333
+        width: 5
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c01fb30b347ff8b0800000000000000
+      internalID: -5116242854854848311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_19
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 294
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae22828a87d87730800000000000000
+      internalID: 3997181659186343591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_20
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 294
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b32c0da158ebf250800000000000000
+      internalID: 5979628367757714359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_21
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 290
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0df951b611da86a0800000000000000
+      internalID: -6446110021232493302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_22
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 288
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72ce6f65b5de2f60800000000000000
+      internalID: 8011575762374017658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_23
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 216
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5436110f233c27f0800000000000000
+      internalID: -636077170391370657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_24
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 210
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052388b2ca1e06400800000000000000
+      internalID: 315500103496905296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_25
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 214
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b10ed1485d4512d0800000000000000
+      internalID: -3308653309776232008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_26
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 115
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0ecd4261533dff0800000000000000
+      internalID: -12608004727971644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_27
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b14ce86a0eec4e0800000000000000
+      internalID: -1959381781895177377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Purple_Mor_28
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 87
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f769008ac678f6120800000000000000
+      internalID: 2409293226411333247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      08_Purple_Mor_0: 2645612180716500136
+      08_Purple_Mor_1: -5956608952238234389
+      08_Purple_Mor_10: 5376674314105609053
+      08_Purple_Mor_11: 378431147135693597
+      08_Purple_Mor_12: 2478208942992794015
+      08_Purple_Mor_13: -8154819876937190208
+      08_Purple_Mor_14: 7300733834871080137
+      08_Purple_Mor_15: -5244363872468429040
+      08_Purple_Mor_16: 4108878439512473685
+      08_Purple_Mor_17: -5564670797992040753
+      08_Purple_Mor_18: -5116242854854848311
+      08_Purple_Mor_19: 3997181659186343591
+      08_Purple_Mor_2: -3101504440469633710
+      08_Purple_Mor_20: 5979628367757714359
+      08_Purple_Mor_21: -6446110021232493302
+      08_Purple_Mor_22: 8011575762374017658
+      08_Purple_Mor_23: -636077170391370657
+      08_Purple_Mor_24: 315500103496905296
+      08_Purple_Mor_25: -3308653309776232008
+      08_Purple_Mor_26: -12608004727971644
+      08_Purple_Mor_27: -1959381781895177377
+      08_Purple_Mor_28: 2409293226411333247
+      08_Purple_Mor_3: -7468433876147524010
+      08_Purple_Mor_4: 2025612542193900475
+      08_Purple_Mor_5: 2335611782209320560
+      08_Purple_Mor_6: 4284890965884121938
+      08_Purple_Mor_7: 1807495720322325579
+      08_Purple_Mor_8: 6108892522488560738
+      08_Purple_Mor_9: -6445326742634551931
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

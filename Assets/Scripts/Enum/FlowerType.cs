@@ -1,9 +1,20 @@
 public enum FlowerType
 {
     None,
-    Rose,
-    Tulip,
+    Aster,
+    ForgetMeNot,
+    BelifFlower,
+    Daffodil,
     Daisy,
-    Sunflower,
-    Lily
+    Hibiscus,
+    Lavander,
+    Lily,
+    Orchid,
+    Rose,
+   Sunflower,
+    Tulip,
+    Lotus
+   
+    
+
 }

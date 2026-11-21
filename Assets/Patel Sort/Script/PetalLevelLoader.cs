@@ -25,7 +25,7 @@ public class PetalLevelLoader : MonoBehaviour
     [SerializeField] private PetalPotManager petalPotManager;
     [Header("Prefab ve Sprite")]
     [SerializeField] private PetalFlower flowerPrefab;
-    [SerializeField] private FlowerDataSO flowerSpriteDatabase;
+    [SerializeField] private FlowerDataSO[] flowerSpriteDatabase;
 
     [Header("UI")]
     [SerializeField] private TMPro.TextMeshProUGUI levelText;
@@ -161,7 +161,7 @@ public class PetalLevelLoader : MonoBehaviour
                 columnData,
                 currentLevelData.LevelData[i].hiddenFlowerTargetColor,
                 flowerPrefab,
-                flowerSpriteDatabase
+                flowerSpriteDatabase[GameData.GetFlowerSelected()]
 
             );
         }
@@ -198,7 +198,7 @@ public class PetalLevelLoader : MonoBehaviour
             extraColumn,
             extraColumn.hiddenFlowerTargetColor,
             flowerPrefab,
-            flowerSpriteDatabase
+            flowerSpriteDatabase[GameData.GetFlowerSelected()]
 
 
         );

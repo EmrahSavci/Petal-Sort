@@ -9,6 +9,8 @@ public static class GameData
     public const string MusicKey = "Settings.MusicEnabled";
     public const string VibrationKey = "Settings.VibrationEnabled";
     public const string TutorialCompletedKey = "Tutorial.FirstGame.Completed";
+    public const string FlowerIndexKey = "FlowerIndex";
+    public const string FlowerSelectedKey = "FlowerSelected";
     public static bool TutorialCompleted => PlayerPrefs.GetInt(TutorialCompletedKey, 0) == 1;
     public static void CompleteTutorial() { PlayerPrefs.SetInt(TutorialCompletedKey, 1); PlayerPrefs.Save(); }
     public static event Action Changed;
@@ -35,6 +37,26 @@ public static class GameData
     {
         PlayerPrefs.SetInt(LevelKey, Mathf.Max(1, level));
         Save();
+    }
+    //Yeni çiçek açıldığında çiçek panelinde gösterilecek çiçeğin indexini kaydetmek için kullanılır.
+    public static void SetFlowerIndex(int index)
+    {
+        PlayerPrefs.SetInt(FlowerIndexKey, Mathf.Max(0, index));
+        Save();
+    }
+    public static int GetFlowerIndex()
+    {
+        return PlayerPrefs.GetInt(FlowerIndexKey, 0);
+    }
+    //Collection panelinde seçili çiçeğin indexini kaydetmek için kullanılır.
+    public static void SetFlowerSelected(int index)
+    {
+        PlayerPrefs.SetInt(FlowerSelectedKey, Mathf.Max(0, index));
+        Save();
+    }
+    public static int GetFlowerSelected()
+    {
+        return PlayerPrefs.GetInt(FlowerSelectedKey, 0);
     }
     public static bool GetSetting(string key) => PlayerPrefs.GetInt(key, 1) != 0;
     public static void SetSetting(string key, bool enabled)

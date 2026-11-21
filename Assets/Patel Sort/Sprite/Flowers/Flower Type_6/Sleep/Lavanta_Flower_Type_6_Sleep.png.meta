@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: 5a8ab6efa53d15741ad55bc13a747dbe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1812095658697827828
+    second: Lavanta_Flower_Type_6_Selected_0
+  - first:
+      213: 4485910268623601840
+    second: Lavanta_Flower_Type_6_Selected_1
+  - first:
+      213: 5949147455255950135
+    second: Lavanta_Flower_Type_6_Selected_2
+  - first:
+      213: 1573782282734785261
+    second: Lavanta_Flower_Type_6_Selected_3
+  - first:
+      213: -8414734569709882058
+    second: Lavanta_Flower_Type_6_Selected_4
+  - first:
+      213: -6620218139561009237
+    second: Lavanta_Flower_Type_6_Selected_5
+  - first:
+      213: 3064366934477227572
+    second: Lavanta_Flower_Type_6_Selected_6
+  - first:
+      213: 4971830467459813963
+    second: Lavanta_Flower_Type_6_Selected_7
+  - first:
+      213: -7107782602712398836
+    second: Lavanta_Flower_Type_6_Selected_8
+  - first:
+      213: -6038308939839654966
+    second: Lavanta_Flower_Type_6_Selected_9
+  - first:
+      213: -5942444946587675299
+    second: Lavanta_Flower_Type_6_Selected_10
+  - first:
+      213: -2739790377907806281
+    second: Lavanta_Flower_Type_6_Selected_11
+  - first:
+      213: -3457996181734967048
+    second: Lavanta_Flower_Type_6_Selected_12
+  - first:
+      213: 8170598030282234698
+    second: Lavanta_Flower_Type_6_Selected_13
+  - first:
+      213: -4031466205157038369
+    second: Lavanta_Flower_Type_6_Selected_14
+  - first:
+      213: -5192193747285605544
+    second: Lavanta_Flower_Type_6_Selected_15
+  - first:
+      213: -1667707472444970240
+    second: Lavanta_Flower_Type_6_Selected_16
+  - first:
+      213: 4354617375713575947
+    second: Lavanta_Flower_Type_6_Selected_17
+  - first:
+      213: -1036071271537649658
+    second: Lavanta_Flower_Type_6_Selected_18
+  - first:
+      213: -7982816236493327019
+    second: Lavanta_Flower_Type_6_Selected_19
+  - first:
+      213: 6462604678857355235
+    second: Lavanta_Flower_Type_6_Selected_20
+  - first:
+      213: -8792448832500119048
+    second: Lavanta_Flower_Type_6_Selected_21
+  - first:
+      213: -4519202568987302098
+    second: Lavanta_Flower_Type_6_Selected_22
+  - first:
+      213: 5950624224104764170
+    second: Lavanta_Flower_Type_6_Selected_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1211
+        height: 1246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ad94c69942ad6e0800000000000000
+      internalID: -1812095658697827828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_1
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 1241
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b046973f97214e30800000000000000
+      internalID: 4485910268623601840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_2
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 1241
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73333f2371e9f8250800000000000000
+      internalID: 5949147455255950135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_3
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1197
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2d53cd5a237d510800000000000000
+      internalID: 1573782282734785261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_4
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1208
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6353e35fd7bd83b80800000000000000
+      internalID: -8414734569709882058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_5
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 1189
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf5edf6da24024a0800000000000000
+      internalID: -6620218139561009237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_6
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 795
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436c7febd71d68a20800000000000000
+      internalID: 3064366934477227572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_7
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 796
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b421860e77d7ff440800000000000000
+      internalID: 4971830467459813963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_8
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 799
+        width: 75
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0440a8a1651c5d90800000000000000
+      internalID: -7107782602712398836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_9
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 747
+        width: 56
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3bac4f20e933ca0800000000000000
+      internalID: -6038308939839654966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_10
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 786
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5593553ec1388da0800000000000000
+      internalID: -5942444946587675299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_11
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 722
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf95c5da2f4af9d0800000000000000
+      internalID: -2739790377907806281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_12
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 320
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8b7014bcab200d0800000000000000
+      internalID: -3457996181734967048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_13
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 87
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b9a7d6e9bc36170800000000000000
+      internalID: 8170598030282234698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_14
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 95
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd66f9598da5d08c0800000000000000
+      internalID: -4031466205157038369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_15
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 79
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8538908db4f91f7b0800000000000000
+      internalID: -5192193747285605544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_16
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 87
+        width: 47
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b27a3c3ec1bd8e0800000000000000
+      internalID: -1667707472444970240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_17
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 71
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04c6247e65be6c30800000000000000
+      internalID: 4354617375713575947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_18
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 85
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608d20afaa22f91f0800000000000000
+      internalID: -1036071271537649658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_19
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 87
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555389c7de6573190800000000000000
+      internalID: -7982816236493327019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_20
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 29
+        width: 48
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3efe11f07b8cfa950800000000000000
+      internalID: 6462604678857355235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_21
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 73
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f948090f52faf580800000000000000
+      internalID: -8792448832500119048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_22
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 17
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27aa7f05319841c0800000000000000
+      internalID: -4519202568987302098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lavanta_Flower_Type_6_Selected_23
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 13
+        width: 86
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03599d343dd49250800000000000000
+      internalID: 5950624224104764170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lavanta_Flower_Type_6_Selected_0: -1812095658697827828
+      Lavanta_Flower_Type_6_Selected_1: 4485910268623601840
+      Lavanta_Flower_Type_6_Selected_10: -5942444946587675299
+      Lavanta_Flower_Type_6_Selected_11: -2739790377907806281
+      Lavanta_Flower_Type_6_Selected_12: -3457996181734967048
+      Lavanta_Flower_Type_6_Selected_13: 8170598030282234698
+      Lavanta_Flower_Type_6_Selected_14: -4031466205157038369
+      Lavanta_Flower_Type_6_Selected_15: -5192193747285605544
+      Lavanta_Flower_Type_6_Selected_16: -1667707472444970240
+      Lavanta_Flower_Type_6_Selected_17: 4354617375713575947
+      Lavanta_Flower_Type_6_Selected_18: -1036071271537649658
+      Lavanta_Flower_Type_6_Selected_19: -7982816236493327019
+      Lavanta_Flower_Type_6_Selected_2: 5949147455255950135
+      Lavanta_Flower_Type_6_Selected_20: 6462604678857355235
+      Lavanta_Flower_Type_6_Selected_21: -8792448832500119048
+      Lavanta_Flower_Type_6_Selected_22: -4519202568987302098
+      Lavanta_Flower_Type_6_Selected_23: 5950624224104764170
+      Lavanta_Flower_Type_6_Selected_3: 1573782282734785261
+      Lavanta_Flower_Type_6_Selected_4: -8414734569709882058
+      Lavanta_Flower_Type_6_Selected_5: -6620218139561009237
+      Lavanta_Flower_Type_6_Selected_6: 3064366934477227572
+      Lavanta_Flower_Type_6_Selected_7: 4971830467459813963
+      Lavanta_Flower_Type_6_Selected_8: -7107782602712398836
+      Lavanta_Flower_Type_6_Selected_9: -6038308939839654966
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: 739c91dd45002e34ea154a879a0d10b8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3072990464676693507
+    second: 03_Green_Yesil_0
+  - first:
+      213: 5325840881391839747
+    second: 03_Green_Yesil_1
+  - first:
+      213: -8519946676708801275
+    second: 03_Green_Yesil_2
+  - first:
+      213: -4750238417881963563
+    second: 03_Green_Yesil_3
+  - first:
+      213: -1999856799306005484
+    second: 03_Green_Yesil_4
+  - first:
+      213: -7199934881714687200
+    second: 03_Green_Yesil_5
+  - first:
+      213: -1670685612964447543
+    second: 03_Green_Yesil_6
+  - first:
+      213: -6815326033173335606
+    second: 03_Green_Yesil_7
+  - first:
+      213: 5292834534344339749
+    second: 03_Green_Yesil_8
+  - first:
+      213: 1908971316599944722
+    second: 03_Green_Yesil_9
+  - first:
+      213: 4368326518448271675
+    second: 03_Green_Yesil_10
+  - first:
+      213: -6604053333646238647
+    second: 03_Green_Yesil_11
+  - first:
+      213: 4551304000518305481
+    second: 03_Green_Yesil_12
+  - first:
+      213: -8854212869059028422
+    second: 03_Green_Yesil_13
+  - first:
+      213: -3688896412336265509
+    second: 03_Green_Yesil_14
+  - first:
+      213: -6022312713331313358
+    second: 03_Green_Yesil_15
+  - first:
+      213: -1245999653224103462
+    second: 03_Green_Yesil_16
+  - first:
+      213: -8516390672962233007
+    second: 03_Green_Yesil_17
+  - first:
+      213: -6340384047383529766
+    second: 03_Green_Yesil_18
+  - first:
+      213: 5952960813892383010
+    second: 03_Green_Yesil_19
+  - first:
+      213: 5831625363404538771
+    second: 03_Green_Yesil_20
+  - first:
+      213: 2523473877755241994
+    second: 03_Green_Yesil_21
+  - first:
+      213: 8422546070048264197
+    second: 03_Green_Yesil_22
+  - first:
+      213: -2940782184831594276
+    second: 03_Green_Yesil_23
+  - first:
+      213: -6707103025330147024
+    second: 03_Green_Yesil_24
+  - first:
+      213: 850766224411642030
+    second: 03_Green_Yesil_25
+  - first:
+      213: -5811398026395878337
+    second: 03_Green_Yesil_26
+  - first:
+      213: -8443800523085569779
+    second: 03_Green_Yesil_27
+  - first:
+      213: 8989826682327273977
+    second: 03_Green_Yesil_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 03_Green_Yesil_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1239
+        height: 1234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df978ca247b8a55d0800000000000000
+      internalID: -3072990464676693507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_1
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 1193
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a2d99601039e940800000000000000
+      internalID: 5325840881391839747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_2
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 1189
+        width: 43
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505808d53a113c980800000000000000
+      internalID: -8519946676708801275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_3
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 1092
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d36bb7a353c31eb0800000000000000
+      internalID: -4750238417881963563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_4
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 1080
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41447b336d41f34e0800000000000000
+      internalID: -1999856799306005484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_5
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 1036
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023b3793f51b41c90800000000000000
+      internalID: -7199934881714687200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_6
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 1070
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9caf5e3694880d8e0800000000000000
+      internalID: -1670685612964447543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_7
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 1076
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac13b3cf4191b61a0800000000000000
+      internalID: -6815326033173335606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_8
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 1047
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 521b38267fce37940800000000000000
+      internalID: 5292834534344339749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_9
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 1015
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216795c5c470e7a10800000000000000
+      internalID: 1908971316599944722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_10
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 953
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31370bf2d96f9c30800000000000000
+      internalID: 4368326518448271675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_11
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 947
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c184a9b70b954a0800000000000000
+      internalID: -6604053333646238647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_12
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 879
+        width: 21
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c635b7efda792f30800000000000000
+      internalID: 4551304000518305481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 890
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a5b06ae448f1580800000000000000
+      internalID: -8854212869059028422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_14
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 899
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6eb71f1486eccc0800000000000000
+      internalID: -3688896412336265509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_15
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 857
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235719bae727c6ca0800000000000000
+      internalID: -6022312713331313358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_16
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 833
+        width: 38
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1415fbae155bee0800000000000000
+      internalID: -1245999653224103462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_17
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 524
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15dd2a10ec3bfc980800000000000000
+      internalID: -8516390672962233007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 333
+        width: 5
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6b62c3d4e6208a0800000000000000
+      internalID: -6340384047383529766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_19
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 294
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22130e1f15a2d9250800000000000000
+      internalID: 5952960813892383010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_20
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 294
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393c2e8ee581ee050800000000000000
+      internalID: 5831625363404538771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_21
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 290
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0624933f1e250320800000000000000
+      internalID: 2523473877755241994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_22
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 288
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500d691b605e2e470800000000000000
+      internalID: 8422546070048264197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_23
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 216
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0d05f0f2e3037d0800000000000000
+      internalID: -2940782184831594276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_24
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 210
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031bf3f85559be2a0800000000000000
+      internalID: -6707103025330147024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_25
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 214
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8c4f0af578ecb00800000000000000
+      internalID: 850766224411642030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_26
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 115
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c744cf844c95fa0800000000000000
+      internalID: -5811398026395878337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_27
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d012a33592891da80800000000000000
+      internalID: -8443800523085569779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Green_Yesil_28
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 87
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f11278ccb742cc70800000000000000
+      internalID: 8989826682327273977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      03_Green_Yesil_0: -3072990464676693507
+      03_Green_Yesil_1: 5325840881391839747
+      03_Green_Yesil_10: 4368326518448271675
+      03_Green_Yesil_11: -6604053333646238647
+      03_Green_Yesil_12: 4551304000518305481
+      03_Green_Yesil_13: -8854212869059028422
+      03_Green_Yesil_14: -3688896412336265509
+      03_Green_Yesil_15: -6022312713331313358
+      03_Green_Yesil_16: -1245999653224103462
+      03_Green_Yesil_17: -8516390672962233007
+      03_Green_Yesil_18: -6340384047383529766
+      03_Green_Yesil_19: 5952960813892383010
+      03_Green_Yesil_2: -8519946676708801275
+      03_Green_Yesil_20: 5831625363404538771
+      03_Green_Yesil_21: 2523473877755241994
+      03_Green_Yesil_22: 8422546070048264197
+      03_Green_Yesil_23: -2940782184831594276
+      03_Green_Yesil_24: -6707103025330147024
+      03_Green_Yesil_25: 850766224411642030
+      03_Green_Yesil_26: -5811398026395878337
+      03_Green_Yesil_27: -8443800523085569779
+      03_Green_Yesil_28: 8989826682327273977
+      03_Green_Yesil_3: -4750238417881963563
+      03_Green_Yesil_4: -1999856799306005484
+      03_Green_Yesil_5: -7199934881714687200
+      03_Green_Yesil_6: -1670685612964447543
+      03_Green_Yesil_7: -6815326033173335606
+      03_Green_Yesil_8: 5292834534344339749
+      03_Green_Yesil_9: 1908971316599944722
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

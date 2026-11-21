@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: ea0bf9a9bbee3694f9d6f4e3e04bf707
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4250086711285239478
+    second: PetalSort_Tomurcuk_Acilis_05_0
+  - first:
+      213: 3354826235489954481
+    second: PetalSort_Tomurcuk_Acilis_05_1
+  - first:
+      213: 6272049414280920866
+    second: PetalSort_Tomurcuk_Acilis_05_2
+  - first:
+      213: 3180577324359373853
+    second: PetalSort_Tomurcuk_Acilis_05_3
+  - first:
+      213: 2691214789483542222
+    second: PetalSort_Tomurcuk_Acilis_05_4
+  - first:
+      213: 552577702493253504
+    second: PetalSort_Tomurcuk_Acilis_05_5
+  - first:
+      213: 148029216783722810
+    second: PetalSort_Tomurcuk_Acilis_05_6
+  - first:
+      213: -7201168993151030847
+    second: PetalSort_Tomurcuk_Acilis_05_7
+  - first:
+      213: -647736815861229777
+    second: PetalSort_Tomurcuk_Acilis_05_8
+  - first:
+      213: 4244844437189138311
+    second: PetalSort_Tomurcuk_Acilis_05_9
+  - first:
+      213: 3753178698078076722
+    second: PetalSort_Tomurcuk_Acilis_05_10
+  - first:
+      213: 3345923790294230016
+    second: PetalSort_Tomurcuk_Acilis_05_11
+  - first:
+      213: 3738145662592797282
+    second: PetalSort_Tomurcuk_Acilis_05_12
+  - first:
+      213: 1914838136215147433
+    second: PetalSort_Tomurcuk_Acilis_05_13
+  - first:
+      213: 2275546844156764452
+    second: PetalSort_Tomurcuk_Acilis_05_14
+  - first:
+      213: 8746128015839412866
+    second: PetalSort_Tomurcuk_Acilis_05_15
+  - first:
+      213: 431501174546068448
+    second: PetalSort_Tomurcuk_Acilis_05_16
+  - first:
+      213: -1362161708929793900
+    second: PetalSort_Tomurcuk_Acilis_05_17
+  - first:
+      213: -4212358626739631288
+    second: PetalSort_Tomurcuk_Acilis_05_18
+  - first:
+      213: 5006777166292898739
+    second: PetalSort_Tomurcuk_Acilis_05_19
+  - first:
+      213: -4364279024924022112
+    second: PetalSort_Tomurcuk_Acilis_05_20
+  - first:
+      213: 8316189126617440159
+    second: PetalSort_Tomurcuk_Acilis_05_21
+  - first:
+      213: 1636322721024261070
+    second: PetalSort_Tomurcuk_Acilis_05_22
+  - first:
+      213: 8415014698841930604
+    second: PetalSort_Tomurcuk_Acilis_05_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1020
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a413c3d67a8a405c0800000000000000
+      internalID: -4250086711285239478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_1
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 0
+        width: 1170
+        height: 1254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba2a81cfacbe8e20800000000000000
+      internalID: 3354826235489954481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 7
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f39e726bbca0750800000000000000
+      internalID: 6272049414280920866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 884
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d145a1f993ea32c20800000000000000
+      internalID: 3180577324359373853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_4
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 804
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6b175a79d195520800000000000000
+      internalID: 2691214789483542222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 617
+        width: 30
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f69e32e762ba700800000000000000
+      internalID: 552577702493253504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 425
+        width: 7
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39e5c2d9c7ed0200800000000000000
+      internalID: 148029216783722810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_7
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 481
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9eca344fe401c90800000000000000
+      internalID: -7201168993151030847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 453
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2716ae3cc6c207f0800000000000000
+      internalID: -647736815861229777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_9
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 447
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78793758687b8ea30800000000000000
+      internalID: 4244844437189138311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 368
+        width: 7
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23fb1850428f51430800000000000000
+      internalID: 3753178698078076722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 345
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0042406b5fb1f6e20800000000000000
+      internalID: 3345923790294230016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 278
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ac281bcaf80e330800000000000000
+      internalID: 3738145662592797282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 38
+        width: 24
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3997fb32fd29a10800000000000000
+      internalID: 1914838136215147433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_14
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 118
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421a9b36ccd549f10800000000000000
+      internalID: 2275546844156764452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_15
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 95
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2824338671d706970800000000000000
+      internalID: 8746128015839412866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_16
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 96
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e37bf438000df500800000000000000
+      internalID: 431501174546068448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_17
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 106
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490c99c8421a81de0800000000000000
+      internalID: -1362161708929793900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_18
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 106
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84bc1a2a522ba85c0800000000000000
+      internalID: -4212358626739631288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_19
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 95
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3dc624e45ab7540800000000000000
+      internalID: 5006777166292898739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_20
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 95
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa27ba8957fe63c0800000000000000
+      internalID: -4364279024924022112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_21
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 72
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f9ff813f9096370800000000000000
+      internalID: 8316189126617440159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_22
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 72
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb3d8c58d265b610800000000000000
+      internalID: 1636322721024261070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PetalSort_Tomurcuk_Acilis_05_23
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6bf920b84328c470800000000000000
+      internalID: 8415014698841930604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PetalSort_Tomurcuk_Acilis_05_0: -4250086711285239478
+      PetalSort_Tomurcuk_Acilis_05_1: 3354826235489954481
+      PetalSort_Tomurcuk_Acilis_05_10: 3753178698078076722
+      PetalSort_Tomurcuk_Acilis_05_11: 3345923790294230016
+      PetalSort_Tomurcuk_Acilis_05_12: 3738145662592797282
+      PetalSort_Tomurcuk_Acilis_05_13: 1914838136215147433
+      PetalSort_Tomurcuk_Acilis_05_14: 2275546844156764452
+      PetalSort_Tomurcuk_Acilis_05_15: 8746128015839412866
+      PetalSort_Tomurcuk_Acilis_05_16: 431501174546068448
+      PetalSort_Tomurcuk_Acilis_05_17: -1362161708929793900
+      PetalSort_Tomurcuk_Acilis_05_18: -4212358626739631288
+      PetalSort_Tomurcuk_Acilis_05_19: 5006777166292898739
+      PetalSort_Tomurcuk_Acilis_05_2: 6272049414280920866
+      PetalSort_Tomurcuk_Acilis_05_20: -4364279024924022112
+      PetalSort_Tomurcuk_Acilis_05_21: 8316189126617440159
+      PetalSort_Tomurcuk_Acilis_05_22: 1636322721024261070
+      PetalSort_Tomurcuk_Acilis_05_23: 8415014698841930604
+      PetalSort_Tomurcuk_Acilis_05_3: 3180577324359373853
+      PetalSort_Tomurcuk_Acilis_05_4: 2691214789483542222
+      PetalSort_Tomurcuk_Acilis_05_5: 552577702493253504
+      PetalSort_Tomurcuk_Acilis_05_6: 148029216783722810
+      PetalSort_Tomurcuk_Acilis_05_7: -7201168993151030847
+      PetalSort_Tomurcuk_Acilis_05_8: -647736815861229777
+      PetalSort_Tomurcuk_Acilis_05_9: 4244844437189138311
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

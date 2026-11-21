@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c1027ebb81d4be49beeb7728f748ee3, type: 3}
+  m_Name: Flower_Type_9
+  m_EditorClassIdentifier: Assembly-CSharp::FlowerDataSO
+  FlowerType: 5
+  flowerDatas:
+  - ColorId: 0
+    SleepSprite: {fileID: 21300000, guid: d32145b3b80dd714dbb638825b16abb0, type: 3}
+    IdleSprite: {fileID: 21300000, guid: 1a715912c5be5f54cbb3ebdd185ca99c, type: 3}
+    SelectSprite: {fileID: 21300000, guid: 4d315aeab0633324ab0fc9ecfca44a3f, type: 3}
+    ParticleColor: {r: 0.0055321376, g: 0.7249056, b: 0.97735846, a: 1}
+  - ColorId: 1
+    SleepSprite: {fileID: 21300000, guid: 74377c96dc5e65a4eb8c96c5de630c18, type: 3}
+    IdleSprite: {fileID: 21300000, guid: 99f4e8a26b908674198549fefd2899e7, type: 3}
+    SelectSprite: {fileID: 21300000, guid: 9b3eb231b6cb86446a4df9082c657716, type: 3}
+    ParticleColor: {r: 0.9607844, g: 0.3372549, b: 0.6039216, a: 1}
+  - ColorId: 2
+    SleepSprite: {fileID: 21300000, guid: e244e8c9d21bd814e853f9a36f992cd4, type: 3}
+    IdleSprite: {fileID: 21300000, guid: 58f2671af7d99814bbe7ee2e9309dc50, type: 3}
+    SelectSprite: {fileID: 21300000, guid: 0c478ed2695335e4298d307498b199c3, type: 3}
+    ParticleColor: {r: 0.9803922, g: 0.79215693, b: 0.2392157, a: 1}
+  - ColorId: 3
+    SleepSprite: {fileID: 21300000, guid: bc7bb640955ae9448943199d33d86c31, type: 3}
+    IdleSprite: {fileID: 21300000, guid: 5523c5d07c53bd642b5c503a22e55775, type: 3}
+    SelectSprite: {fileID: 21300000, guid: 44208bfef18918b41961f83927510e99, type: 3}
+    ParticleColor: {r: 0.8705883, g: 0.41176474, b: 0.10588236, a: 1}
+  - ColorId: 4
+    SleepSprite: {fileID: 21300000, guid: 64c2e9f8e0905b64d8f81c383043fbea, type: 3}
+    IdleSprite: {fileID: 21300000, guid: 00f065c3ea6d5994292b32c67bd2e65f, type: 3}
+    SelectSprite: {fileID: 21300000, guid: 10c9c04dbdc2bc044a050ea8a65951f1, type: 3}
+    ParticleColor: {r: 0.8078432, g: 0.08235294, b: 0.15686275, a: 1}
+  - ColorId: 5
+    SleepSprite: {fileID: 21300000, guid: 03bed030d282dab4f9e78426d60ad402, type: 3}
+    IdleSprite: {fileID: 21300000, guid: a1cd95bf377b5d54f830acd7c39f7d38, type: 3}
+    SelectSprite: {fileID: 21300000, guid: 0e9e7201cab5ea549acb31a1896b6ddd, type: 3}
+    ParticleColor: {r: 0.7372549, g: 0.39607847, b: 0.9725491, a: 1}
+  - ColorId: 6
+    SleepSprite: {fileID: 21300000, guid: 4c76e7f244d6ec946b1bb8dd71957ee1, type: 3}
+    IdleSprite: {fileID: 21300000, guid: 64af6ba9a19980e4780a449dbe5cf447, type: 3}
+    SelectSprite: {fileID: 21300000, guid: aa34f6263ec9d214284fc90eeb35551c, type: 3}
+    ParticleColor: {r: 0.427451, g: 0.8588236, b: 0.30980393, a: 1}
+  - ColorId: 7
+    SleepSprite: {fileID: 21300000, guid: 480d3f38aeda79e4fbc43de3b28a910b, type: 3}
+    IdleSprite: {fileID: 21300000, guid: 2702fbf4ca73e7b4c9f188e28d34f458, type: 3}
+    SelectSprite: {fileID: 21300000, guid: 04438603f78115f43a5ead0d38c11864, type: 3}
+    ParticleColor: {r: 0.2784314, g: 0.882353, b: 0.96470594, a: 1}
+  - ColorId: 8
+    SleepSprite: {fileID: 21300000, guid: b986348de8131344fb3e489d1b2e89c6, type: 3}
+    IdleSprite: {fileID: 21300000, guid: 98071f4a328f6a54d827aea65a37adfb, type: 3}
+    SelectSprite: {fileID: 21300000, guid: 166bcc4853e27304d878cf75ab6cd3c5, type: 3}
+    ParticleColor: {r: 0.9921569, g: 0.9490197, b: 0.8862746, a: 1}
+  - ColorId: 9
+    SleepSprite: {fileID: 21300000, guid: 9b223d9c347e6b84c9b95b05f09d7871, type: 3}
+    IdleSprite: {fileID: 21300000, guid: 9c7be859bc5aff645806e484c5701e80, type: 3}
+    SelectSprite: {fileID: 21300000, guid: e4af375b37854f74a9b036cc9f67804a, type: 3}
+    ParticleColor: {r: 0.96470594, g: 0.5647059, b: 0.49803925, a: 1}
+  - ColorId: 12
+    SleepSprite: {fileID: 21300000, guid: 97877fcf237a1f540a9c28276695cad4, type: 3}
+    IdleSprite: {fileID: 21300000, guid: 337a2174c4dcc214cb10d9ea0510bdf6, type: 3}
+    SelectSprite: {fileID: 21300000, guid: cac18185a4d7dbe419b56c1d031217b9, type: 3}
+    ParticleColor: {r: 0.7372549, g: 0.5803922, b: 0.9686275, a: 1}
+  - ColorId: 10
+    SleepSprite: {fileID: 21300000, guid: c3ac1f0ae0f873e4c92bfab6326e8c79, type: 3}
+    IdleSprite: {fileID: 21300000, guid: 8804a88f8cb39ce4c9763fc2a66d7108, type: 3}
+    SelectSprite: {fileID: 21300000, guid: c3ac1f0ae0f873e4c92bfab6326e8c79, type: 3}
+    ParticleColor: {r: 0, g: 0.8301887, b: 0.10302263, a: 1}

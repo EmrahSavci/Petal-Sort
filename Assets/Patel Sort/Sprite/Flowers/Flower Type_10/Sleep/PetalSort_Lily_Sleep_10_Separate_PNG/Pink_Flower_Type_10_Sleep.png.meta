@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: 0778045dc481ea340b907bd73a173cc5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 609870031557865662
+    second: 07_Pink_Pembe_0
+  - first:
+      213: -1400355161541435926
+    second: 07_Pink_Pembe_1
+  - first:
+      213: 4016480095150767913
+    second: 07_Pink_Pembe_2
+  - first:
+      213: 4863947124369431712
+    second: 07_Pink_Pembe_3
+  - first:
+      213: 6012091526539772092
+    second: 07_Pink_Pembe_4
+  - first:
+      213: -914121914589254334
+    second: 07_Pink_Pembe_5
+  - first:
+      213: 2536597501118904583
+    second: 07_Pink_Pembe_6
+  - first:
+      213: 1211950885238624143
+    second: 07_Pink_Pembe_7
+  - first:
+      213: 2104303205602156061
+    second: 07_Pink_Pembe_8
+  - first:
+      213: -7638805014125558859
+    second: 07_Pink_Pembe_9
+  - first:
+      213: -4613651143269641242
+    second: 07_Pink_Pembe_10
+  - first:
+      213: 8910821427299371612
+    second: 07_Pink_Pembe_11
+  - first:
+      213: -1313147540793978258
+    second: 07_Pink_Pembe_12
+  - first:
+      213: 713959623173959641
+    second: 07_Pink_Pembe_13
+  - first:
+      213: 2260527754068289144
+    second: 07_Pink_Pembe_14
+  - first:
+      213: 3072671737535483019
+    second: 07_Pink_Pembe_15
+  - first:
+      213: 853842687663342625
+    second: 07_Pink_Pembe_16
+  - first:
+      213: 6077184300462821204
+    second: 07_Pink_Pembe_17
+  - first:
+      213: 1003287397485529039
+    second: 07_Pink_Pembe_18
+  - first:
+      213: -9169269887776299554
+    second: 07_Pink_Pembe_19
+  - first:
+      213: 6310901356429053232
+    second: 07_Pink_Pembe_20
+  - first:
+      213: 1498362318975758808
+    second: 07_Pink_Pembe_21
+  - first:
+      213: 9084483783844938028
+    second: 07_Pink_Pembe_22
+  - first:
+      213: -9188750237302079006
+    second: 07_Pink_Pembe_23
+  - first:
+      213: 3420311129345810432
+    second: 07_Pink_Pembe_24
+  - first:
+      213: 4067636811800216586
+    second: 07_Pink_Pembe_25
+  - first:
+      213: -3947342495546072915
+    second: 07_Pink_Pembe_26
+  - first:
+      213: -7118719273563405428
+    second: 07_Pink_Pembe_27
+  - first:
+      213: 1691168388436241128
+    second: 07_Pink_Pembe_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1239
+        height: 1234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0b92eff81b67800800000000000000
+      internalID: 609870031557865662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_1
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 1193
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed10f46660f09ce0800000000000000
+      internalID: -1400355161541435926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_2
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 1189
+        width: 43
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f73e6cd576db730800000000000000
+      internalID: 4016480095150767913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_3
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 1092
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac925aa326308340800000000000000
+      internalID: 4863947124369431712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_4
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 1080
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb00a84d36d3f6350800000000000000
+      internalID: 6012091526539772092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_5
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 1036
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24de18f36f26053f0800000000000000
+      internalID: -914121914589254334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_6
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 1070
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709f550ecfdc33320800000000000000
+      internalID: 2536597501118904583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_7
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 1076
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f4edfa8e6b1d010800000000000000
+      internalID: 1211950885238624143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_8
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 1047
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ed1adcd9cf33d10800000000000000
+      internalID: 2104303205602156061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_9
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 1015
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3c290df438df590800000000000000
+      internalID: -7638805014125558859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_10
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 953
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e396d7bab409ffb0800000000000000
+      internalID: -4613651143269641242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_11
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 947
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5a4e1760e899ab70800000000000000
+      internalID: 8910821427299371612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_12
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 879
+        width: 21
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e621c4dd443c6cde0800000000000000
+      internalID: -1313147540793978258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 890
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df614b9e7e78e900800000000000000
+      internalID: 713959623173959641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_14
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 899
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876e62af3020f5f10800000000000000
+      internalID: 2260527754068289144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_15
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 857
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c4f236aa254aa20800000000000000
+      internalID: 3072671737535483019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_16
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 833
+        width: 38
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1240d3c866579db00800000000000000
+      internalID: 853842687663342625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_17
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 524
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fcaa74cee765450800000000000000
+      internalID: 6077184300462821204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 333
+        width: 5
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc740c682946ced00800000000000000
+      internalID: 1003287397485529039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_19
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 294
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed568613e9530c080800000000000000
+      internalID: -9169269887776299554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_20
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 294
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d0c7ad853d49750800000000000000
+      internalID: 6310901356429053232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_21
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 290
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1716727904bc410800000000000000
+      internalID: 1498362318975758808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_22
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 288
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21cfd7aed1921e70800000000000000
+      internalID: 9084483783844938028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_23
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 216
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1c2dfd7500b7080800000000000000
+      internalID: -9188750237302079006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_24
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 210
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000e8fdb9d2677f20800000000000000
+      internalID: 3420311129345810432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_25
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 214
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0487aa0126237830800000000000000
+      internalID: 4067636811800216586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_26
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 115
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da02c2a0ae83839c0800000000000000
+      internalID: -3947342495546072915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_27
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83c68b898a353d90800000000000000
+      internalID: -7118719273563405428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Pink_Pembe_28
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 87
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eaac1860bc387710800000000000000
+      internalID: 1691168388436241128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      07_Pink_Pembe_0: 609870031557865662
+      07_Pink_Pembe_1: -1400355161541435926
+      07_Pink_Pembe_10: -4613651143269641242
+      07_Pink_Pembe_11: 8910821427299371612
+      07_Pink_Pembe_12: -1313147540793978258
+      07_Pink_Pembe_13: 713959623173959641
+      07_Pink_Pembe_14: 2260527754068289144
+      07_Pink_Pembe_15: 3072671737535483019
+      07_Pink_Pembe_16: 853842687663342625
+      07_Pink_Pembe_17: 6077184300462821204
+      07_Pink_Pembe_18: 1003287397485529039
+      07_Pink_Pembe_19: -9169269887776299554
+      07_Pink_Pembe_2: 4016480095150767913
+      07_Pink_Pembe_20: 6310901356429053232
+      07_Pink_Pembe_21: 1498362318975758808
+      07_Pink_Pembe_22: 9084483783844938028
+      07_Pink_Pembe_23: -9188750237302079006
+      07_Pink_Pembe_24: 3420311129345810432
+      07_Pink_Pembe_25: 4067636811800216586
+      07_Pink_Pembe_26: -3947342495546072915
+      07_Pink_Pembe_27: -7118719273563405428
+      07_Pink_Pembe_28: 1691168388436241128
+      07_Pink_Pembe_3: 4863947124369431712
+      07_Pink_Pembe_4: 6012091526539772092
+      07_Pink_Pembe_5: -914121914589254334
+      07_Pink_Pembe_6: 2536597501118904583
+      07_Pink_Pembe_7: 1211950885238624143
+      07_Pink_Pembe_8: 2104303205602156061
+      07_Pink_Pembe_9: -7638805014125558859
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

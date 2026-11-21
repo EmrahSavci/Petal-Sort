@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: 785c4dddc57abec448a7ec51cac33172
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1412772385430187223
+    second: 01_Red_Kirmizi_0
+  - first:
+      213: 4511386661463096263
+    second: 01_Red_Kirmizi_1
+  - first:
+      213: 6487006823512364349
+    second: 01_Red_Kirmizi_2
+  - first:
+      213: 5116665444817840266
+    second: 01_Red_Kirmizi_3
+  - first:
+      213: 5290974221862435058
+    second: 01_Red_Kirmizi_4
+  - first:
+      213: -6690006125876108671
+    second: 01_Red_Kirmizi_5
+  - first:
+      213: 6949184325402549656
+    second: 01_Red_Kirmizi_6
+  - first:
+      213: 6949993254539915661
+    second: 01_Red_Kirmizi_7
+  - first:
+      213: 2694443590932066794
+    second: 01_Red_Kirmizi_8
+  - first:
+      213: 2324855904221748945
+    second: 01_Red_Kirmizi_9
+  - first:
+      213: -2507742641957385787
+    second: 01_Red_Kirmizi_10
+  - first:
+      213: 7137944164885828416
+    second: 01_Red_Kirmizi_11
+  - first:
+      213: -767810825142639116
+    second: 01_Red_Kirmizi_12
+  - first:
+      213: 7984412685786483373
+    second: 01_Red_Kirmizi_13
+  - first:
+      213: -5493406591476732581
+    second: 01_Red_Kirmizi_14
+  - first:
+      213: -5098716632934807903
+    second: 01_Red_Kirmizi_15
+  - first:
+      213: -8887496125707219232
+    second: 01_Red_Kirmizi_16
+  - first:
+      213: 3127489804275734408
+    second: 01_Red_Kirmizi_17
+  - first:
+      213: 2561617700942558894
+    second: 01_Red_Kirmizi_18
+  - first:
+      213: -8490101226607652103
+    second: 01_Red_Kirmizi_19
+  - first:
+      213: 5670437138244372887
+    second: 01_Red_Kirmizi_20
+  - first:
+      213: 7347221675492468825
+    second: 01_Red_Kirmizi_21
+  - first:
+      213: 8229361999490989230
+    second: 01_Red_Kirmizi_22
+  - first:
+      213: -3949841445822507189
+    second: 01_Red_Kirmizi_23
+  - first:
+      213: 8276179900465463966
+    second: 01_Red_Kirmizi_24
+  - first:
+      213: 860691752062955624
+    second: 01_Red_Kirmizi_25
+  - first:
+      213: -1794808079501265490
+    second: 01_Red_Kirmizi_26
+  - first:
+      213: -5900367863676472563
+    second: 01_Red_Kirmizi_27
+  - first:
+      213: 2913589599498322027
+    second: 01_Red_Kirmizi_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1239
+        height: 1234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923d3f92003d46ce0800000000000000
+      internalID: -1412772385430187223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_1
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 1193
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb71f8244aab9e30800000000000000
+      internalID: 4511386661463096263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_2
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 1189
+        width: 43
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d355dfa165a760a50800000000000000
+      internalID: 6487006823512364349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_3
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 1092
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8822e0ec1c020740800000000000000
+      internalID: 5116665444817840266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_4
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 1080
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8fbd1a5015d6940800000000000000
+      internalID: 5290974221862435058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_5
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 1036
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182a7f9afd25823a0800000000000000
+      internalID: -6690006125876108671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_6
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 1070
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89dd45a5356707060800000000000000
+      internalID: 6949184325402549656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_7
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 1076
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d817638da06537060800000000000000
+      internalID: 6949993254539915661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_8
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 1047
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae175d09b26946520800000000000000
+      internalID: 2694443590932066794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_9
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 1015
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de5b15902c834020800000000000000
+      internalID: 2324855904221748945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_10
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 953
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9c70e8a55b23dd0800000000000000
+      internalID: -2507742641957385787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_11
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 947
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043979646621f0360800000000000000
+      internalID: 7137944164885828416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_12
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 879
+        width: 21
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f56ca06f103855f0800000000000000
+      internalID: -767810825142639116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 890
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa0d64d8055ece60800000000000000
+      internalID: 7984412685786483373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_14
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 899
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d6d347fcf73c3b0800000000000000
+      internalID: -5493406591476732581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_15
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 857
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a68b8b8c38bd39b0800000000000000
+      internalID: -5098716632934807903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_16
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 833
+        width: 38
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee8f849c5549a480800000000000000
+      internalID: -8887496125707219232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_17
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 524
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887d2862863176b20800000000000000
+      internalID: 3127489804275734408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 333
+        width: 5
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6b80b1ab1bc8320800000000000000
+      internalID: 2561617700942558894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_19
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 294
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f251f8bae91d2a80800000000000000
+      internalID: -8490101226607652103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_20
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 294
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7990d32b88071be40800000000000000
+      internalID: 5670437138244372887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_21
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 290
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95867c5cf2396f560800000000000000
+      internalID: 7347221675492468825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_22
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 288
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac32c33321943270800000000000000
+      internalID: 8229361999490989230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_23
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 216
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4752a6d1285f29c0800000000000000
+      internalID: -3949841445822507189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_24
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 210
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92c87835c5ead270800000000000000
+      internalID: 8276179900465463966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_25
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 214
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86032de969ac1fb00800000000000000
+      internalID: 860691752062955624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_26
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 115
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5735d9f8f8717e0800000000000000
+      internalID: -1794808079501265490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_27
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d03fe6180bead1ea0800000000000000
+      internalID: -5900367863676472563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Red_Kirmizi_28
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 87
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b60ce5bcd462f6820800000000000000
+      internalID: 2913589599498322027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      01_Red_Kirmizi_0: -1412772385430187223
+      01_Red_Kirmizi_1: 4511386661463096263
+      01_Red_Kirmizi_10: -2507742641957385787
+      01_Red_Kirmizi_11: 7137944164885828416
+      01_Red_Kirmizi_12: -767810825142639116
+      01_Red_Kirmizi_13: 7984412685786483373
+      01_Red_Kirmizi_14: -5493406591476732581
+      01_Red_Kirmizi_15: -5098716632934807903
+      01_Red_Kirmizi_16: -8887496125707219232
+      01_Red_Kirmizi_17: 3127489804275734408
+      01_Red_Kirmizi_18: 2561617700942558894
+      01_Red_Kirmizi_19: -8490101226607652103
+      01_Red_Kirmizi_2: 6487006823512364349
+      01_Red_Kirmizi_20: 5670437138244372887
+      01_Red_Kirmizi_21: 7347221675492468825
+      01_Red_Kirmizi_22: 8229361999490989230
+      01_Red_Kirmizi_23: -3949841445822507189
+      01_Red_Kirmizi_24: 8276179900465463966
+      01_Red_Kirmizi_25: 860691752062955624
+      01_Red_Kirmizi_26: -1794808079501265490
+      01_Red_Kirmizi_27: -5900367863676472563
+      01_Red_Kirmizi_28: 2913589599498322027
+      01_Red_Kirmizi_3: 5116665444817840266
+      01_Red_Kirmizi_4: 5290974221862435058
+      01_Red_Kirmizi_5: -6690006125876108671
+      01_Red_Kirmizi_6: 6949184325402549656
+      01_Red_Kirmizi_7: 6949993254539915661
+      01_Red_Kirmizi_8: 2694443590932066794
+      01_Red_Kirmizi_9: 2324855904221748945
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

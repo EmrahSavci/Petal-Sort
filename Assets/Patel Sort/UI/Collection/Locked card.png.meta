@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: 23ab70cc87f78cb488e468d77a62ed4d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -413496935148984567
+    second: Locked card_0
+  - first:
+      213: 3697367531889732323
+    second: Locked card_1
+  - first:
+      213: -8773767737551356452
+    second: Locked card_2
+  - first:
+      213: 6811826407811292166
+    second: Locked card_3
+  - first:
+      213: -7020555490683931060
+    second: Locked card_4
+  - first:
+      213: 6961989109837247130
+    second: Locked card_5
+  - first:
+      213: 4182229635791911496
+    second: Locked card_6
+  - first:
+      213: 3639473708318009394
+    second: Locked card_7
+  - first:
+      213: 373463264634952059
+    second: Locked card_8
+  - first:
+      213: 7987288111375838888
+    second: Locked card_9
+  - first:
+      213: 6610404389001529745
+    second: Locked card_10
+  - first:
+      213: 4848897567201697483
+    second: Locked card_11
+  - first:
+      213: 8896441886968356743
+    second: Locked card_12
+  - first:
+      213: -61038721068646208
+    second: Locked card_13
+  - first:
+      213: -5186513169343406649
+    second: Locked card_14
+  - first:
+      213: -3498484929176801496
+    second: Locked card_15
+  - first:
+      213: 4700493788721760173
+    second: Locked card_16
+  - first:
+      213: -981568967041186168
+    second: Locked card_17
+  - first:
+      213: 1429414457307914861
+    second: Locked card_18
+  - first:
+      213: -1515863006707654763
+    second: Locked card_19
+  - first:
+      213: 1138988689063423115
+    second: Locked card_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Locked card_0
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 1328
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9076bb07ab6f24af0800000000000000
+      internalID: -413496935148984567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_1
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 1331
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eaa9564e20bf4330800000000000000
+      internalID: 3697367531889732323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 0
+        width: 1099
+        height: 1317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cddf7756ab05d3680800000000000000
+      internalID: -8773767737551356452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_3
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 1308
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c973df608788e50800000000000000
+      internalID: 6811826407811292166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_4
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 1306
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46bddb4af9f19e90800000000000000
+      internalID: -7020555490683931060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_5
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1307
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92bcfd8534fd9060800000000000000
+      internalID: 6961989109837247130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_6
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 1266
+        width: 85
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84afc7202b34a0a30800000000000000
+      internalID: 4182229635791911496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1263
+        width: 49
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2382ba11e02028230800000000000000
+      internalID: 3639473708318009394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_8
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1235
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7959394cdece2500800000000000000
+      internalID: 373463264634952059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_9
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1223
+        width: 79
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aee145083c88de60800000000000000
+      internalID: 7987288111375838888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_10
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1243
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1998e14b4cfdcbb50800000000000000
+      internalID: 6610404389001529745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1104
+        width: 100
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce105595aeba4340800000000000000
+      internalID: 4848897567201697483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_12
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 1206
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f97a5c2c2867b70800000000000000
+      internalID: 8896441886968356743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_13
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 1154
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0c8294b95272ff0800000000000000
+      internalID: -61038721068646208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_14
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 1086
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd966670cdc508b0800000000000000
+      internalID: -5186513169343406649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_15
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 136
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82feb502e72e27fc0800000000000000
+      internalID: -3498484929176801496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_16
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 86
+        width: 46
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7c0b152328b3140800000000000000
+      internalID: 4700493788721760173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_17
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 62
+        width: 44
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88686fc9934c062f0800000000000000
+      internalID: -981568967041186168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_18
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 86
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6265a420ec46d310800000000000000
+      internalID: 1429414457307914861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_19
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 15
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59fd80570a296fae0800000000000000
+      internalID: -1515863006707654763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locked card_20
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 20
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c20d69d208ecf00800000000000000
+      internalID: 1138988689063423115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Locked card_0: -413496935148984567
+      Locked card_1: 3697367531889732323
+      Locked card_10: 6610404389001529745
+      Locked card_11: 4848897567201697483
+      Locked card_12: 8896441886968356743
+      Locked card_13: -61038721068646208
+      Locked card_14: -5186513169343406649
+      Locked card_15: -3498484929176801496
+      Locked card_16: 4700493788721760173
+      Locked card_17: -981568967041186168
+      Locked card_18: 1429414457307914861
+      Locked card_19: -1515863006707654763
+      Locked card_2: -8773767737551356452
+      Locked card_20: 1138988689063423115
+      Locked card_3: 6811826407811292166
+      Locked card_4: -7020555490683931060
+      Locked card_5: 6961989109837247130
+      Locked card_6: 4182229635791911496
+      Locked card_7: 3639473708318009394
+      Locked card_8: 373463264634952059
+      Locked card_9: 7987288111375838888
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

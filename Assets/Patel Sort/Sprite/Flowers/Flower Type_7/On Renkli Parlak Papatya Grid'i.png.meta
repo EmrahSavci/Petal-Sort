@@ -1,0 +1,1326 @@
+fileFormatVersion: 2
+guid: 93e4bd53b0641fc4bb8e46fc60f54d24
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7591082624876018946
+    second: On Renkli Parlak Papatya Grid'i_0
+  - first:
+      213: 2311856433591724884
+    second: On Renkli Parlak Papatya Grid'i_1
+  - first:
+      213: -8542478747936014310
+    second: On Renkli Parlak Papatya Grid'i_2
+  - first:
+      213: 1847287487926615955
+    second: On Renkli Parlak Papatya Grid'i_3
+  - first:
+      213: -3447146001753341410
+    second: On Renkli Parlak Papatya Grid'i_4
+  - first:
+      213: -2355126288182688823
+    second: On Renkli Parlak Papatya Grid'i_5
+  - first:
+      213: 6276125479441816281
+    second: On Renkli Parlak Papatya Grid'i_6
+  - first:
+      213: 673929357790485033
+    second: On Renkli Parlak Papatya Grid'i_7
+  - first:
+      213: 3258777347244043992
+    second: On Renkli Parlak Papatya Grid'i_8
+  - first:
+      213: 8508946355439511694
+    second: On Renkli Parlak Papatya Grid'i_9
+  - first:
+      213: -2280458086854600801
+    second: On Renkli Parlak Papatya Grid'i_10
+  - first:
+      213: 8689666639592659447
+    second: On Renkli Parlak Papatya Grid'i_11
+  - first:
+      213: -4611715904625568608
+    second: On Renkli Parlak Papatya Grid'i_12
+  - first:
+      213: 3815584296921364898
+    second: On Renkli Parlak Papatya Grid'i_13
+  - first:
+      213: 4554058312708723830
+    second: On Renkli Parlak Papatya Grid'i_14
+  - first:
+      213: 6344677282978542057
+    second: On Renkli Parlak Papatya Grid'i_15
+  - first:
+      213: -394888387856466249
+    second: On Renkli Parlak Papatya Grid'i_16
+  - first:
+      213: -5507781979252559832
+    second: On Renkli Parlak Papatya Grid'i_17
+  - first:
+      213: -5325324663131642631
+    second: On Renkli Parlak Papatya Grid'i_18
+  - first:
+      213: -1988251340398129474
+    second: On Renkli Parlak Papatya Grid'i_19
+  - first:
+      213: -2038738315615667697
+    second: On Renkli Parlak Papatya Grid'i_20
+  - first:
+      213: -918793935715656737
+    second: On Renkli Parlak Papatya Grid'i_21
+  - first:
+      213: -4665743107422078444
+    second: On Renkli Parlak Papatya Grid'i_22
+  - first:
+      213: -253333736189576077
+    second: On Renkli Parlak Papatya Grid'i_23
+  - first:
+      213: -7035183489199321646
+    second: On Renkli Parlak Papatya Grid'i_24
+  - first:
+      213: -6908107553392009072
+    second: On Renkli Parlak Papatya Grid'i_25
+  - first:
+      213: -3428031058088653669
+    second: On Renkli Parlak Papatya Grid'i_26
+  - first:
+      213: 4684166047349937286
+    second: On Renkli Parlak Papatya Grid'i_27
+  - first:
+      213: 6772785093915120309
+    second: On Renkli Parlak Papatya Grid'i_28
+  - first:
+      213: -2144819852601128447
+    second: On Renkli Parlak Papatya Grid'i_29
+  - first:
+      213: -8207432463414122788
+    second: On Renkli Parlak Papatya Grid'i_30
+  - first:
+      213: 8497528770141770106
+    second: On Renkli Parlak Papatya Grid'i_31
+  - first:
+      213: 4934121838290566936
+    second: On Renkli Parlak Papatya Grid'i_32
+  - first:
+      213: 656284397196563061
+    second: On Renkli Parlak Papatya Grid'i_33
+  - first:
+      213: -6725769159763906108
+    second: On Renkli Parlak Papatya Grid'i_34
+  - first:
+      213: 358477501560209157
+    second: On Renkli Parlak Papatya Grid'i_35
+  - first:
+      213: 8730824167149238148
+    second: On Renkli Parlak Papatya Grid'i_36
+  - first:
+      213: -8281281346154420591
+    second: On Renkli Parlak Papatya Grid'i_37
+  - first:
+      213: 465039272127120876
+    second: On Renkli Parlak Papatya Grid'i_38
+  - first:
+      213: -3329985172316355024
+    second: On Renkli Parlak Papatya Grid'i_39
+  - first:
+      213: -1653590196132105338
+    second: On Renkli Parlak Papatya Grid'i_40
+  - first:
+      213: -7412165908768897598
+    second: On Renkli Parlak Papatya Grid'i_41
+  - first:
+      213: -6201864732645130591
+    second: On Renkli Parlak Papatya Grid'i_42
+  - first:
+      213: -3953644379328693819
+    second: On Renkli Parlak Papatya Grid'i_43
+  - first:
+      213: 3446786113771992573
+    second: On Renkli Parlak Papatya Grid'i_44
+  - first:
+      213: -5920575403817958792
+    second: On Renkli Parlak Papatya Grid'i_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 497
+        width: 1524
+        height: 505
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef200ab629e07a690800000000000000
+      internalID: -7591082624876018946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1523
+        height: 498
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45bafe77d2d551020800000000000000
+      internalID: 2311856433591724884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_2
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 501
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1043f7b6d4037980800000000000000
+      internalID: -8542478747936014310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_3
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 71
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39fb3e3de22e2a910800000000000000
+      internalID: 1847287487926615955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 61
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e128594a9f64920d0800000000000000
+      internalID: -3447146001753341410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_5
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 61
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c3cfaf6e19e05fd0800000000000000
+      internalID: -2355126288182688823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_6
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 31
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da58e70fd6491750800000000000000
+      internalID: 6276125479441816281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_7
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 43
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a1fc62e274a5900800000000000000
+      internalID: 673929357790485033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_8
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 31
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de22984bb0893d20800000000000000
+      internalID: 3258777347244043992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_9
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 27
+        width: 51
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88a3d0c0a9d51670800000000000000
+      internalID: 8508946355439511694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_10
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 33
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f975ddfc37f2a50e0800000000000000
+      internalID: -2280458086854600801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_11
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 43
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f99b75d4c5e79870800000000000000
+      internalID: 8689666639592659447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_12
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 23
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a416c391d4efffb0800000000000000
+      internalID: -4611715904625568608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_13
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 47
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a97e84c3bda3f430800000000000000
+      internalID: 3815584296921364898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_14
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 19
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6741b6f28e3433f30800000000000000
+      internalID: 4554058312708723830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_15
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 37
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e13d629f52dc0850800000000000000
+      internalID: 6344677282978542057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_16
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 33
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be73eb7a13158af0800000000000000
+      internalID: -394888387856466249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_17
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 17
+        width: 37
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8207a5aa87d6093b0800000000000000
+      internalID: -5507781979252559832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_18
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 35
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f469640f65a816b0800000000000000
+      internalID: -5325324663131642631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_19
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 45
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe006ba0ff4864e0800000000000000
+      internalID: -1988251340398129474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_20
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 33
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0affbbbd42f4b3e0800000000000000
+      internalID: -2038738315615667697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_21
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 31
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb92ef88c9cf33f0800000000000000
+      internalID: -918793935715656737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_22
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 47
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a31ec2d53ff3fb0800000000000000
+      internalID: -4665743107422078444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_23
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 22
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c3cc42f4afb7cf0800000000000000
+      internalID: -253333736189576077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_24
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 41
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ddc49cf3e10e5e90800000000000000
+      internalID: -7035183489199321646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_25
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 33
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09060e9e7c87120a0800000000000000
+      internalID: -6908107553392009072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_26
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 25
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c8e974aef2d60d0800000000000000
+      internalID: -3428031058088653669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_27
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 39
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6841d39c330810140800000000000000
+      internalID: 4684166047349937286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_28
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 47
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b21fdeb824cdfd50800000000000000
+      internalID: 6772785093915120309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_29
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 29
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a018235b11c32e0800000000000000
+      internalID: -2144819852601128447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_30
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 31
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6213cc8a7591e80800000000000000
+      internalID: -8207432463414122788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_31
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 29
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7156f405694de570800000000000000
+      internalID: 8497528770141770106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_32
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 32
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f7ec97ba5897440800000000000000
+      internalID: 4934121838290566936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_33
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 37
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572588e9e279b1900800000000000000
+      internalID: 656284397196563061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_34
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 35
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1bef6759449a2a0800000000000000
+      internalID: -6725769159763906108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_35
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 31
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f377c636199f400800000000000000
+      internalID: 358477501560209157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_36
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 30
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4877357725e1a2970800000000000000
+      internalID: 8730824167149238148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_37
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 29
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196a565ed7af21d80800000000000000
+      internalID: -8281281346154420591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_38
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 23
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce54ebd01c6247600800000000000000
+      internalID: 465039272127120876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_39
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 33
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03604c8f02489c1d0800000000000000
+      internalID: -3329985172316355024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_40
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 34
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6833a7b4a744d09e0800000000000000
+      internalID: -1653590196132105338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_41
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 33
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5c1979062b22990800000000000000
+      internalID: -7412165908768897598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_42
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 35
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aef9a172ec8ee9a0800000000000000
+      internalID: -6201864732645130591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_43
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 17
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9b4e16265d129c0800000000000000
+      internalID: -3953644379328693819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_44
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 15
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5f02865b175df20800000000000000
+      internalID: 3446786113771992573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: On Renkli Parlak Papatya Grid'i_45
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 19
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872048de904e5dda0800000000000000
+      internalID: -5920575403817958792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      On Renkli Parlak Papatya Grid'i_0: -7591082624876018946
+      On Renkli Parlak Papatya Grid'i_1: 2311856433591724884
+      On Renkli Parlak Papatya Grid'i_10: -2280458086854600801
+      On Renkli Parlak Papatya Grid'i_11: 8689666639592659447
+      On Renkli Parlak Papatya Grid'i_12: -4611715904625568608
+      On Renkli Parlak Papatya Grid'i_13: 3815584296921364898
+      On Renkli Parlak Papatya Grid'i_14: 4554058312708723830
+      On Renkli Parlak Papatya Grid'i_15: 6344677282978542057
+      On Renkli Parlak Papatya Grid'i_16: -394888387856466249
+      On Renkli Parlak Papatya Grid'i_17: -5507781979252559832
+      On Renkli Parlak Papatya Grid'i_18: -5325324663131642631
+      On Renkli Parlak Papatya Grid'i_19: -1988251340398129474
+      On Renkli Parlak Papatya Grid'i_2: -8542478747936014310
+      On Renkli Parlak Papatya Grid'i_20: -2038738315615667697
+      On Renkli Parlak Papatya Grid'i_21: -918793935715656737
+      On Renkli Parlak Papatya Grid'i_22: -4665743107422078444
+      On Renkli Parlak Papatya Grid'i_23: -253333736189576077
+      On Renkli Parlak Papatya Grid'i_24: -7035183489199321646
+      On Renkli Parlak Papatya Grid'i_25: -6908107553392009072
+      On Renkli Parlak Papatya Grid'i_26: -3428031058088653669
+      On Renkli Parlak Papatya Grid'i_27: 4684166047349937286
+      On Renkli Parlak Papatya Grid'i_28: 6772785093915120309
+      On Renkli Parlak Papatya Grid'i_29: -2144819852601128447
+      On Renkli Parlak Papatya Grid'i_3: 1847287487926615955
+      On Renkli Parlak Papatya Grid'i_30: -8207432463414122788
+      On Renkli Parlak Papatya Grid'i_31: 8497528770141770106
+      On Renkli Parlak Papatya Grid'i_32: 4934121838290566936
+      On Renkli Parlak Papatya Grid'i_33: 656284397196563061
+      On Renkli Parlak Papatya Grid'i_34: -6725769159763906108
+      On Renkli Parlak Papatya Grid'i_35: 358477501560209157
+      On Renkli Parlak Papatya Grid'i_36: 8730824167149238148
+      On Renkli Parlak Papatya Grid'i_37: -8281281346154420591
+      On Renkli Parlak Papatya Grid'i_38: 465039272127120876
+      On Renkli Parlak Papatya Grid'i_39: -3329985172316355024
+      On Renkli Parlak Papatya Grid'i_4: -3447146001753341410
+      On Renkli Parlak Papatya Grid'i_40: -1653590196132105338
+      On Renkli Parlak Papatya Grid'i_41: -7412165908768897598
+      On Renkli Parlak Papatya Grid'i_42: -6201864732645130591
+      On Renkli Parlak Papatya Grid'i_43: -3953644379328693819
+      On Renkli Parlak Papatya Grid'i_44: 3446786113771992573
+      On Renkli Parlak Papatya Grid'i_45: -5920575403817958792
+      On Renkli Parlak Papatya Grid'i_5: -2355126288182688823
+      On Renkli Parlak Papatya Grid'i_6: 6276125479441816281
+      On Renkli Parlak Papatya Grid'i_7: 673929357790485033
+      On Renkli Parlak Papatya Grid'i_8: 3258777347244043992
+      On Renkli Parlak Papatya Grid'i_9: 8508946355439511694
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1066 @@
+fileFormatVersion: 2
+guid: 8c67f4e0d712b8044a93c4caf0fd007a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1881341171358617484
+    second: locked button_0
+  - first:
+      213: 4634806776824242330
+    second: locked button_1
+  - first:
+      213: -2291505140986861639
+    second: locked button_2
+  - first:
+      213: 7831537448041062648
+    second: locked button_3
+  - first:
+      213: -1598035199320063346
+    second: locked button_4
+  - first:
+      213: 6790019441733808184
+    second: locked button_5
+  - first:
+      213: -5859163591983040288
+    second: locked button_6
+  - first:
+      213: 3410055770057639462
+    second: locked button_7
+  - first:
+      213: -8830582574560954323
+    second: locked button_8
+  - first:
+      213: -2423589663243688483
+    second: locked button_9
+  - first:
+      213: 1792934926275258558
+    second: locked button_10
+  - first:
+      213: 3728488714070609892
+    second: locked button_11
+  - first:
+      213: 4567050084383288540
+    second: locked button_12
+  - first:
+      213: -3059094186946957597
+    second: locked button_13
+  - first:
+      213: -4821332737823996253
+    second: locked button_14
+  - first:
+      213: -4673029576342513059
+    second: locked button_15
+  - first:
+      213: -2763327080215083274
+    second: locked button_16
+  - first:
+      213: -6825263414211432308
+    second: locked button_17
+  - first:
+      213: 1053094580829692506
+    second: locked button_18
+  - first:
+      213: 5657781229776668339
+    second: locked button_19
+  - first:
+      213: 6817223628019300205
+    second: locked button_20
+  - first:
+      213: 2024546214521998684
+    second: locked button_21
+  - first:
+      213: -7899477846257687512
+    second: locked button_22
+  - first:
+      213: -860760372629459694
+    second: locked button_23
+  - first:
+      213: 5513689446982087111
+    second: locked button_24
+  - first:
+      213: -4759868787546826878
+    second: locked button_25
+  - first:
+      213: 5147367102288977481
+    second: locked button_26
+  - first:
+      213: -3986208536542514751
+    second: locked button_27
+  - first:
+      213: 241944807061965306
+    second: locked button_28
+  - first:
+      213: -6243009567579875562
+    second: locked button_29
+  - first:
+      213: -8598006426482976470
+    second: locked button_30
+  - first:
+      213: 2012918102314160906
+    second: locked button_31
+  - first:
+      213: -6717836806032948939
+    second: locked button_32
+  - first:
+      213: -5870134668096185485
+    second: locked button_33
+  - first:
+      213: 7129560439320519478
+    second: locked button_34
+  - first:
+      213: 3615546008635675566
+    second: locked button_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: locked button_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 2093
+        height: 716
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fc52cd3dddb1a10800000000000000
+      internalID: 1881341171358617484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_1
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 687
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90ae2f0534225040800000000000000
+      internalID: 4634806776824242330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_2
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 683
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b72f761730f230e0800000000000000
+      internalID: -2291505140986861639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_3
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 675
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f028a3d0d53fac60800000000000000
+      internalID: 7831537448041062648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_4
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 687
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8205f5f373a2d9e0800000000000000
+      internalID: -1598035199320063346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_5
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 710
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8303a8a05befa3e50800000000000000
+      internalID: 6790019441733808184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_6
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 710
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8f2fa91c110bea0800000000000000
+      internalID: -5859163591983040288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_7
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 693
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6268e86d7a3f25f20800000000000000
+      internalID: 3410055770057639462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_8
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 663
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d283a835fe7737580800000000000000
+      internalID: -8830582574560954323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_9
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 642
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd52d01ca0ead5ed0800000000000000
+      internalID: -2423589663243688483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 609
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8270ae0d8c1e810800000000000000
+      internalID: 1792934926275258558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_11
+      rect:
+        serializedVersion: 2
+        x: 2041
+        y: 634
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef4b372bb04eb330800000000000000
+      internalID: 3728488714070609892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_12
+      rect:
+        serializedVersion: 2
+        x: 2045
+        y: 576
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc651fbadb616f30800000000000000
+      internalID: 4567050084383288540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_13
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 592
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee60947b0aeb85d0800000000000000
+      internalID: -3059094186946957597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_14
+      rect:
+        serializedVersion: 2
+        x: 2033
+        y: 586
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a60a026b6f271db0800000000000000
+      internalID: -4821332737823996253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_15
+      rect:
+        serializedVersion: 2
+        x: 2108
+        y: 578
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ad53deb50162fb0800000000000000
+      internalID: -4673029576342513059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_16
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 552
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6009949a0b6a9d0800000000000000
+      internalID: -2763327080215083274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_17
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 564
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c803579261bc741a0800000000000000
+      internalID: -6825263414211432308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_18
+      rect:
+        serializedVersion: 2
+        x: 2063
+        y: 518
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a522e3511f75d9e00800000000000000
+      internalID: 1053094580829692506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_19
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 508
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b606b16d0a748e40800000000000000
+      internalID: 5657781229776668339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_20
+      rect:
+        serializedVersion: 2
+        x: 2126
+        y: 449
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d677d7e35c4ab9e50800000000000000
+      internalID: 6817223628019300205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_21
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 167
+        width: 80
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d02fb3e02a81c10800000000000000
+      internalID: 2024546214521998684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_22
+      rect:
+        serializedVersion: 2
+        x: 2118
+        y: 184
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8242eb680ca6f5290800000000000000
+      internalID: -7899477846257687512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_23
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 185
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d20b86007fd04f0800000000000000
+      internalID: -860760372629459694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_24
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 162
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1ff29d65f848c40800000000000000
+      internalID: 5513689446982087111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_25
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 160
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2875dcc7e8c81fdb0800000000000000
+      internalID: -4759868787546826878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_26
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 154
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e577c8b1f1f6740800000000000000
+      internalID: 5147367102288977481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_27
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 112
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1f0c2b4742ea8c0800000000000000
+      internalID: -3986208536542514751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_28
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 49
+        width: 62
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9cd28258f8b5300800000000000000
+      internalID: 241944807061965306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_29
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 112
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617590b00ef5c59a0800000000000000
+      internalID: -6243009567579875562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_30
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 13
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29d4f495bebda880800000000000000
+      internalID: -8598006426482976470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_31
+      rect:
+        serializedVersion: 2
+        x: 2025
+        y: 47
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03936269525feb10800000000000000
+      internalID: 2012918102314160906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_32
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 25
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5318c5d740375c2a0800000000000000
+      internalID: -6717836806032948939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_33
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 32
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37bdb64ee97198ea0800000000000000
+      internalID: -5870134668096185485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_34
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 23
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633a06e027941f260800000000000000
+      internalID: 7129560439320519478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: locked button_35
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 17
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea39fc950fffc2230800000000000000
+      internalID: 3615546008635675566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      locked button_0: 1881341171358617484
+      locked button_1: 4634806776824242330
+      locked button_10: 1792934926275258558
+      locked button_11: 3728488714070609892
+      locked button_12: 4567050084383288540
+      locked button_13: -3059094186946957597
+      locked button_14: -4821332737823996253
+      locked button_15: -4673029576342513059
+      locked button_16: -2763327080215083274
+      locked button_17: -6825263414211432308
+      locked button_18: 1053094580829692506
+      locked button_19: 5657781229776668339
+      locked button_2: -2291505140986861639
+      locked button_20: 6817223628019300205
+      locked button_21: 2024546214521998684
+      locked button_22: -7899477846257687512
+      locked button_23: -860760372629459694
+      locked button_24: 5513689446982087111
+      locked button_25: -4759868787546826878
+      locked button_26: 5147367102288977481
+      locked button_27: -3986208536542514751
+      locked button_28: 241944807061965306
+      locked button_29: -6243009567579875562
+      locked button_3: 7831537448041062648
+      locked button_30: -8598006426482976470
+      locked button_31: 2012918102314160906
+      locked button_32: -6717836806032948939
+      locked button_33: -5870134668096185485
+      locked button_34: 7129560439320519478
+      locked button_35: 3615546008635675566
+      locked button_4: -1598035199320063346
+      locked button_5: 6790019441733808184
+      locked button_6: -5859163591983040288
+      locked button_7: 3410055770057639462
+      locked button_8: -8830582574560954323
+      locked button_9: -2423589663243688483
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -11,14 +11,14 @@ public class PetalFlower : MonoBehaviour, IPointerClickHandler
     public FlowerColorId colorId;
     public FlowerColorId hiddenColorId;
     [HideInInspector] public Branch currentColumn;
-
+    private FlowerAmbientAnimation flowerAmbientAnimation;
     [Space(10)]
     [Header("Seçim efekti")]
 
     [SerializeField] private GameObject outline;
     [SerializeField] private Sprite idleSprite;
     [SerializeField] private Sprite selectedSprite;
-    [SerializeField] private ParticleSystem flowerFallEffect;
+    public ParticleSystem flowerFallEffect;
     [SerializeField] private ParticleSystem sleepEffect;
     [SerializeField] private Color particleColor;
     [Space(10)]
@@ -27,7 +27,7 @@ public class PetalFlower : MonoBehaviour, IPointerClickHandler
     [SerializeField] private Image idleImage;
     [SerializeField] private Image sleepImage;
     [SerializeField] private Image selectedImage;
-
+    public Animator greenPlantAnimation;
     public RectTransform Rect { get; private set; }
     public CanvasGroup CanvasGroup { get; private set; }
 
@@ -39,7 +39,7 @@ public class PetalFlower : MonoBehaviour, IPointerClickHandler
     {
         Rect = GetComponent<RectTransform>();
         CanvasGroup = GetComponent<CanvasGroup>();
-        
+        flowerAmbientAnimation = GetComponent<FlowerAmbientAnimation>();
 
          image = GetComponent<Image>();
         image.raycastTarget = true;
@@ -85,11 +85,13 @@ public class PetalFlower : MonoBehaviour, IPointerClickHandler
         {
             
             flowerFallEffect.Play();
-            FlowerMoveUp();
+            flowerAmbientAnimation.ChangeState(FlowerVisualState.Selected);
+            //FlowerMoveUp();
         }
         else
         {
-            CancelSelectImageAnimation();
+            flowerAmbientAnimation.ChangeState(FlowerVisualState.Idle);
+            // CancelSelectImageAnimation();
         }
 
         idleImage.gameObject.SetActive(!selected);
@@ -118,5 +120,6 @@ public class PetalFlower : MonoBehaviour, IPointerClickHandler
         idleImage.gameObject.SetActive(false);
         selectedImage.gameObject.SetActive(false);
         sleepImage.gameObject.SetActive(true);
+        flowerAmbientAnimation.ChangeState(FlowerVisualState.Sleep);
     }
 }
