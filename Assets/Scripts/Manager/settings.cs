@@ -37,7 +37,7 @@ public class settings : MonoBehaviour
     [SerializeField] private Button closeButton;
     [SerializeField] private Button homeButton;
     [SerializeField] private Button restartButton;
-
+    [SerializeField] private Animator animator;
     private void Awake()
     {
         LoadSettings();
@@ -75,12 +75,10 @@ public class settings : MonoBehaviour
     public void Open()
     {
         LoadSettings();
-        //transform.SetAsLastSibling();
-        //panelGroup.alpha = 1;
-        //panelGroup.interactable = true;
-        //panelGroup.blocksRaycasts = true;
-        
-       
+        animator.enabled = true;
+        animator.Play("Open");
+
+
         homeButton.gameObject.SetActive(LevelFlow.startingLevel);
         
         restartButton.gameObject.SetActive(LevelFlow.startingLevel);
@@ -98,9 +96,7 @@ public class settings : MonoBehaviour
     }
     public void Close()
     {
-        panelGroup.alpha = 0;
-        panelGroup.interactable = false;
-        panelGroup.blocksRaycasts = false;
+        animator.Play("Close");
     }
     public void SetSound(bool enabled)
     {

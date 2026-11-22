@@ -1,7 +1,9 @@
 ﻿using Cysharp.Threading.Tasks;
+using GoogleMobileAds.Api;
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.Drawing;
 using System.Linq;
 using TMPro;
 using UnityEngine;
@@ -45,6 +47,7 @@ public class Branch : MonoBehaviour,IPointerClickHandler
     public bool HideFlowersAfterComplete => hideFlowersAfterComplete;
     public bool isEmptyColumn = false;
     public bool IsHaveBrush => brushOpenData != null && brushOpenData.isHaveBrush && !brushOpened;
+    public bool IsAddBranchPanel;
     [Header("Mix Animation")]
     [SerializeField] private float mixDuration = 0.55f;
     [SerializeField] private float mixCurveWidth = 180f;
@@ -63,6 +66,7 @@ public class Branch : MonoBehaviour,IPointerClickHandler
     [SerializeField] private GameObject brushOpenInfoArea;
     [SerializeField] private Image brushOpenFlowerImage;
     [SerializeField] private TextMeshProUGUI brushOpenFlowerCountText;
+    [SerializeField] private Button addBranchPanel;
     [SerializeField] private BranchBrushData brushOpenData;
     private FlowerClickMoveController brushEventSource;
     private bool brushOpened;
@@ -137,8 +141,8 @@ public class Branch : MonoBehaviour,IPointerClickHandler
         if (columnData == null)
             return;
         brushOpenData = columnData.BrushData;
+        IsAddBranchPanel = brushOpenData.isAddBranchPanel;
 
-       
 
         for (int i = 0; i < columnData.flowersLeftToRight.Count; i++)
         {
@@ -177,20 +181,49 @@ public class Branch : MonoBehaviour,IPointerClickHandler
         if (IsHaveBrush)
         {
             brushParent.SetActive(true);
-            brushOpenFlowerImage.sprite= brushOpenData.collectFlowerSprite;
+            
+                if (brushOpenData.isSecretFlower && brushOpenData.collectSecretFlowerSprite != null)
+                {
+                    brushOpenFlowerImage.sprite = brushOpenData.collectSecretFlowerSprite;
+                }
+                else
+                {
+                    brushOpenFlowerImage.sprite = spriteDatabase.GetData(brushOpenData.brushOpenColors).IdleSprite;
+                }
+            
 
             brushOpenFlowerCount = brushOpenData.flowerCollectionCount;
             brushOpenFlowerCountText.text ="X"+ brushOpenFlowerCount.ToString();
             SubscribeBrushEvent();
         }
-
+        else if (IsAddBranchPanel)
+        {
+            addBranchPanel.gameObject.SetActive(true);
+            addBranchPanel.onClick.RemoveAllListeners();
+            addBranchPanel.onClick.AddListener(() =>
+            {
+                if (AdMobRewarded.Instance != null && AdMobRewarded.Instance.IsReady)
+                {
+                    AdMobRewarded.Instance.TryShow(() =>
+                    {
+                        // Reklam sürerken level değişmişse eski dalı tekrar açmayız.
+                        if (this != null && isActiveAndEnabled && IsAddBranchPanel) OpenEmptyBranch();
+                    }, () => { });
+                    
+                }
+                else
+                {
+                   Debug.Log("AdMobRewarded is not ready or instance is null.");
+                }
+            });
+        }
         Arrange(false);
     }
     public void SetBrushActive(FlowerColorId colorId)
     {
         if (this == null || !isActiveAndEnabled || !IsHaveBrush || brushOpenFlowerCount <= 0)
             return;
-        if(brushOpenData.brushOpenColors.Contains(colorId))
+        if(brushOpenData.brushOpenColors==colorId || brushOpenData.isSecretFlower)
         {
            // brushParent.SetActive(true);
             brushOpenFlowerCount--;
@@ -219,6 +252,19 @@ public class Branch : MonoBehaviour,IPointerClickHandler
         }
        
     }
+    public void OpenEmptyBranch()
+    {
+        // Yinelenen ödül çağrısı aynı dalı ikinci kez açamaz veya listeye ekleyemez.
+        if (!IsAddBranchPanel) return;
+        isEmptyColumn = true;
+        targetColor = FlowerColorId.Empty;
+        IsAddBranchPanel = false;
+        addBranchPanel.gameObject.SetActive(false);
+        // Level yükleyicisi kilitli dalı zaten oluşturmuştur; mevcut kaydı koruruz.
+        if (!PetalLevelLoader.Instance.sceneColumns.Contains(this))
+            PetalLevelLoader.Instance.sceneColumns.Add(this);
+        PetalLevelLoader.Instance.ControllEmptyColumn();
+    }
     public void ClearColumn()
     {
         UnsubscribeBrushEvent();
@@ -237,7 +283,7 @@ public class Branch : MonoBehaviour,IPointerClickHandler
 
     public void OnPointerClick(PointerEventData eventData)
     {
-        if (IsCompleted || IsHaveBrush)
+        if (IsCompleted || IsHaveBrush || IsAddBranchPanel)
             return;
 
         if (FlowerClickMoveController.Instance == null)
@@ -421,7 +467,8 @@ public class Branch : MonoBehaviour,IPointerClickHandler
     #endregion
     public List<PetalFlower> GetSelectedGroupFromTopFlower(PetalFlower clickedFlower)
     {
-        if (IsCompleted)
+        // Çiçek veya kod üzerinden seçim de brush/reklam kilidini atlayamaz.
+        if (IsCompleted || IsHaveBrush || IsAddBranchPanel)
             return null;
 
         if (Flowers == null || Flowers.Count == 0)
@@ -463,7 +510,7 @@ public class Branch : MonoBehaviour,IPointerClickHandler
 
     public bool CanAcceptColor(FlowerColorId colorId)
     {
-        if (IsCompleted)
+        if (IsCompleted || IsHaveBrush || IsAddBranchPanel)
             return false;
 
         if (FreeSpace <= 0)
@@ -485,7 +532,7 @@ public class Branch : MonoBehaviour,IPointerClickHandler
         if (selectedGroup == null || selectedGroup.Count == 0)
             return 0;
 
-        if (IsCompleted || FreeSpace <= 0) return 0;
+        if (IsCompleted || IsHaveBrush || IsAddBranchPanel || FreeSpace <= 0) return 0;
 
         // YENI - Programatik tasimada da buz kilidi korunur.
         foreach (var item in selectedGroup) if (item == null || item.IsMoveLocked) return 0;
@@ -621,7 +668,7 @@ public class Branch : MonoBehaviour,IPointerClickHandler
             PetalLevelLoader.Instance.sceneColumns.Remove(this);
             LeanTween.value(flowerIvyImage.gameObject, 1f, 0f, 0.5f).setOnUpdate((float val) =>
             {
-                flowerIvyImage.color = new Color(1f, 1f, 1f, val);
+                flowerIvyImage.color = new UnityEngine.Color(1f, 1f, 1f, val);
             }).setOnComplete(() =>
             {
                 flowerLeafs.SetActive(false);

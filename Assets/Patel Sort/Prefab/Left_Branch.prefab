@@ -791,10 +791,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 3108213974076629702}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.42588887, y: 0.23171444}
-  m_AnchorMax: {x: 0.55570376, y: 0.725}
-  m_AnchoredPosition: {x: -0.20000076, y: -0.6000023}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0.41474074, y: 0.23175286}
+  m_AnchorMax: {x: 0.57055557, y: 0.725}
+  m_AnchoredPosition: {x: 0, y: 0.0000038146973}
+  m_SizeDelta: {x: 0.6775999, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8959637759082754552
 CanvasRenderer:
@@ -826,7 +826,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: -6717634249834836521, guid: c790fed1770b57f468310d8ecdab432d, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1242,8 +1242,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.37472257}
   m_AnchorMax: {x: 1, y: 0.74744517}
-  m_AnchoredPosition: {x: 0, y: 71}
-  m_SizeDelta: {x: 0, y: 4.800003}
+  m_AnchoredPosition: {x: 0, y: 95.43927}
+  m_SizeDelta: {x: 0, y: 53.6785}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8121404550013623589
 CanvasRenderer:
@@ -1715,7 +1715,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -2402,6 +2402,7 @@ MonoBehaviour:
   firsFlowerCount: 0
   IsSleep: 0
   isEmptyColumn: 0
+  IsAddBranchPanel: 0
   mixDuration: 0.55
   mixCurveWidth: 180
   mixDelay: 0.1
@@ -2418,10 +2419,15 @@ MonoBehaviour:
   brushOpenInfoArea: {fileID: 7251069318605301216}
   brushOpenFlowerImage: {fileID: 8778491039880075933}
   brushOpenFlowerCountText: {fileID: 7632879790665397027}
+  addBranchPanel: {fileID: 5770947549361638995}
   brushOpenData:
     isHaveBrush: 0
-    brushOpenColors: 
+    isSecretFlower: 0
+    isAddBranchPanel: 0
+    brushOpenColors: 0
+    flowerCollectionCount: 0
     collectFlowerSprite: {fileID: 0}
+    collectSecretFlowerSprite: {fileID: 0}
 --- !u!1001 &5824918721985282400
 PrefabInstance:
   m_ObjectHideFlags: 0

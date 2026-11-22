@@ -122,8 +122,7 @@ public class LevelFlow : MonoBehaviour
             });
         }
         ShowMenu();
-        if (firstGameTutorial != null && firstGameTutorial.ShouldStart)
-            PlaySavedLevel();
+      
     }
     public void RefreshMenu()
     {
@@ -188,7 +187,8 @@ public class LevelFlow : MonoBehaviour
         else running = loader.LoadLevel(GameData.LevelIndex);
         foreach(var booster in gameIn.GetComponentsInChildren<BoosterBase>(true)) booster.BoosterData();
         if (!running) ShowMenu();
-      //  else if (!tutorial && bannerAds != null) bannerAds.Show();
+        // Normal levelde AdMob bannerını gösterir; tutorial sırasında alanı boş bırakırız.
+        else if (!tutorial && bannerAds != null) bannerAds.Show();
         
     }
     public void FinishTutorial()
@@ -229,7 +229,6 @@ public class LevelFlow : MonoBehaviour
         rewardText.text = rewardClaim.amount.ToString();
         
         celebration = StartCoroutine(Celebrate());
-        YsoCorp.GameUtils.YCManager.instance.OnGameFinished(true);
     }
     private void OnLevelFailed()
     {

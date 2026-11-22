@@ -170,7 +170,6 @@ public class PetalLevelLoader : MonoBehaviour
         Debug.Log($"Level yüklendi: {(CurrentLevelIndex > 0 ? CurrentLevelIndex : currentLevelData.LevelNumber)}");
        petalPotManager.InitializePotManager(currentLevelData);
         FlowerClickMoveController.Instance.backMoveButton.Clickable(false);
-        //YsoCorp.GameUtils.YCManager.instance.OnGameStarted(CurrentLevelIndex);
         // Başarılı yükleme sonunda, gerçekten oynanan level numarasıyla Start gönder.
         LevelProgressionAnalytics.Begin(CurrentLevelIndex > 0 ? CurrentLevelIndex : currentLevelData.LevelNumber, analyticsTutorial);
        // ColumnParentComponentActive(false);
@@ -230,7 +229,8 @@ public class PetalLevelLoader : MonoBehaviour
         FlowerClickMoveController.Instance.isHaveEmptyColumn = false;
         foreach (var column in sceneColumns)
         {
-            if (column == null) continue;
+            // Reklam ve brush kilidi açılmadan bu dalları kullanılabilir boş alan saymayız.
+            if (column == null || column.IsAddBranchPanel || column.IsHaveBrush) continue;
             if (!column.IsCompleted && column.targetColor == FlowerColorId.Empty)
             {
                 FlowerClickMoveController.Instance.isHaveEmptyColumn = true;
@@ -257,7 +257,6 @@ public class PetalLevelLoader : MonoBehaviour
             int analyticsAttempt = LevelProgressionAnalytics.AttemptToken;
             await UniTask.Delay(2000);
             LevelFailed?.Invoke();
-            YsoCorp.GameUtils.YCManager.instance.OnGameFinished(false);
             LevelProgressionAnalytics.Fail(analyticsAttempt);
 
         }

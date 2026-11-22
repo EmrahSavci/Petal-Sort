@@ -5,6 +5,7 @@ using UnityEngine;
 [RequireComponent(typeof(AdMobController))]
 public sealed class AdMobRewarded : MonoBehaviour
 {
+    public static AdMobRewarded Instance { get; private set; }
     [SerializeField] private string androidAdUnitId = "";
     [SerializeField] private string iosAdUnitId = "";
     private AdMobController controller;
@@ -13,7 +14,7 @@ public sealed class AdMobRewarded : MonoBehaviour
     private float retryAt, loadedAt;
     public event Action AvailabilityChanged;
     public bool IsReady => controller != null && controller.IsReady && !controller.FullScreenBusy && !showing && ad != null && ad.CanShowAd();
-    private void Awake() { controller = GetComponent<AdMobController>(); }
+    private void Awake() { Instance = this; controller = GetComponent<AdMobController>(); }
     private void OnEnable() { controller.StateChanged += Notify; }
     private void OnDisable() { controller.StateChanged -= Notify; }
     private void Notify() => AvailabilityChanged?.Invoke();

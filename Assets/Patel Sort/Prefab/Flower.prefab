@@ -325,7 +325,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlowerAmbiantAnimation
   visualPivot: {fileID: 8905766173960207635}
-  idleAngle: 1
+  idleAngle: 2
   idleDuration: 2.8
   breathAmountX: 0.02
   breathAmountY: 0.04

@@ -276,7 +276,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &4987457914837099649
 RectTransform:
   m_ObjectHideFlags: 0
@@ -291,10 +291,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 8735809795765642563}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.22875921, y: 0.063177034}
-  m_AnchorMax: {x: 0.7626077, y: 0.26524246}
-  m_AnchoredPosition: {x: -0.769989, y: 4.959961}
-  m_SizeDelta: {x: 26.62, y: -1.88}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -2.2787, y: -137.19}
+  m_SizeDelta: {x: 233.87, y: 76.558}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6630544900484097074
 CanvasRenderer:
@@ -326,7 +326,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 21300000, guid: af6f5afd1b0a34841a93e7e69d42608c, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -625,6 +625,7 @@ GameObject:
   - component: {fileID: 2374811654444228516}
   - component: {fileID: 2928075274497647512}
   - component: {fileID: 930168918309166121}
+  - component: {fileID: 7099955228448333458}
   m_Layer: 5
   m_Name: Flower_Card
   m_TagString: Untagged
@@ -717,6 +718,28 @@ MonoBehaviour:
   lockedFlower: {fileID: 6864488108431589992}
   flowerIndex: 0
   isOpenFlower: 0
+--- !u!95 &7099955228448333458
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5106655841984351464}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 22100000, guid: 316423f91a1684ed0bf9571fb8d3f8bd, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &6683428094448045170
 GameObject:
   m_ObjectHideFlags: 0

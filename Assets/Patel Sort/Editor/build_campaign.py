@@ -258,9 +258,15 @@ def build(level, attempt):
     level_rows = []
     for old in order:
         actual = rows[old]
+        # Yeni veri şeması hedef rengi ve toplama sayısını ayrı alanlarda saklar.
+        goal = brush.get(old, [])
+        ordinal = list(brush).index(old) if old in brush else -1
+        secret = bool(goal) and (level % 3 != 0 if len(brush) == 1 else ordinal % 2 == 0)
         level_rows.append({
             "isEmptyColumn": not actual,
-            "BrushData": {"isHaveBrush": old in brush, "brushOpenColors": brush.get(old, [])},
+            "BrushData": {"isHaveBrush": bool(goal), "isSecretFlower": secret,
+                          "isAddBranchPanel": False, "brushOpenColors": goal[0] if goal else 0,
+                          "flowerCollectionCount": len(goal)},
             "hiddenFlowerTargetColor": 0,
             "hiddenFlowerColorsBottomToTop": actual,
             "flowersLeftToRight": [10 if (old, i) in hidden else c for i, c in enumerate(actual)]})
@@ -268,22 +274,33 @@ def build(level, attempt):
     if level <= 25:
         lengths = {len(row["flowersLeftToRight"]) for row in level_rows}
         assert 2 in lengths and 3 in lengths, "Early levels need both partial branch sizes"
+    # Ödüllü dallar opsiyoneldir; ana çözüm bunları açmayı gerektirmez.
+    for _ in range(2 if level >= 20 and level % 2 == 0 else 1):
+        level_rows.append({"isEmptyColumn": False,
+                           "BrushData": {"isHaveBrush": False, "isSecretFlower": False,
+                                         "isAddBranchPanel": True, "brushOpenColors": 0,
+                                         "flowerCollectionCount": 0},
+                           "hiddenFlowerTargetColor": 0, "hiddenFlowerColorsBottomToTop": [],
+                           "flowersLeftToRight": []})
     level_data = {"LevelNumber": level, "ColumnCount": len(rows), "potColors": queue,
                   "LevelData": level_rows}
+    level_data["ColumnCount"] = len(level_rows)
     plan = [(old_to_new[a], old_to_new[b], n) for a, b, n in raw_moves]
     solution = replay(level_data, plan)
     return {"data": level_data, "solution": solution,
-            "stats": {"level": level, "branches": len(rows), "pots": len(queue),
+            "stats": {"level": level, "branches": len(level_rows), "pots": len(queue),
                       "flowers": sum(map(len, rows)), "colors": len(set(queue)),
                       "gray": len(hidden), "brush": len(brush),
-                      "empty": sum(not r for r in rows), "moves": len(solution)}}
+                      "empty": sum(not r for r in rows), "moves": len(solution),
+                      "adBranches": len(level_rows) - len(rows),
+                      "secretBrush": sum(r["BrushData"]["isSecretFlower"] for r in level_rows)}}
 
 
 def replay(data, plan):
     """Replay actual max-run pours, mystery reveals, two pots, and brush thresholds."""
     rows = [list(zip(row["flowersLeftToRight"], row["hiddenFlowerColorsBottomToTop"]))
             for row in data["LevelData"]]
-    goals = [row["BrushData"]["brushOpenColors"] for row in data["LevelData"]]
+    brushes = [row["BrushData"] for row in data["LevelData"]]
     counts = collections.Counter()
     queue = collections.deque(data["potColors"])
     active = [queue.popleft() for _ in range(min(2, len(queue)))]
@@ -291,8 +308,17 @@ def replay(data, plan):
     assert actual_counts == collections.Counter({c: n * 4 for c, n in collections.Counter(data["potColors"]).items()})
     assert all(not r or r[-1][0] != 10 for r in rows)
     def unlocked(index):
-        goal = goals[index]
-        return not goal or sum(counts[c] for c in set(goal)) >= len(goal)
+        brush = brushes[index]
+        if brush.get("isAddBranchPanel", False):
+            return False
+        if not brush["isHaveBrush"]:
+            return True
+        # Eski kayıtların listelerini de okuyabiliriz; yeni alanlarda herhangi renk desteklenir.
+        goal = brush["brushOpenColors"]
+        if isinstance(goal, list):
+            return sum(counts[c] for c in set(goal)) >= len(goal)
+        collected = sum(counts.values()) if brush.get("isSecretFlower", False) else counts[goal]
+        return collected >= brush["flowerCollectionCount"]
     solution = []
     for a, b, expected in plan:
         remaining = expected
@@ -345,7 +371,7 @@ def main(path):
         else:
             raise RuntimeError("Failed to construct level " + str(number))
     with open(path, "w", encoding="utf-8") as stream:
-        json.dump({"version": 1, "levels": levels}, stream, indent=2)
+        json.dump({"version": 2, "levels": levels}, stream, indent=2)
     write_guide(levels, Path(path).with_name("CampaignGuide.md"))
     print("PASS: 100 unique levels and 100 complete booster-free solutions.")
 
@@ -355,6 +381,8 @@ def write_guide(levels, path):
     lines = ["# Petal Sort: 100 Level Kampanyası", "",
              "Her saksı için aynı renkten tam dört çiçek vardır. Gri çiçeklerin gerçek renkleri de toplama dahildir.",
              "Her dal en fazla dört çiçek taşır. Gri çiçeklerin üzerinde en az bir görünür çiçek vardır.", "",
+             "Aşağıdaki dal aralıkları ana oyun alanıdır; her levele ayrıca 1–2 ödüllü reklam dalı eklenmiştir. Bu dallar açılana kadar kullanılamaz ve boş alan sayılmaz.",
+             "Secret brush herhangi bir renkte tamamlanan saksıyla ilerler; hedef simgesi Grey Flower sprite'ıdır.", "",
              "- 1–4: 7 dal, yoğun gri çiçekler; bazı levellarda boş dal yok.",
              "- 5–10: 8 dal; 5, 7 ve 10. levellarda bir veya iki brush.",
              "- 11–15: 9 dal; 12 ve 14. levellarda brush, azalan boş dal kullanımı.",
@@ -369,17 +397,18 @@ def write_guide(levels, path):
              "## Çözüm doğrulaması", "",
              "CampaignSolutions.json her levelin başlangıcını ve boostersız çözümünü içerir. from/to sıfır tabanlı dal indeksleridir; count taşınan çiçek sayısıdır.",
              "Çözüm, kapasiteye kadar otomatik grup taşıma, açık uçtaki grinin açılması, iki aktif saksı, dalın toplandıktan sonra kaldırılması ve brush koşullarını denetler.",
-             "Brush gereksinimleri renk başına tamamlanan dörtlü/saksı sayısıdır; aynı rengin listede tekrarı hedef sayıyı artırır.",
+             "flowerCollectionCount tamamlanması gereken dörtlü/saksı sayısıdır. isSecretFlower açıkken tüm renkler; kapalıyken brushOpenColors rengi sayılır.",
+             "Bütün kayıtlı çözümler reklam dalları kilitli halde doğrulanmıştır; reklam izlemek tamamlamak için zorunlu değildir.",
              "Tablodaki hamle sayısı doğrulanmış yolun uzunluğudur; en kısa çözüm iddiası değildir. Elle asset düzenlenirse kayıtlı çözüm yeniden doğrulanmalıdır.", "",
              "GameScene içindeki PetalLevelLoader listesi Level_1–Level_100 sırasındadır; test level zorlaması kapalıdır. Tutorial ayrı PetalTutorial.asset olarak kalır.",
              "Eski kullanıcı örneği Reference/OriginalLevel_1.asset içinde korunmuştur.", "",
              "## Level tablosu", "",
-             "| Level | Dal | Saksı | Renk | Gri | Brush | Boş dal | Çözüm hamlesi |",
-             "|---:|---:|---:|---:|---:|---:|---:|---:|"]
+             "| Level | Toplam dal | Saksı | Renk | Gri | Brush | Herhangi renk brush | Reklam dalı | Boş dal | Çözüm hamlesi |",
+             "|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for item in levels:
         s = item["stats"]
         lines.append("| " + " | ".join(str(s[k]) for k in
-                     ("level", "branches", "pots", "colors", "gray", "brush", "empty", "moves")) + " |")
+                     ("level", "branches", "pots", "colors", "gray", "brush", "secretBrush", "adBranches", "empty", "moves")) + " |")
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 

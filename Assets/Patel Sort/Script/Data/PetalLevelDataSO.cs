@@ -33,7 +33,7 @@ public class PetalLevelData
         if (hiddenFlowerColorsBottomToTop != null && slot >= 0 && slot < hiddenFlowerColorsBottomToTop.Count)
         {
             var color = hiddenFlowerColorsBottomToTop[slot];
-            if (color >= FlowerColorId.Blue && color <= FlowerColorId.Black) return color;
+            if (color >= FlowerColorId.Blue && color <= FlowerColorId.lavante) return color;
         }
         return hiddenFlowerTargetColor;
     }
@@ -44,7 +44,10 @@ public class PetalLevelData
 public class BranchBrushData
 {
     public bool isHaveBrush;//Dalın açılması için gerekli olan çiçek renkleri var mı?
-    public FlowerColorId[] brushOpenColors;//Dalın açılması için gerekli olan çiçek renkleri
-    public int flowerCollectionCount=> brushOpenColors.Length;//Dalın açılması için toplanması gereken çiçek sayısı
+    public bool isSecretFlower;
+    public bool isAddBranchPanel;
+    public FlowerColorId brushOpenColors;//Dalın açılması için gerekli olan çiçek renkleri
+    public int flowerCollectionCount;//Dalın açılması için toplanması gereken çiçek sayısı
     public Sprite collectFlowerSprite;//Dalın açılması için toplanması gereken çiçeklerin sprite'ı
+    public Sprite collectSecretFlowerSprite;
 }

@@ -243,7 +243,6 @@ public class LevelLoader : MonoBehaviour
             int analyticsAttempt = LevelProgressionAnalytics.AttemptToken;
             await UniTask.Delay(2000);
             LevelFailed?.Invoke();
-            YsoCorp.GameUtils.YCManager.instance.OnGameFinished(false);
             LevelProgressionAnalytics.Fail(analyticsAttempt);
            
         }

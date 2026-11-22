@@ -20,17 +20,18 @@ public sealed class AdMobBanner : MonoBehaviour
         controller = GetComponent<AdMobController>();
         if (gameplayControls != null) { controlsPosition = gameplayControls.anchoredPosition; controlsCanvas = gameplayControls.GetComponentInParent<Canvas>().rootCanvas; }
     }
-    //private void LateUpdate()
-    //{
-    //    if (gameplayControls == null || controlsCanvas == null) return;
-    //    gameplayControls.anchoredPosition = controlsPosition;
-    //    if (!requested || !loaded || banner == null || controller.FullScreenBusy) return;
-    //    gameplayControls.GetWorldCorners(controlCorners);
-    //    var camera = controlsCanvas.renderMode == RenderMode.ScreenSpaceOverlay ? null : controlsCanvas.worldCamera;
-    //    float bottom = RectTransformUtility.WorldToScreenPoint(camera, controlCorners[0]).y;
-    //    float extra = Mathf.Max(0, banner.GetHeightInPixels() + 12f - bottom);
-    //    gameplayControls.anchoredPosition = controlsPosition + Vector2.up * extra / controlsCanvas.scaleFactor;
-    //}
+    private void LateUpdate()
+    {
+        // Banner görünürken alt oyun butonlarının reklamın altında kalmasını önleriz.
+        if (gameplayControls == null || controlsCanvas == null) return;
+        gameplayControls.anchoredPosition = controlsPosition;
+        if (!requested || !loaded || banner == null || controller.FullScreenBusy) return;
+        gameplayControls.GetWorldCorners(controlCorners);
+        var camera = controlsCanvas.renderMode == RenderMode.ScreenSpaceOverlay ? null : controlsCanvas.worldCamera;
+        float bottom = RectTransformUtility.WorldToScreenPoint(camera, controlCorners[0]).y;
+        float extra = Mathf.Max(0, banner.GetHeightInPixels() + 12f - bottom);
+        gameplayControls.anchoredPosition = controlsPosition + Vector2.up * extra / controlsCanvas.scaleFactor;
+    }
     private void OnEnable() { controller.StateChanged += UpdateVisibility; }
     private void OnDisable() { controller.StateChanged -= UpdateVisibility; Hide(); }
     public void Show() { requested = true; UpdateVisibility(); }

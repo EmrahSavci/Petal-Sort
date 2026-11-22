@@ -1,3 +1,4 @@
+using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -14,17 +15,19 @@ public class FlowerCard : MonoBehaviour
     [SerializeField] private GameObject lockedFlower;
     public int flowerIndex;
     public bool isOpenFlower;
-
+    
+    Action<int> onFlowerSelected;
     private void Start()
     {
         selectButton.onClick.AddListener(() => SetFlower());
     }
-    public void SetFlowerInfo(int openFlowerCount,int _flowerIndex)
+    public void SetFlowerInfo(int openFlowerCount,int _flowerIndex, Action<int> _onFlowerSelected)
     {
         if (_flowerIndex >= 13) return;
 
         flowerIndex = _flowerIndex;
         flowerNameText.text= FlowerOpenManager.Instance.GetFlowerOpenSprite(flowerIndex).name;
+        onFlowerSelected = _onFlowerSelected;
         if (openFlowerCount>flowerIndex)
         {
             cardImage.sprite = openCardSprite;
@@ -34,7 +37,7 @@ public class FlowerCard : MonoBehaviour
             isOpenFlower = true;
             flowerImage.sprite = FlowerOpenManager.Instance.GetFlowerOpenSprite(flowerIndex);
         }
-        else if(openFlowerCount==flowerIndex)
+        else if(GameData.GetFlowerSelected() == flowerIndex)
         {
             cardImage.sprite = openCardSprite;
             selectButton.gameObject.SetActive(false);
@@ -55,6 +58,12 @@ public class FlowerCard : MonoBehaviour
     }
     public void SetFlower()
     {
-        GameData.SetFlowerSelected(flowerIndex);
+       
+        onFlowerSelected?.Invoke(flowerIndex);
+    }
+    public void SetSelectedFlower(bool isSelected)
+    {
+        selectedFlower.SetActive(isSelected);
+        selectButton.gameObject.SetActive(!isSelected);
     }
 }

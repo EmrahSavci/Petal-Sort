@@ -78,16 +78,18 @@ public class LevelCompletePanel : MonoBehaviour
     void FillAnimation(float currentPercent)
     {
         float targetPercent = currentPercent+10;
+        
         LeanTween.value(gameObject, currentPercent, targetPercent, 1f).setOnUpdate((float val) =>
         {
             currentPercent = val;
             newFlowerFillImage.fillAmount = currentPercent/100f;
             percentText.text = "%"+(currentPercent).ToString("0");
-        }).setOnComplete(() =>
+        }).setDelay(0.5f).setOnComplete(async () =>
         {
             isAnimationPlaying = false;
             if (targetPercent >= 10)
             {
+                await UniTask.Delay(1000);
                 gameObject.SetActive(false);
                 newFlowerPanel.gameObject.SetActive(true);
                 newFlowerPanel.GetComponent<Animator>().Play("Open");
