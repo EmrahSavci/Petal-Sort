@@ -28,16 +28,7 @@ public class FlowerCard : MonoBehaviour
         flowerIndex = _flowerIndex;
         flowerNameText.text= FlowerOpenManager.Instance.GetFlowerOpenSprite(flowerIndex).name;
         onFlowerSelected = _onFlowerSelected;
-        if (openFlowerCount>flowerIndex)
-        {
-            cardImage.sprite = openCardSprite;
-            selectButton.gameObject.SetActive(true);
-            selectedFlower.gameObject.SetActive(false);
-            lockedFlower.gameObject.SetActive(false);
-            isOpenFlower = true;
-            flowerImage.sprite = FlowerOpenManager.Instance.GetFlowerOpenSprite(flowerIndex);
-        }
-        else if(GameData.GetFlowerSelected() == flowerIndex)
+        if (GameData.GetFlowerSelected() == flowerIndex)
         {
             cardImage.sprite = openCardSprite;
             selectButton.gameObject.SetActive(false);
@@ -46,7 +37,17 @@ public class FlowerCard : MonoBehaviour
             isOpenFlower = true;
             flowerImage.sprite = FlowerOpenManager.Instance.GetFlowerOpenSprite(flowerIndex);
         }
-        else
+        else if (openFlowerCount>=flowerIndex)
+        {
+            cardImage.sprite = openCardSprite;
+            selectButton.gameObject.SetActive(true);
+            selectedFlower.gameObject.SetActive(false);
+            lockedFlower.gameObject.SetActive(false);
+            isOpenFlower = true;
+            flowerImage.sprite = FlowerOpenManager.Instance.GetFlowerOpenSprite(flowerIndex);
+        }
+        
+        else if(openFlowerCount < flowerIndex)
         {
             cardImage.sprite = closeCardSprite;
             selectButton.gameObject.SetActive(false);

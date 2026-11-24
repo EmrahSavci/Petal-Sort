@@ -87,7 +87,7 @@ public class LevelCompletePanel : MonoBehaviour
         }).setDelay(0.5f).setOnComplete(async () =>
         {
             isAnimationPlaying = false;
-            if (targetPercent >= 10)
+            if (targetPercent >=100)
             {
                 await UniTask.Delay(1000);
                 gameObject.SetActive(false);
