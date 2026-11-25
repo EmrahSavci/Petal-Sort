@@ -188,7 +188,8 @@ def difficulty(level):
         return [4 + (level >= 56), 3, 3], 6 + (level >= 51), .60, 2, level < 51
     if level <= 80:
         return [4, 4, 3, 3 + (level >= 76)], 7 + (level >= 71), .78, 3, False
-    return [4, 4, 4, 4], 9, .94, 3 if level < 91 else 4, False
+    # Son elli bölümde reklam dalları hariç bir veya iki kullanılabilir boş dal bulunur.
+    return [4, 4, 4, 4], 9, .94, 3 if level < 91 else 4, (1 + (level % 3 == 0) if level > 100 else level % 7 == 0)
 
 
 def build(level, attempt):
@@ -209,16 +210,19 @@ def build(level, attempt):
             colors[-1] = gate_color
         offset = len(rows)
         initial, moves, (can_hide, pots) = reverse_block(
-            colors, rng.randrange(2**31), int(has_empty and block == 0),
+            colors, rng.randrange(2**31), int(block < int(has_empty)),
             5 + size * 2 + min(12, level // 8))
         rows.extend(initial)
         # Hide any covered slot, then independently solve its actual reveal mechanics.
-        candidates = [(a, i) for a, row in enumerate(initial) for i in range(len(row) - 1)]
+        # Gizli renk, her iki komşusundan da farklıdır; açılınca taşınan rengi tekrarlamaz.
+        candidates = [(a, i) for a, row in enumerate(initial) for i in range(len(row) - 1)
+                      if row[i] != row[i + 1] and (i == 0 or row[i] != row[i - 1])]
         rng.shuffle(candidates)
         block_hidden = set(candidates[:round(len(candidates) * gray_rate)])
         # Erken bölümlerde de üç gri ve bir açık çiçekli tam dallar bulunabilir.
         if (3 <= level <= 25 or level >= 45) and block == 0:
-            full = [a for a, row in enumerate(initial) if len(row) == 4]
+            full = [a for a, row in enumerate(initial) if len(row) == 4
+                    and all(row[i] != row[i + 1] for i in range(3))]
             if not full:
                 raise ValueError("Need one full three-gray branch")
             triple = rng.choice(full)
@@ -282,10 +286,27 @@ def build(level, attempt):
                                          "flowerCollectionCount": 0},
                            "hiddenFlowerTargetColor": 0, "hiddenFlowerColorsBottomToTop": [],
                            "flowersLeftToRight": []})
+    # Tek/çift indeksler soldaki/sağdaki alanı belirler. Reklam dalları altta kalmaz.
+    total = len(level_rows)
+    middle = 2 * (total // 4)
+    ad_positions = [1, middle] if total - len(rows) == 2 else [1 if level % 3 else middle]
+    base_rows = level_rows[:len(rows)]
+    ads = iter(level_rows[len(rows):])
+    base = iter(enumerate(base_rows))
+    arranged, remap = [], {}
+    for index in range(total):
+        if index in ad_positions:
+            arranged.append(next(ads))
+        else:
+            old, row = next(base)
+            remap[old] = index
+            arranged.append(row)
+    level_rows = arranged
     level_data = {"LevelNumber": level, "ColumnCount": len(rows), "potColors": queue,
                   "LevelData": level_rows}
     level_data["ColumnCount"] = len(level_rows)
-    plan = [(old_to_new[a], old_to_new[b], n) for a, b, n in raw_moves]
+    assert len(level_rows) <= 22
+    plan = [(remap[old_to_new[a]], remap[old_to_new[b]], n) for a, b, n in raw_moves]
     solution = replay(level_data, plan)
     return {"data": level_data, "solution": solution,
             "stats": {"level": level, "branches": len(level_rows), "pots": len(queue),
@@ -355,7 +376,7 @@ def replay(data, plan):
 def main(path):
     levels = []
     signatures = set()
-    for number in range(1, 101):
+    for number in range(1, 151):
         for attempt in range(200):
             try:
                 level = build(number, attempt)
@@ -373,16 +394,20 @@ def main(path):
     with open(path, "w", encoding="utf-8") as stream:
         json.dump({"version": 2, "levels": levels}, stream, indent=2)
     write_guide(levels, Path(path).with_name("CampaignGuide.md"))
-    print("PASS: 100 unique levels and 100 complete booster-free solutions.")
+    print("PASS: 150 unique levels and 150 complete booster-free solutions.")
 
 
 def write_guide(levels, path):
     """Keep the design milestones and verification scope alongside the level assets."""
-    lines = ["# Petal Sort: 100 Level Kampanyası", "",
+    lines = ["# Petal Sort: 150 Level Kampanyası", "",
              "Her saksı için aynı renkten tam dört çiçek vardır. Gri çiçeklerin gerçek renkleri de toplama dahildir.",
              "Her dal en fazla dört çiçek taşır. Gri çiçeklerin üzerinde en az bir görünür çiçek vardır.", "",
              "Aşağıdaki dal aralıkları ana oyun alanıdır; her levele ayrıca 1–2 ödüllü reklam dalı eklenmiştir. Bu dallar açılana kadar kullanılamaz ve boş alan sayılmaz.",
              "Secret brush herhangi bir renkte tamamlanan saksıyla ilerler; hedef simgesi Grey Flower sprite'ıdır.", "",
+             "Toplam dal sınırı reklam dalları dahil 22'dir: sol ve sağ alanlarda en fazla 11'er dal bulunur.",
+             "Reklam dalları sağ üst veya orta sıralardadır; en alt sıraya yerleştirilmez.",
+             "Gizli çiçeğin gerçek rengi komşularından farklıdır; özellikle ilk 50 bölümde aynı renk tekrar açılmaz.",
+             "101–150: her bölümde reklamla açılan dallardan ayrı 1–2 kullanılabilir boş dal bulunur.", "",
              "- 1–4: 7 dal, yoğun gri çiçekler; bazı levellarda boş dal yok.",
              "- 5–10: 8 dal; 5, 7 ve 10. levellarda bir veya iki brush.",
              "- 11–15: 9 dal; 12 ve 14. levellarda brush, azalan boş dal kullanımı.",
@@ -400,7 +425,7 @@ def write_guide(levels, path):
              "flowerCollectionCount tamamlanması gereken dörtlü/saksı sayısıdır. isSecretFlower açıkken tüm renkler; kapalıyken brushOpenColors rengi sayılır.",
              "Bütün kayıtlı çözümler reklam dalları kilitli halde doğrulanmıştır; reklam izlemek tamamlamak için zorunlu değildir.",
              "Tablodaki hamle sayısı doğrulanmış yolun uzunluğudur; en kısa çözüm iddiası değildir. Elle asset düzenlenirse kayıtlı çözüm yeniden doğrulanmalıdır.", "",
-             "GameScene içindeki PetalLevelLoader listesi Level_1–Level_100 sırasındadır; test level zorlaması kapalıdır. Tutorial ayrı PetalTutorial.asset olarak kalır.",
+             "GameScene içindeki PetalLevelLoader listesi Level_1–Level_150 sırasındadır; test level zorlaması kapalıdır. Tutorial ayrı PetalTutorial.asset olarak kalır.",
              "Eski kullanıcı örneği Reference/OriginalLevel_1.asset içinde korunmuştur.", "",
              "## Level tablosu", "",
              "| Level | Toplam dal | Saksı | Renk | Gri | Brush | Herhangi renk brush | Reklam dalı | Boş dal | Çözüm hamlesi |",

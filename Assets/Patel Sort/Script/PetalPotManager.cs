@@ -127,7 +127,8 @@ public class PetalPotManager : MonoBehaviour
             if (!completionSent && currentPotIndex == PetalPotList.Count && PotList.Count == 0)
             {
                 completionSent = true;
-                PetalLevelLoader.Instance.LevelCompleted?.Invoke();
+                // Son saksıda Start ile eşleşen Complete eventini, sonuç ekranından önce göndeririz.
+                PetalLevelLoader.Instance.CompleteLevel();
             }
         }
     }

@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: 1066a21c2b59e104aa40ef71ebe60b41
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5799215149425373825
+    second: level area_0
+  - first:
+      213: 3135060341709949462
+    second: level area_1
+  - first:
+      213: -5621806860575120949
+    second: level area_2
+  - first:
+      213: -7286653989392459729
+    second: level area_3
+  - first:
+      213: -4444898269583650816
+    second: level area_4
+  - first:
+      213: 7531734280073505717
+    second: level area_5
+  - first:
+      213: 7498580146191598315
+    second: level area_6
+  - first:
+      213: -3865490084002797002
+    second: level area_7
+  - first:
+      213: -9073447588871273239
+    second: level area_8
+  - first:
+      213: 7013415844483192362
+    second: level area_9
+  - first:
+      213: -5590100311751737862
+    second: level area_10
+  - first:
+      213: 7826441035786304417
+    second: level area_11
+  - first:
+      213: -6225817215058887294
+    second: level area_12
+  - first:
+      213: -2494239704962210195
+    second: level area_13
+  - first:
+      213: -1578519833427587020
+    second: level area_14
+  - first:
+      213: 4624701682699071280
+    second: level area_15
+  - first:
+      213: 4242230220118749045
+    second: level area_16
+  - first:
+      213: -7216597308540534817
+    second: level area_17
+  - first:
+      213: -2281248996970053284
+    second: level area_18
+  - first:
+      213: -8065246941211921963
+    second: level area_19
+  - first:
+      213: 8605635473361617152
+    second: level area_20
+  - first:
+      213: -5703667582103107403
+    second: level area_21
+  - first:
+      213: -6881831397312131294
+    second: level area_22
+  - first:
+      213: -8647897040436861887
+    second: level area_23
+  - first:
+      213: 7467008826469517793
+    second: level area_24
+  - first:
+      213: -7565522226486183258
+    second: level area_25
+  - first:
+      213: -1282931743345903344
+    second: level area_26
+  - first:
+      213: 2996258581267499505
+    second: level area_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: level area_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1509
+        height: 1016
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7dcf621c8c058fa0800000000000000
+      internalID: -5799215149425373825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_1
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 975
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a490145c8f18b20800000000000000
+      internalID: 3135060341709949462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_2
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 981
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1e09722745bf1b0800000000000000
+      internalID: -5621806860575120949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_3
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 926
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2854119dca90ea90800000000000000
+      internalID: -7286653989392459729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_4
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 909
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000d7bae29c8052c0800000000000000
+      internalID: -4444898269583650816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_5
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 907
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbe9624c68168860800000000000000
+      internalID: 7531734280073505717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_6
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 901
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be20c8de9ee401860800000000000000
+      internalID: 7498580146191598315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_7
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 891
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ae734bf350b5ac0800000000000000
+      internalID: -3865490084002797002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_8
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 902
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e40439bd73a41280800000000000000
+      internalID: -9073447588871273239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_9
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 869
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2654884d88a45160800000000000000
+      internalID: 7013415844483192362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_10
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 865
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afdbc335269fb62b0800000000000000
+      internalID: -5590100311751737862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_11
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 879
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab3591e7aa1d9c60800000000000000
+      internalID: 7826441035786304417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_12
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 855
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d37eb8a347999a0800000000000000
+      internalID: -6225817215058887294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_13
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 675
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d666d01143ea26dd0800000000000000
+      internalID: -2494239704962210195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_14
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 657
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430d3a92398f71ae0800000000000000
+      internalID: -1578519833427587020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_15
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 181
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03fed6d7dad3e2040800000000000000
+      internalID: 4624701682699071280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_16
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 159
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57fea9da8ed6fda30800000000000000
+      internalID: 4242230220118749045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_17
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 130
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfb669abfe79db90800000000000000
+      internalID: -7216597308540534817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_18
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 116
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c514263bf106750e0800000000000000
+      internalID: -2281248996970053284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_19
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 129
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1f14373ac721090800000000000000
+      internalID: -8065246941211921963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_20
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 127
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00148305edb5d6770800000000000000
+      internalID: 8605635473361617152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_21
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 127
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b845dbad8088d0b0800000000000000
+      internalID: -5703667582103107403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_22
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 114
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f841f3ec2de70a0800000000000000
+      internalID: -6881831397312131294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_23
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 125
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144eb92d57f7cf780800000000000000
+      internalID: -8647897040436861887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_24
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 111
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e90c6c37f420a760800000000000000
+      internalID: 7467008826469517793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_25
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 125
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aaf7fd6e9dd10790800000000000000
+      internalID: -7565522226486183258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_26
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 125
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0197bce606c123ee0800000000000000
+      internalID: -1282931743345903344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level area_27
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 111
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f94aa70e49d49920800000000000000
+      internalID: 2996258581267499505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      level area_0: -5799215149425373825
+      level area_1: 3135060341709949462
+      level area_10: -5590100311751737862
+      level area_11: 7826441035786304417
+      level area_12: -6225817215058887294
+      level area_13: -2494239704962210195
+      level area_14: -1578519833427587020
+      level area_15: 4624701682699071280
+      level area_16: 4242230220118749045
+      level area_17: -7216597308540534817
+      level area_18: -2281248996970053284
+      level area_19: -8065246941211921963
+      level area_2: -5621806860575120949
+      level area_20: 8605635473361617152
+      level area_21: -5703667582103107403
+      level area_22: -6881831397312131294
+      level area_23: -8647897040436861887
+      level area_24: 7467008826469517793
+      level area_25: -7565522226486183258
+      level area_26: -1282931743345903344
+      level area_27: 2996258581267499505
+      level area_3: -7286653989392459729
+      level area_4: -4444898269583650816
+      level area_5: 7531734280073505717
+      level area_6: 7498580146191598315
+      level area_7: -3865490084002797002
+      level area_8: -9073447588871273239
+      level area_9: 7013415844483192362
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

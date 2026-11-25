@@ -86,6 +86,12 @@ public class PetalLevelLoader : MonoBehaviour
             if (!c.IsCompleted || !finishedColumns.Contains(c)) return;
         }
         if (targets == 0) return;
+        CompleteLevel();
+    }
+    public void CompleteLevel()
+    {
+        // Dal ve saksı kontrolleri aynı sonucu bildirirse event ve ödül akışı yalnızca bir kez çalışır.
+        if (completionSent) return;
         completionSent = true;
         // Ödül/reklam akışından önce bu denemenin başarılı sonucunu raporla.
         LevelProgressionAnalytics.Complete();
@@ -181,13 +187,24 @@ public class PetalLevelLoader : MonoBehaviour
             columnsParent[i].GetComponent<VerticalLayoutGroup>().enabled = enabled;
         }
     }
-    public const int MaxColumnCount = 25;
+    // Reklam ve booster dalları dahil iki alanda toplam en fazla 22 dal bulunabilir.
+    public const int MaxColumnCount = 22;
     public bool CanAddExtraColumn => currentLevelData != null && sceneColumns.Count < MaxColumnCount;
 
     public void AddExtraColumn()
     {
         if (!CanAddExtraColumn) return;
-        Branch column = Instantiate(currentLevelData.FlowerColumn, columnsParent[UnityEngine.Random.Range(0, 2)]);
+        // Yeni dalı daha az dal bulunan tarafa ekleyerek alan başına 11 sınırını koruruz.
+        int leftCount = 0, rightCount = 0;
+        foreach (var existing in sceneColumns)
+        {
+            if (existing == null) continue;
+            if (existing.transform.parent == columnsParent[0]) leftCount++;
+            else if (existing.transform.parent == columnsParent[1]) rightCount++;
+        }
+        int side = leftCount <= rightCount ? 0 : 1;
+        if ((side == 0 ? leftCount : rightCount) >= 11) return;
+        Branch column = Instantiate(currentLevelData.FlowerColumn, columnsParent[side]);
         // sceneColumns[i].gameObject.SetActive(true);
         sceneColumns.Add(column);
         PetalLevelData extraColumn = new PetalLevelData();

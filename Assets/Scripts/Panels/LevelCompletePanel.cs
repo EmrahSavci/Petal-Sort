@@ -66,12 +66,16 @@ public class LevelCompletePanel : MonoBehaviour
     public async void ShowNewFlowerPanel(Sprite flowerSprite,Sprite flowerSilhouetteSprite,int levelIndex)
     {
         isAnimationPlaying = true;
-        await UniTask.Delay(1000);
+        
+        int currentPercent = ((Mathf.Max(1, levelIndex) - 1) % 10) * 10;
+        
+        percentText.text = "%" + currentPercent.ToString("0");
+        newFlowerFillImage.fillAmount = currentPercent / 100f;
+        
         newFlowerFillImage.sprite = flowerSprite;
         newFlowerSilhouetteImage.sprite = flowerSilhouetteSprite;
-        int currentPercent = ((levelIndex % 10)-1) * 10; 
-        percentText.text = currentPercent.ToString("0%");
-        newFlowerFillImage.fillAmount = currentPercent / 100f;
+        await UniTask.Delay(1000);
+        
         FillAnimation(currentPercent);
 
     }
