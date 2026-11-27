@@ -1,0 +1,416 @@
+fileFormatVersion: 2
+guid: dc6f1843fcbc9e341bac90d03e9e67e5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5648210707449627513
+    second: Purple_Flower_Type_11_Sleep_0
+  - first:
+      213: -4426724198345126656
+    second: Purple_Flower_Type_11_Sleep_1
+  - first:
+      213: 2999809977428500348
+    second: Purple_Flower_Type_11_Sleep_2
+  - first:
+      213: 2615846275215768152
+    second: Purple_Flower_Type_11_Sleep_3
+  - first:
+      213: 5099340388497347182
+    second: Purple_Flower_Type_11_Sleep_4
+  - first:
+      213: -397835998335086975
+    second: Purple_Flower_Type_11_Sleep_5
+  - first:
+      213: -8951626936110004227
+    second: Purple_Flower_Type_11_Sleep_6
+  - first:
+      213: -4345254970955871445
+    second: Purple_Flower_Type_11_Sleep_7
+  - first:
+      213: 6438175725968618283
+    second: Purple_Flower_Type_11_Sleep_8
+  - first:
+      213: -2066344944496305380
+    second: Purple_Flower_Type_11_Sleep_9
+  - first:
+      213: -6107176235601139288
+    second: Purple_Flower_Type_11_Sleep_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 51
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Purple_Flower_Type_11_Sleep_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1239
+        height: 1234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973c71286b9726e40800000000000000
+      internalID: 5648210707449627513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Flower_Type_11_Sleep_1
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 1187
+        width: 45
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d430f9bcd1192c0800000000000000
+      internalID: -4426724198345126656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Flower_Type_11_Sleep_2
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1210
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f5c42e74771a920800000000000000
+      internalID: 2999809977428500348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Flower_Type_11_Sleep_3
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 1207
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ab345f35a5d4420800000000000000
+      internalID: 2615846275215768152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Flower_Type_11_Sleep_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1189
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62df2dd01f74c640800000000000000
+      internalID: 5099340388497347182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Flower_Type_11_Sleep_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 787
+        width: 112
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ecf50744a9a7af0800000000000000
+      internalID: -397835998335086975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Flower_Type_11_Sleep_6
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 817
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df74857babe65c380800000000000000
+      internalID: -8951626936110004227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Flower_Type_11_Sleep_7
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 771
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2bcca540ad82b3c0800000000000000
+      internalID: -4345254970955871445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Flower_Type_11_Sleep_8
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 146
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23f6eb36bef85950800000000000000
+      internalID: 6438175725968618283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Flower_Type_11_Sleep_9
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 98
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b9fdf883ed253e0800000000000000
+      internalID: -2066344944496305380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Flower_Type_11_Sleep_10
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 43
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a969482293fe3ba0800000000000000
+      internalID: -6107176235601139288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Purple_Flower_Type_11_Sleep_0: 5648210707449627513
+      Purple_Flower_Type_11_Sleep_1: -4426724198345126656
+      Purple_Flower_Type_11_Sleep_10: -6107176235601139288
+      Purple_Flower_Type_11_Sleep_2: 2999809977428500348
+      Purple_Flower_Type_11_Sleep_3: 2615846275215768152
+      Purple_Flower_Type_11_Sleep_4: 5099340388497347182
+      Purple_Flower_Type_11_Sleep_5: -397835998335086975
+      Purple_Flower_Type_11_Sleep_6: -8951626936110004227
+      Purple_Flower_Type_11_Sleep_7: -4345254970955871445
+      Purple_Flower_Type_11_Sleep_8: 6438175725968618283
+      Purple_Flower_Type_11_Sleep_9: -2066344944496305380
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

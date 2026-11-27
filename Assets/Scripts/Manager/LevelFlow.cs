@@ -244,13 +244,13 @@ public class LevelFlow : MonoBehaviour
 
     private   IEnumerator Celebrate()
     {
-        //confettiRoot.SetActive(true);
-        //foreach (var t in confettiRoot.GetComponentsInChildren<Transform>(true)) t.gameObject.SetActive(true);
-        //foreach (var p in confettiRoot.GetComponentsInChildren<ParticleSystem>(true))
-        //{
-        //    p.Stop(false, ParticleSystemStopBehavior.StopEmittingAndClear);
-        //    p.Play(false);
-        //}
+        confettiRoot.SetActive(true);
+        foreach (var t in confettiRoot.GetComponentsInChildren<Transform>(true)) t.gameObject.SetActive(true);
+        foreach (var p in confettiRoot.GetComponentsInChildren<ParticleSystem>(true))
+        {
+            p.Stop(false, ParticleSystemStopBehavior.StopEmittingAndClear);
+            p.Play(false);
+        }
         if (SoundManager.Instance != null) SoundManager.Instance.PlayWinSound();
         yield return new WaitForSecondsRealtime(confettiDelay);
         bool adClosed = false;
