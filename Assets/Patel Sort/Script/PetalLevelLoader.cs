@@ -40,6 +40,7 @@ public class PetalLevelLoader : MonoBehaviour
     public event Action LevelFailed;
     private readonly HashSet<Branch> finishedColumns = new HashSet<Branch>();
     private bool completionSent;
+    private PetalBranchLayout branchLayout;
     // Tutorial raporlarını kampanya levellarından ayrı tutar.
     private bool analyticsTutorial;
     // Öğretici açıkken booster tanıtımlarının parmak yönlendirmesini örtmesini engelleriz.
@@ -111,6 +112,9 @@ public class PetalLevelLoader : MonoBehaviour
             return;
         }
         Instance = this;
+        // Aynı düzenleyici iki tarafın aralık ve güvenli büyüme sınırını birlikte yönetir.
+        branchLayout = gameObject.AddComponent<PetalBranchLayout>();
+        branchLayout.Initialize(columnsParent);
     }
     private void Start()
     {
@@ -173,6 +177,7 @@ public class PetalLevelLoader : MonoBehaviour
         }
 
        
+        branchLayout.ResetForLevel();
         Debug.Log($"Level yüklendi: {(CurrentLevelIndex > 0 ? CurrentLevelIndex : currentLevelData.LevelNumber)}");
        petalPotManager.InitializePotManager(currentLevelData);
         FlowerClickMoveController.Instance.backMoveButton.Clickable(false);
@@ -218,6 +223,7 @@ public class PetalLevelLoader : MonoBehaviour
 
 
         );
+        branchLayout.Refresh();
     }
     private void ClearAllColumns()
     {
