@@ -52,7 +52,7 @@ MonoBehaviour:
       collectSecretFlowerSprite: {fileID: 21300000, guid: 8804a88f8cb39ce4c9763fc2a66d7108, type: 3}
     hiddenFlowerTargetColor: 0
     hiddenFlowerColorsBottomToTop: 0500000004000000
-    flowersLeftToRight: 0500000004000000
+    flowersLeftToRight: 0a00000004000000
   - isEmptyColumn: 0
     BrushData:
       isHaveBrush: 0

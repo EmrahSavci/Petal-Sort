@@ -170,13 +170,19 @@ def solve_mysteries(initial, limit=45000):
 
 def difficulty(level):
     """Milestones introduce mechanics before increasing their frequency."""
-    # İlk bölümlerde de kısmen dolu dallar ve yoğun gri renklerle alan yönetimi öğretilir.
-    early_brush = {5: 1, 7: 1, 10: 2, 12: 1, 14: 2, 16: 1, 18: 2, 20: 2}
+    # İlk beş bölüm temel taşımayı öğretir; yeni mekanikler ayrı eşiklerde açılır.
+    early_brush = {11: 1, 12: 1, 14: 2, 16: 1, 18: 2, 20: 2}
     early_empty = level in {1, 4, 6, 9, 12, 15}
+    if level <= 2:
+        return [2], 2, 0, 0, True
     if level <= 4:
-        return [3, 2], 4, .72, 0, early_empty
+        return [3], 3, 0, 0, True
+    if level == 5:
+        # Altı dalın ikisi kısmen doludur; tek boş dal ile temel mekanik korunur.
+        return [3, 1], 3, 0, 0, True
     if level <= 10:
-        return [3, 3], 5, .78, early_brush.get(level, 0), early_empty
+        # 6–8. bölümlerde sekiz, 9–10. bölümlerde dokuz dal bulunur.
+        return [4, 2 if level <= 8 else 3], 4, .65 + (level - 6) * .06, 0, True
     if level <= 15:
         return [4, 3], 5, .84, early_brush.get(level, 0), early_empty
     if level <= 25:
@@ -192,7 +198,17 @@ def difficulty(level):
     return [4, 4, 4, 4], 9, .94, 3 if level < 91 else 4, (1 + (level % 3 == 0) if level > 100 else level % 7 == 0)
 
 
+def hidden_prefix_length(row):
+    # Dizinin başı dalın arkasıdır; gizli grup açık uçtan önce kesintisiz kalır.
+    count = 0
+    while count + 1 < len(row) and row[count] != row[count + 1]:
+        count += 1
+    return count
+
+
 def build(level, attempt):
+    if level == 3:
+        return build_hidden_intro()
     rng = random.Random(20261111 + level * 7919 + attempt * 104729)
     sizes, color_count, gray_rate, brush_count, has_empty = difficulty(level)
     palette = list(range(9))
@@ -213,21 +229,19 @@ def build(level, attempt):
             colors, rng.randrange(2**31), int(block < int(has_empty)),
             5 + size * 2 + min(12, level // 8))
         rows.extend(initial)
-        # Hide any covered slot, then independently solve its actual reveal mechanics.
-        # Gizli renk, her iki komşusundan da farklıdır; açılınca taşınan rengi tekrarlamaz.
-        candidates = [(a, i) for a, row in enumerate(initial) for i in range(len(row) - 1)
-                      if row[i] != row[i + 1] and (i == 0 or row[i] != row[i - 1])]
-        rng.shuffle(candidates)
-        block_hidden = set(candidates[:round(len(candidates) * gray_rate)])
+        # Yalnız arkadan başlayan grubu gizleriz; gizli çiçeğin arkasında açık çiçek kalmaz.
+        # Komşu gerçek renkler farklı olduğu için açılan çiçek taşınan rengi tekrarlamaz.
+        block_hidden = {(a, i) for a, row in enumerate(initial)
+                        for i in range(round(hidden_prefix_length(row) * gray_rate))}
         # Erken bölümlerde de üç gri ve bir açık çiçekli tam dallar bulunabilir.
-        if (3 <= level <= 25 or level >= 45) and block == 0:
+        if (16 <= level <= 25 or level >= 45) and block == 0:
             full = [a for a, row in enumerate(initial) if len(row) == 4
                     and all(row[i] != row[i + 1] for i in range(3))]
             if not full:
                 raise ValueError("Need one full three-gray branch")
             triple = rng.choice(full)
             block_hidden.update((triple, i) for i in range(3))
-        if block_hidden:
+        if block_hidden or level <= 5:
             mystery_rows = [[(10 if (a, i) in block_hidden else c, c)
                              for i, c in enumerate(row)] for a, row in enumerate(initial)]
             moves, pots = solve_mysteries(mystery_rows)
@@ -241,7 +255,7 @@ def build(level, attempt):
     brush_rows = [a for a, block in enumerate(block_ids) if block > 0 and rows[a]]
     rng.shuffle(brush_rows)
     brush_rows.sort(key=lambda a: block_ids[a], reverse=level >= 61)
-    brush = {}
+    brush, secret_brush = {}, {}
     for index, a in enumerate(brush_rows[:brush_count]):
         block = block_ids[a]
         available = block_collection_counts[block]
@@ -252,6 +266,13 @@ def build(level, attempt):
         threshold = min(maximum, 1 + (level >= 41) + (level >= 76))
         if index > 0:
             threshold = 1 + (level + index) % threshold
+        if level >= 61:
+            # Renkli hedef mümkün değilse herhangi renk hedefi kullanılır; kilit döngüsü oluşmaz.
+            threshold = 3 + (level + index) % 2
+            choices = [c for c, total in available.items() if total >= threshold]
+            secret_brush[a] = index % 2 == 0 or not choices
+            if choices:
+                goal_color = choices[(level + index) % len(choices)]
         assert threshold > 0
         brush[a] = [goal_color] * threshold
 
@@ -265,7 +286,7 @@ def build(level, attempt):
         # Yeni veri şeması hedef rengi ve toplama sayısını ayrı alanlarda saklar.
         goal = brush.get(old, [])
         ordinal = list(brush).index(old) if old in brush else -1
-        secret = bool(goal) and (level % 3 != 0 if len(brush) == 1 else ordinal % 2 == 0)
+        secret = bool(goal) and secret_brush.get(old, level % 3 != 0 if len(brush) == 1 else ordinal % 2 == 0)
         level_rows.append({
             "isEmptyColumn": not actual,
             "BrushData": {"isHaveBrush": bool(goal), "isSecretFlower": secret,
@@ -275,11 +296,12 @@ def build(level, attempt):
             "hiddenFlowerColorsBottomToTop": actual,
             "flowersLeftToRight": [10 if (old, i) in hidden else c for i, c in enumerate(actual)]})
     # Her erken levelde hem iki hem üç çiçekli dal bulunur; yalnız tam dallar üretilmez.
-    if level <= 25:
+    if 6 <= level <= 25:
         lengths = {len(row["flowersLeftToRight"]) for row in level_rows}
         assert 2 in lengths and 3 in lengths, "Early levels need both partial branch sizes"
     # Ödüllü dallar opsiyoneldir; ana çözüm bunları açmayı gerektirmez.
-    for _ in range(2 if level >= 20 and level % 2 == 0 else 1):
+    ad_count = (2 if level >= 20 and level % 2 == 0 else 1) if level > 10 else 0
+    for _ in range(ad_count):
         level_rows.append({"isEmptyColumn": False,
                            "BrushData": {"isHaveBrush": False, "isSecretFlower": False,
                                          "isAddBranchPanel": True, "brushOpenColors": 0,
@@ -289,7 +311,7 @@ def build(level, attempt):
     # Tek/çift indeksler soldaki/sağdaki alanı belirler. Reklam dalları altta kalmaz.
     total = len(level_rows)
     middle = 2 * (total // 4)
-    ad_positions = [1, middle] if total - len(rows) == 2 else [1 if level % 3 else middle]
+    ad_positions = [1, middle] if ad_count == 2 else ([1 if level % 3 else middle] if ad_count else [])
     base_rows = level_rows[:len(rows)]
     ads = iter(level_rows[len(rows):])
     base = iter(enumerate(base_rows))
@@ -308,6 +330,12 @@ def build(level, attempt):
     assert len(level_rows) <= 22
     plan = [(remap[old_to_new[a]], remap[old_to_new[b]], n) for a, b, n in raw_moves]
     solution = replay(level_data, plan)
+    if level <= 5:
+        assert len(solution) <= (4 if level <= 2 or level == 4 else 6), "Opening levels need a short solution"
+    else:
+        # Altıncı bölümde üç gizli çiçekle başlar; ilk tanıtım bölümlerinde sayı kademeli artar.
+        minimum = 3 + (level >= 8) + (level >= 10) if level <= 10 else 3
+        assert len(hidden) >= minimum, "Need more hidden flowers after the introduction"
     return {"data": level_data, "solution": solution,
             "stats": {"level": level, "branches": len(level_rows), "pots": len(queue),
                       "flowers": sum(map(len, rows)), "colors": len(set(queue)),
@@ -315,6 +343,30 @@ def build(level, attempt):
                       "empty": sum(not r for r in rows), "moves": len(solution),
                       "adBranches": len(level_rows) - len(rows),
                       "secretBrush": sum(r["BrushData"]["isSecretFlower"] for r in level_rows)}}
+
+
+def build_hidden_intro():
+    # Üçüncü bölüm öğreticisinin sabit hamleleriyle iki farklı gizli renk tanıtılır.
+    actual = [[3, 5, 5, 7], [5, 3, 3, 7], [7, 7, 3, 5], []]
+    rows = []
+    for index, colors in enumerate(actual):
+        visible = colors.copy()
+        if index < 2:
+            visible[0] = 10
+        rows.append({"isEmptyColumn": not colors,
+                     "BrushData": {"isHaveBrush": False, "isSecretFlower": False,
+                                   "isAddBranchPanel": False, "brushOpenColors": 0,
+                                   "flowerCollectionCount": 0},
+                     "hiddenFlowerTargetColor": 0, "hiddenFlowerColorsBottomToTop": colors,
+                     "flowersLeftToRight": visible})
+    data = {"LevelNumber": 3, "ColumnCount": 4, "potColors": [7, 3, 5], "LevelData": rows}
+    plan = [(0, 3, 1), (1, 3, 1), (2, 0, 1), (2, 1, 1),
+            (2, 3, 2), (0, 2, 3), (1, 0, 3), (2, 1, 3)]
+    solution = replay(data, plan)
+    return {"data": data, "solution": solution,
+            "stats": {"level": 3, "branches": 4, "pots": 3, "flowers": 12,
+                      "colors": 3, "gray": 2, "brush": 0, "empty": 1,
+                      "moves": len(solution), "adBranches": 0, "secretBrush": 0}}
 
 
 def replay(data, plan):
@@ -328,6 +380,12 @@ def replay(data, plan):
     actual_counts = collections.Counter(c for row in rows for _, c in row)
     assert actual_counts == collections.Counter({c: n * 4 for c, n in collections.Counter(data["potColors"]).items()})
     assert all(not r or r[-1][0] != 10 for r in rows)
+    # İlk açık çiçekten sonra gizli çiçek bulunamaz; sağ dalda görsel sıra ters olsa da veri aynı yöndedir.
+    for row in rows:
+        exposed = False
+        for visible, actual in row:
+            assert visible != 10 or not exposed, "Hidden flowers must form a rear prefix"
+            exposed |= visible != 10
     def unlocked(index):
         brush = brushes[index]
         if brush.get("isAddBranchPanel", False):
@@ -392,7 +450,7 @@ def main(path):
         else:
             raise RuntimeError("Failed to construct level " + str(number))
     with open(path, "w", encoding="utf-8") as stream:
-        json.dump({"version": 2, "levels": levels}, stream, indent=2)
+        json.dump({"version": 4, "levels": levels}, stream, indent=2)
     write_guide(levels, Path(path).with_name("CampaignGuide.md"))
     print("PASS: 150 unique levels and 150 complete booster-free solutions.")
 
@@ -402,21 +460,28 @@ def write_guide(levels, path):
     lines = ["# Petal Sort: 150 Level Kampanyası", "",
              "Her saksı için aynı renkten tam dört çiçek vardır. Gri çiçeklerin gerçek renkleri de toplama dahildir.",
              "Her dal en fazla dört çiçek taşır. Gri çiçeklerin üzerinde en az bir görünür çiçek vardır.", "",
-             "Aşağıdaki dal aralıkları ana oyun alanıdır; her levele ayrıca 1–2 ödüllü reklam dalı eklenmiştir. Bu dallar açılana kadar kullanılamaz ve boş alan sayılmaz.",
+             "Gizli çiçekler dalın arkasından başlayan kesintisiz bir gruptur; arkalarında açık çiçek bulunmaz.",
+             "11. levelden itibaren 1–2 ödüllü reklam dalı bulunur. Bu dallar açılana kadar kullanılamaz ve boş alan sayılmaz.",
              "Secret brush herhangi bir renkte tamamlanan saksıyla ilerler; hedef simgesi Grey Flower sprite'ıdır.", "",
              "Toplam dal sınırı reklam dalları dahil 22'dir: sol ve sağ alanlarda en fazla 11'er dal bulunur.",
              "Reklam dalları sağ üst veya orta sıralardadır; en alt sıraya yerleştirilmez.",
              "Gizli çiçeğin gerçek rengi komşularından farklıdır; özellikle ilk 50 bölümde aynı renk tekrar açılmaz.",
              "101–150: her bölümde reklamla açılan dallardan ayrı 1–2 kullanılabilir boş dal bulunur.", "",
-             "- 1–4: 7 dal, yoğun gri çiçekler; bazı levellarda boş dal yok.",
-             "- 5–10: 8 dal; 5, 7 ve 10. levellarda bir veya iki brush.",
-             "- 11–15: 9 dal; 12 ve 14. levellarda brush, azalan boş dal kullanımı.",
+             "- 1–2: 3 dal, 2 renk, bir boş dal; gizli çiçek, reklam dalı ve brush yok.",
+             "- 1–3: gerçek kampanya bölümünün üzerinde parmak yönlendirmesi vardır; tamamlanan öğreticiler tekrar gösterilmez.",
+             "- 3: 4 dal, 3 renk, bir boş dal ve iki gizli çiçek; sekiz yönlendirilmiş hamleyle çözülür.",
+             "- 4: 4 dal, 3 renk, bir boş dal; gizli çiçek, reklam dalı ve brush yok. Dört hamlede çözülebilir.",
+             "- 5: 6 dal, 3 renk, bir boş dal ve kısmen dolu dallar; gizli çiçek, reklam dalı ve brush yok.",
+             "- 6–8: 8 dal; 9–10: 9 dal. Bir boş dal ve en az 3–5 gizli çiçek; reklam dalı ve brush yok.",
+             "- 11–150: her levelde en az üç gizli çiçek vardır.",
+             "- 11–15: reklam dalları ve brush mekanikleri başlar; 11, 12 ve 14 dahil seçili levellarda brush bulunur.",
              "- 16–25: 10 dal, yoğun gri renkler ve hiç tam boş dal yok; 16, 18 ve 20 dahil seçili levellarda brush.",
-             "- İlk 25 levelin her birinde hem iki hem üç çiçekli dallar vardır; 3–25 arasında en az bir tam dal üç gri ve bir açık çiçek taşır.",
+             "- 6–25 arasında kısmen dolu dallar kullanılır; 16–25 arasında üç gri ve bir açık çiçekli dallar bulunabilir.",
              "- 26–40: 9–10 dal; bir veya iki brush, önce ulaşılabilen saksılardan açılır.",
              "- 41–50: 13 dal; daha çok gri ve iki brush.",
              "- 51–60: 13–14 dal; tam boş dal yok, 2–3 çiçekli dallar çalışma alanıdır.",
              "- 61–80: 18–19 dal; üç brush ve yoğun gizli renkler.",
+             "- 61–150: brush hedefleri 3–4 tamamlanmış dörtlüdür; renkli hedef veya herhangi renk hedefi kullanılabilir.",
              "- 81–100: 20 dal, 16 saksı, 64 çiçek; son on levelde dört brush.",
              "- 45 ve sonrasında en az bir dört çiçekli dalda üç gri çiçek bulunur.", "",
              "## Çözüm doğrulaması", "",
@@ -425,7 +490,7 @@ def write_guide(levels, path):
              "flowerCollectionCount tamamlanması gereken dörtlü/saksı sayısıdır. isSecretFlower açıkken tüm renkler; kapalıyken brushOpenColors rengi sayılır.",
              "Bütün kayıtlı çözümler reklam dalları kilitli halde doğrulanmıştır; reklam izlemek tamamlamak için zorunlu değildir.",
              "Tablodaki hamle sayısı doğrulanmış yolun uzunluğudur; en kısa çözüm iddiası değildir. Elle asset düzenlenirse kayıtlı çözüm yeniden doğrulanmalıdır.", "",
-             "GameScene içindeki PetalLevelLoader listesi Level_1–Level_150 sırasındadır; test level zorlaması kapalıdır. Tutorial ayrı PetalTutorial.asset olarak kalır.",
+             "Bu kampanya Level_1–Level_150 dosyalarını kapsar. Tutorial ayrı PetalTutorial.asset olarak kalır; sahnenin test level ayarı bu düzenlemeyle değiştirilmez.",
              "Eski kullanıcı örneği Reference/OriginalLevel_1.asset içinde korunmuştur.", "",
              "## Level tablosu", "",
              "| Level | Toplam dal | Saksı | Renk | Gri | Brush | Herhangi renk brush | Reklam dalı | Boş dal | Çözüm hamlesi |",

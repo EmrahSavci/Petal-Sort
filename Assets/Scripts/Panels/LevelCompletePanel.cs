@@ -38,9 +38,9 @@ public class LevelCompletePanel : MonoBehaviour
         lightEffect.transform.localScale = Vector3.zero;
         for (int i = 0; i < stars.Length; i++)
             stars[i].transform.localScale = Vector3.zero;
-       // rewardButton.transform.localScale = Vector3.zero;
-        mainMenuButton.transform.localScale = Vector3.zero;
-        //nextButton.transform.localScale = Vector3.zero;
+        rewardButton.SetActive(false);
+        nextButton.SetActive(false);
+       
     }
     async void ShowEffect()
     {
@@ -57,7 +57,7 @@ public class LevelCompletePanel : MonoBehaviour
         //    LeanTween.scale(rewardButton, Vector3.one * 1.1f, 0.5f).setLoopPingPong();
         //});
 
-        await UniTask.WaitUntil(() => isAnimationPlaying);
+        await UniTask.WaitUntil(() => !isAnimationPlaying);
         rewardButton.SetActive(true);
         nextButton.SetActive(true);
        // LeanTween.scale(mainMenuButton, Vector3.one, 0.5f).setEase(LeanTweenType.easeOutBack).setDelay(1.2f);

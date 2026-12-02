@@ -44,7 +44,9 @@ public class PetalLevelLoader : MonoBehaviour
     // Tutorial raporlarını kampanya levellarından ayrı tutar.
     private bool analyticsTutorial;
     // Öğretici açıkken booster tanıtımlarının parmak yönlendirmesini örtmesini engelleriz.
-    public bool IsTutorial => analyticsTutorial;
+    // Kampanya öğreticisinde booster tanıtımı kapalı kalır; analitik yine gerçek leveli raporlar.
+    public bool IsGuidedLevel { get; set; }
+    public bool IsTutorial => analyticsTutorial || IsGuidedLevel;
     public System.Collections.Generic.IReadOnlyList<Branch> ActiveColumns => sceneColumns;
     public void LoadTutorial(PetalLevelDataSO data) { analyticsTutorial = true; CurrentLevelIndex = 0; currentLevelData = data; LoadCurrentLevel(); if (levelText != null) levelText.text = "Tutorial"; }
     public bool HasLevel(int index) => levels != null && index > 0 && index <= levels.Length && levels[index - 1] != null;
@@ -123,6 +125,7 @@ public class PetalLevelLoader : MonoBehaviour
 
     public void LoadCurrentLevel()
     {
+        IsGuidedLevel = false;
         if (currentLevelData == null)
         {
             Debug.LogError("Current Level Data atanmamış.");

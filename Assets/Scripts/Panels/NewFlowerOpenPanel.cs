@@ -36,7 +36,7 @@ public class NewFlowerOpenPanel : MonoBehaviour
         flowerIcon.transform.localScale = Vector3.one;
         flowerIcon.gameObject.SetActive(true);
         
-        
+        SoundManager.Instance.PlayNewFlowerOpenSound();
         LeanTween.moveX(collectionArea.GetComponent<RectTransform>(), -447, 1f).setEase(LeanTweenType.easeInOutBack);
         await Task.Delay(500); // Wait for 0.5 seconds before starting the animation
 

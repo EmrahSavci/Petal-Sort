@@ -47,6 +47,9 @@ public class Branch : MonoBehaviour,IPointerClickHandler
     public bool HideFlowersAfterComplete => hideFlowersAfterComplete;
     public bool isEmptyColumn = false;
     public bool IsHaveBrush => brushOpenData != null && brushOpenData.isHaveBrush && !brushOpened;
+    // Öğretici sayacı değiştirmez; yalnızca gerçek kilit koşulunu ve ilerlemeyi okur.
+    public BranchBrushData BrushRequirement => brushOpenData;
+    public int BrushCollectionsRemaining => brushOpenFlowerCount;
     public bool IsAddBranchPanel;
     [Header("Mix Animation")]
     [SerializeField] private float mixDuration = 0.55f;
@@ -54,6 +57,9 @@ public class Branch : MonoBehaviour,IPointerClickHandler
     [SerializeField] private float mixDelay = 0.1f;
 
     private bool isMixing;
+    // Karıştırılan veya taşımanın kaynak/hedefi olan dal yeni hamle kabul etmez.
+    public bool IsBusy => isMixing || (FlowerClickMoveController.Instance != null
+        && FlowerClickMoveController.Instance.IsColumnBusy(this));
     private FlowerDataSO loadedFlowerDatabase;
 
     [Header("Brush References")]
@@ -213,7 +219,7 @@ public class Branch : MonoBehaviour,IPointerClickHandler
                 }
                 else
                 {
-                   Debug.Log("AdMobRewarded is not ready or instance is null.");
+                   AdMobRewarded.Instance.ShowNotReadyAdsPopUp();
                 }
             });
         }
@@ -283,7 +289,7 @@ public class Branch : MonoBehaviour,IPointerClickHandler
 
     public void OnPointerClick(PointerEventData eventData)
     {
-        if (IsCompleted || IsHaveBrush || IsAddBranchPanel)
+        if (IsCompleted || IsHaveBrush || IsAddBranchPanel || IsBusy)
             return;
 
         if (FlowerClickMoveController.Instance == null)
@@ -326,12 +332,13 @@ public class Branch : MonoBehaviour,IPointerClickHandler
     #region Mix Booster
     public void MixFlowersInColumn()
     {
-        if (isMixing)
+        if (IsBusy || IsCompleted || IsHaveBrush || IsAddBranchPanel)
             return;
 
         if (Flowers == null || Flowers.Count <= 1)
             return;
 
+        FlowerClickMoveController.Instance.InvalidateUndo();
         StartCoroutine(MixFlowersRoutine());
 
     }
@@ -361,21 +368,13 @@ public class Branch : MonoBehaviour,IPointerClickHandler
             PetalFlower flower = Flowers[i];
 
             Vector2 startPosition = flower.Rect.anchoredPosition;
-            Vector2 targetPosition = slotsBottomToTop[i].anchoredPosition;
+            // Slot ve çiçek farklı parent/anchor kullanabilir; dünya hedefini çiçeğin kendi koordinatına çeviririz.
+            Vector2 targetPosition = startPosition + (Vector2)flower.Rect.parent.InverseTransformVector(
+                GetSlotWorldPosition(i) - flower.Rect.position);
 
-            float sideOffset;
-
-            // Çiçek yukarı çıkıyorsa sol taraftan,
-            // aşağı iniyorsa sağ taraftan dolaşsın.
-            if (targetPosition.y > startPosition.y)
-            {
-                sideOffset = -mixCurveWidth;
-            }
-            else if (targetPosition.y < startPosition.y)
-            {
-                sideOffset = mixCurveWidth;
-            }
-            else
+            // Yatayda yer değiştiren çiftler, dalın üstünden ve altından kavis çizerek geçer.
+            float sideOffset = targetPosition.x > startPosition.x ? mixCurveWidth : -mixCurveWidth;
+            if ((targetPosition - startPosition).sqrMagnitude < .0001f)
             {
                 // Ortadaki çiçek kendi yerinde kalıyorsa curve gerekmez.
                 flower.Rect.anchoredPosition = targetPosition;
@@ -405,10 +404,13 @@ public class Branch : MonoBehaviour,IPointerClickHandler
             Flowers[i].CanvasGroup.blocksRaycasts = true;
         }
 
+        // Animasyon sırasında dal ölçeği veya yerleşimi değiştiyse güncel yuvalara tam oturturuz.
+        Arrange(false);
+
         // YENI - Karistirma sonrasinda aciga cikan gri/buzlu cicegi de cozer.
         yield return RevealExposedTop();
         isMixing = false;
-        FlowerClickMoveController.Instance.backMoveButton.Clickable(false);
+        FlowerClickMoveController.Instance.RefreshUndoState();
     }
     private IEnumerator MoveMixedFlowerCurve(
     PetalFlower flower,
@@ -420,7 +422,8 @@ public class Branch : MonoBehaviour,IPointerClickHandler
             flower.Rect,
             targetPosition,
             mixDuration,
-            sideOffset
+            sideOffset,
+            true
         );
 
         flower.Rect.anchoredPosition = targetPosition;
@@ -432,7 +435,7 @@ public class Branch : MonoBehaviour,IPointerClickHandler
     #region Cut Booster
     public List<PetalFlower> GetCutGroupFromFlower(PetalFlower clickedFlower)
     {
-        if (IsCompleted)
+        if (IsCompleted || IsHaveBrush || IsAddBranchPanel || IsBusy)
             return null;
 
         if (clickedFlower == null)
@@ -468,7 +471,7 @@ public class Branch : MonoBehaviour,IPointerClickHandler
     public List<PetalFlower> GetSelectedGroupFromTopFlower(PetalFlower clickedFlower)
     {
         // Çiçek veya kod üzerinden seçim de brush/reklam kilidini atlayamaz.
-        if (IsCompleted || IsHaveBrush || IsAddBranchPanel)
+        if (IsCompleted || IsHaveBrush || IsAddBranchPanel || IsBusy)
             return null;
 
         if (Flowers == null || Flowers.Count == 0)
@@ -510,7 +513,7 @@ public class Branch : MonoBehaviour,IPointerClickHandler
 
     public bool CanAcceptColor(FlowerColorId colorId)
     {
-        if (IsCompleted || IsHaveBrush || IsAddBranchPanel)
+        if (IsCompleted || IsHaveBrush || IsAddBranchPanel || IsBusy)
             return false;
 
         if (FreeSpace <= 0)
@@ -532,7 +535,7 @@ public class Branch : MonoBehaviour,IPointerClickHandler
         if (selectedGroup == null || selectedGroup.Count == 0)
             return 0;
 
-        if (IsCompleted || IsHaveBrush || IsAddBranchPanel || FreeSpace <= 0) return 0;
+        if (IsCompleted || IsHaveBrush || IsAddBranchPanel || IsBusy || FreeSpace <= 0) return 0;
 
         // YENI - Programatik tasimada da buz kilidi korunur.
         foreach (var item in selectedGroup) if (item == null || item.IsMoveLocked) return 0;
@@ -730,8 +733,11 @@ public class Branch : MonoBehaviour,IPointerClickHandler
         var top = GetTopFlower();
         if (top == null) yield break;
         if (top.colorId == FlowerColorId.Gray)
+        {
             TryChangeTopGrayFlowerColor(top.hiddenColorId, loadedFlowerDatabase);
-        
+            // Kaynak dal, gizli çiçeğin açılma animasyonu tamamlanınca yeniden seçilebilir.
+            yield return new WaitForSecondsRealtime(.65f);
+        }
     }
 
     #region Gray Flower Color Change
@@ -771,12 +777,14 @@ public class Branch : MonoBehaviour,IPointerClickHandler
         topFlower.flowerFallEffect.Play();
         topFlower.greenPlantAnimation.enabled = true;
         topFlower.greenPlantAnimation.Play("OpenFlower");
+        SoundManager.Instance.PlayGrayFlowerOpenSound();
         await UniTask.Delay(TimeSpan.FromSeconds(0.6f));
+        if (this == null || topFlower == null) return;
         topFlower.greenPlantAnimation.enabled = false;
         if (image != null && spriteDatabase != null)
         {
             topFlower.GetData(spriteDatabase.GetData(newColorId));
-            SoundManager.Instance.PlayGrayFlowerOpenSound();
+
             //image.sprite = spriteDatabase.GetData(newColorId).IdleSprite;
         }
 

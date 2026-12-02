@@ -1,0 +1,1300 @@
+fileFormatVersion: 2
+guid: 71bfacac3a617c743b9e638d17b945ff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4126824260455253510
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_0"
+  - first:
+      213: -336397334025408004
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_1"
+  - first:
+      213: -9200471401662555933
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_2"
+  - first:
+      213: -7863579287760147582
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_3"
+  - first:
+      213: -4333598614972978716
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_4"
+  - first:
+      213: 7321370165350933089
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_5"
+  - first:
+      213: 7997535589993351746
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_6"
+  - first:
+      213: 7192626476865584564
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_7"
+  - first:
+      213: -4317264187185309360
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_8"
+  - first:
+      213: -6389205240900165503
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_9"
+  - first:
+      213: 4218331548027595057
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_10"
+  - first:
+      213: -9191215696504266780
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_11"
+  - first:
+      213: 5227768485892792901
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_12"
+  - first:
+      213: 2474641510680803775
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_13"
+  - first:
+      213: 3780771992631597390
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_14"
+  - first:
+      213: 322221315945781867
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_15"
+  - first:
+      213: -2233464794828639100
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_16"
+  - first:
+      213: -7306718438179331476
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_17"
+  - first:
+      213: -2083062887809149101
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_18"
+  - first:
+      213: 4743846013422800266
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_19"
+  - first:
+      213: 3900501411705682040
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_20"
+  - first:
+      213: 8037010579603072216
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_21"
+  - first:
+      213: -8937084648179524622
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_22"
+  - first:
+      213: -1182068118078359157
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_23"
+  - first:
+      213: -8435828303387183723
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_24"
+  - first:
+      213: -6802182424840952470
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_25"
+  - first:
+      213: 8282320638454575434
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_26"
+  - first:
+      213: -375291727217428617
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_27"
+  - first:
+      213: 2289554153365799875
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_28"
+  - first:
+      213: -4165582650462710221
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_29"
+  - first:
+      213: -500683193653900506
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_30"
+  - first:
+      213: 557290847956100717
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_31"
+  - first:
+      213: 4180171036321623510
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_32"
+  - first:
+      213: -6572350285928004839
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_33"
+  - first:
+      213: 1461310322396636058
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_34"
+  - first:
+      213: -1345754650019430164
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_35"
+  - first:
+      213: -3377675037426768437
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_36"
+  - first:
+      213: -3301070948184458367
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_37"
+  - first:
+      213: 7097643636094193611
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_38"
+  - first:
+      213: -360855134424521380
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_39"
+  - first:
+      213: -5218110358030954036
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_40"
+  - first:
+      213: -3136228737736642166
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_41"
+  - first:
+      213: 7530758288486478845
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_42"
+  - first:
+      213: -526360973700349745
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_43"
+  - first:
+      213: 360562576102834234
+    second: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_44"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1610
+        height: 972
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9b91133339ab6c0800000000000000
+      internalID: -4126824260455253510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_1"
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 521
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1f6023860e45bf0800000000000000
+      internalID: -336397334025408004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_2"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 495
+        width: 5
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e853c1a10c515080800000000000000
+      internalID: -9200471401662555933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_3"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 386
+        width: 5
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28befe10d44fed290800000000000000
+      internalID: -7863579287760147582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_4"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 313
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e929632507fbd3c0800000000000000
+      internalID: -4333598614972978716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_5"
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 278
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162a2e6006bba9560800000000000000
+      internalID: 7321370165350933089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_6"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 5
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a09101f34fcfe60800000000000000
+      internalID: 7997535589993351746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_7"
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 80
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd74ab2ca751d360800000000000000
+      internalID: 7192626476865584564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_8"
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 88
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059dd49781ff514c0800000000000000
+      internalID: -4317264187185309360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_9"
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 80
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180e4135fabf457a0800000000000000
+      internalID: -6389205240900165503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_10"
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 78
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139220971368a8a30800000000000000
+      internalID: 4218331548027595057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_11"
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 64
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef5edb650e327080800000000000000
+      internalID: -9191215696504266780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_12"
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 64
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5422f917db3cc8840800000000000000
+      internalID: 5227768485892792901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_13"
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 68
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9b09eb751b75220800000000000000
+      internalID: 2474641510680803775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_14"
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 66
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e495d8d8810087430800000000000000
+      internalID: 3780771992631597390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_15"
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 70
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ad1046492c87400800000000000000
+      internalID: 322221315945781867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_16"
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 66
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484f5ed3a932101e0800000000000000
+      internalID: -2233464794828639100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_17"
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 64
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62268a0b42599a90800000000000000
+      internalID: -7306718438179331476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_18"
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 66
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357165f07597713e0800000000000000
+      internalID: -2083062887809149101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_19"
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 60
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d0833b0d685d140800000000000000
+      internalID: 4743846013422800266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_20"
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 50
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87870a24e5d512630800000000000000
+      internalID: 3900501411705682040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_21"
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 59
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d42c4d4a82398f60800000000000000
+      internalID: 8037010579603072216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_22"
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 56
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb99a9fcd819f380800000000000000
+      internalID: -8937084648179524622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_23"
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 56
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89ff993f43789fe0800000000000000
+      internalID: -1182068118078359157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_24"
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 31
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595bb6e5adaedea80800000000000000
+      internalID: -8435828303387183723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_25"
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 50
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6523f5cf1bc991a0800000000000000
+      internalID: -6802182424840952470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_26"
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 35
+        width: 37
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41b8f23db6b0f270800000000000000
+      internalID: 8282320638454575434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_27"
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 57
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 777ff089922bacaf0800000000000000
+      internalID: -375291727217428617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_28"
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 48
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c383653f5126cf10800000000000000
+      internalID: 2289554153365799875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_29"
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 52
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 336d3ac46a0e036c0800000000000000
+      internalID: -4165582650462710221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_30"
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 56
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b4041c9473d09f0800000000000000
+      internalID: -500683193653900506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_31"
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 37
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66eff4d215ebb700800000000000000
+      internalID: 557290847956100717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_32"
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dda358f863f20a30800000000000000
+      internalID: 4180171036321623510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_33"
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 39
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91303db9c325ac4a0800000000000000
+      internalID: -6572350285928004839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_34"
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 39
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a932011fefd974410800000000000000
+      internalID: 1461310322396636058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_35"
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 33
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce003c2a64be25de0800000000000000
+      internalID: -1345754650019430164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_36"
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 15
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5297bf2761021d0800000000000000
+      internalID: -3377675037426768437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_37"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 23
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b7a13667d3032d0800000000000000
+      internalID: -3301070948184458367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_38"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 11
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcfc4b73845ef7260800000000000000
+      internalID: 7097643636094193611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_39"
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 14
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c552049ca2cfdfaf0800000000000000
+      internalID: -360855134424521380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_40"
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 0
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc157cea64c8597b0800000000000000
+      internalID: -5218110358030954036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_41"
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 13
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81f5d85490e974d0800000000000000
+      internalID: -3136228737736642166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_42"
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 17
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df3b09283c0a28860800000000000000
+      internalID: 7530758288486478845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_43"
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 8
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc046f2bb7df1b8f0800000000000000
+      internalID: -526360973700349745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_44"
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 8
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30c8eba0c9f00500800000000000000
+      internalID: 360562576102834234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_0": -4126824260455253510
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_1": -336397334025408004
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_10": 4218331548027595057
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_11": -9191215696504266780
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_12": 5227768485892792901
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_13": 2474641510680803775
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_14": 3780771992631597390
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_15": 322221315945781867
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_16": -2233464794828639100
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_17": -7306718438179331476
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_18": -2083062887809149101
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_19": 4743846013422800266
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_2": -9200471401662555933
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_20": 3900501411705682040
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_21": 8037010579603072216
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_22": -8937084648179524622
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_23": -1182068118078359157
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_24": -8435828303387183723
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_25": -6802182424840952470
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_26": 8282320638454575434
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_27": -375291727217428617
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_28": 2289554153365799875
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_29": -4165582650462710221
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_3": -7863579287760147582
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_30": -500683193653900506
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_31": 557290847956100717
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_32": 4180171036321623510
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_33": -6572350285928004839
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_34": 1461310322396636058
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_35": -1345754650019430164
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_36": -3377675037426768437
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_37": -3301070948184458367
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_38": 7097643636094193611
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_39": -360855134424521380
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_4": -4333598614972978716
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_40": -5218110358030954036
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_41": -3136228737736642166
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_42": 7530758288486478845
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_43": -526360973700349745
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_44": 360562576102834234
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_5": 7321370165350933089
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_6": 7997535589993351746
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_7": 7192626476865584564
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_8": -4317264187185309360
+      "Reklam Hen\xFCz Haz\u0131r De\u011Fil Bah\xE7e Afi\u015Fi_9": -6389205240900165503
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

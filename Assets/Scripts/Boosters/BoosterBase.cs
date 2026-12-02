@@ -54,6 +54,15 @@ public class BoosterBase : MonoBehaviour
     public virtual void BoosterData()
     {
         boosterCount = PlayerPrefs.GetInt(boosterDataKey, boosterCount);
+        // Yeni ve mevcut oyunculara öğretici için bir ek hak yalnızca bir kez verilir.
+        string bonusKey = "Tutorial.Booster." + boosterDataKey + ".Bonus";
+        if (!PlayerPrefs.HasKey(bonusKey))
+        {
+            boosterCount++;
+            PlayerPrefs.SetInt(boosterDataKey, boosterCount);
+            PlayerPrefs.SetInt(bonusKey, 1);
+            PlayerPrefs.Save();
+        }
         if (boosterCountText != null) boosterCountText.text = boosterCount.ToString();
         if(boosterOpenLevelIndex>GameData.LevelIndex)
         {
@@ -92,12 +101,7 @@ public class BoosterBase : MonoBehaviour
             isClickableButton = true;
             isPurchased = false;
         }
-        // Booster tanıtımını tutorial bitene kadar erteler, normal levelde tekrar değerlendirilmesini sağlarız.
-         if(boosterOpenLevelIndex==GameData.LevelIndex && !isBoosterOpen && !PetalLevelLoader.Instance.IsTutorial)
-        {
-            isBoosterOpen = true;
-            PetalLevelLoader.Instance.ShowNewBooster(boosterSprite, purchaseTitle);
-        }
+        // Açılış tanıtımını artık el ile gerçek kullanım gösteren öğretici yönetir.
             
     }
 }

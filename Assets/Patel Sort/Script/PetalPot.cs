@@ -11,6 +11,17 @@ public class PetalPot : MonoBehaviour
     public PotPositionState PotPositionState;
     // Aynı saksıya giren dört çiçek yalnızca bir çıkış animasyonu başlatmalıdır.
     private bool isLeaving;
+    private bool isReserved;
+    public bool CanCollect => gameObject.activeInHierarchy && !isLeaving && !isReserved;
+
+    // Aynı saksıya eşzamanlı iki farklı dalın gönderilmesini önleriz.
+    public bool TryReserve()
+    {
+        if (!CanCollect) return false;
+        isReserved = true;
+        return true;
+    }
+    public void ReleaseReservation() { isReserved = false; }
     public void SetPotData(FlowerColorId colorId)
     {
         foreach (PotData pot in potData.potDatas)
@@ -26,6 +37,7 @@ public class PetalPot : MonoBehaviour
     {
         // Yeniden gösterilen saksı tekrar kapanabilir hale gelir.
         isLeaving = false;
+        isReserved = false;
         gameObject.SetActive(true);
         float potXpos = state == PotPositionState.Left ? -120 : state == PotPositionState.Right ? 120 : 0;
         gameObject.transform.localPosition = new Vector3(potXpos, -30, 0);

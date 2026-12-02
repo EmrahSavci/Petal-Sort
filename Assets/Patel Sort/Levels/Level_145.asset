@@ -28,7 +28,7 @@ MonoBehaviour:
       collectSecretFlowerSprite: {fileID: 21300000, guid: 8804a88f8cb39ce4c9763fc2a66d7108, type: 3}
     hiddenFlowerTargetColor: 0
     hiddenFlowerColorsBottomToTop: 03000000030000000800000006000000
-    flowersLeftToRight: 03000000030000000a00000006000000
+    flowersLeftToRight: 03000000030000000800000006000000
   - isEmptyColumn: 0
     BrushData:
       isHaveBrush: 0
@@ -52,7 +52,7 @@ MonoBehaviour:
       collectSecretFlowerSprite: {fileID: 21300000, guid: 8804a88f8cb39ce4c9763fc2a66d7108, type: 3}
     hiddenFlowerTargetColor: 0
     hiddenFlowerColorsBottomToTop: 04000000040000000800000006000000
-    flowersLeftToRight: 04000000040000000a00000006000000
+    flowersLeftToRight: 04000000040000000800000006000000
   - isEmptyColumn: 0
     BrushData:
       isHaveBrush: 0
@@ -107,7 +107,7 @@ MonoBehaviour:
       isSecretFlower: 0
       isAddBranchPanel: 0
       brushOpenColors: 8
-      flowerCollectionCount: 2
+      flowerCollectionCount: 4
       collectFlowerSprite: {fileID: 21300000, guid: c69d187d1b8f04942898a57dd52a071e, type: 3}
       collectSecretFlowerSprite: {fileID: 21300000, guid: 8804a88f8cb39ce4c9763fc2a66d7108, type: 3}
     hiddenFlowerTargetColor: 0
@@ -239,19 +239,19 @@ MonoBehaviour:
       isSecretFlower: 0
       isAddBranchPanel: 0
       brushOpenColors: 8
-      flowerCollectionCount: 3
+      flowerCollectionCount: 4
       collectFlowerSprite: {fileID: 21300000, guid: c69d187d1b8f04942898a57dd52a071e, type: 3}
       collectSecretFlowerSprite: {fileID: 21300000, guid: 8804a88f8cb39ce4c9763fc2a66d7108, type: 3}
     hiddenFlowerTargetColor: 0
     hiddenFlowerColorsBottomToTop: 05000000050000000300000008000000
-    flowersLeftToRight: 05000000050000000a00000008000000
+    flowersLeftToRight: 05000000050000000300000008000000
   - isEmptyColumn: 0
     BrushData:
       isHaveBrush: 1
       isSecretFlower: 1
       isAddBranchPanel: 0
       brushOpenColors: 1
-      flowerCollectionCount: 1
+      flowerCollectionCount: 3
       collectFlowerSprite: {fileID: 21300000, guid: e3cb4c393fd6e804e9672cdfa9ede3fc, type: 3}
       collectSecretFlowerSprite: {fileID: 21300000, guid: 8804a88f8cb39ce4c9763fc2a66d7108, type: 3}
     hiddenFlowerTargetColor: 0

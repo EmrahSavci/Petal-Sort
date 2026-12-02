@@ -61,6 +61,7 @@ public class LevelFlow : MonoBehaviour
     private bool running;
     private bool isLoading;
     private bool completed;
+    private bool tutorialCompletionPending;
     private Coroutine celebration;
     private void OnEnable()
     {
@@ -175,16 +176,21 @@ public class LevelFlow : MonoBehaviour
         mainMenu.SetActive(false);
         foreach (var old in legacyMenu) if(old != null) old.SetActive(false);
         gameIn.SetActive(true);
-        gameInput.interactable = true;
-        gameInput.blocksRaycasts = true;
+        gameInput.interactable = false;
+        gameInput.blocksRaycasts = false;
         completed = false;
+        tutorialCompletionPending = false;
         rewardClaim = null;
         
         RefreshRewardButton();
-        bool tutorial = firstGameTutorial != null && firstGameTutorial.ShouldStart;
-        // İlk oyunda ayrı öğretici leveli açılır; bitmişse kayıtlı kampanya leveli yüklenir.
-        if (tutorial) { running = true; firstGameTutorial.Begin(loader, this); }
-        else running = loader.LoadLevel(GameData.LevelIndex);
+        // İlk üç kampanya bölümünü normal yükler, tamamlanmamış öğreticiyi aynı levelde başlatırız.
+        running = loader.LoadLevel(GameData.LevelIndex);
+        // El görünmeden önce yükleme perdesi kalkar; görünmeyen dallara erken dokunulamaz.
+        await UniTask.WaitWhile(() => this != null && request == startRequest && loadingPanel.alpha > .01f);
+        if (this == null || request != startRequest) return;
+        gameInput.interactable = true;
+        gameInput.blocksRaycasts = true;
+        bool tutorial = running && firstGameTutorial != null && firstGameTutorial.TryBeginCampaign(loader, this);
         foreach(var booster in gameIn.GetComponentsInChildren<BoosterBase>(true)) booster.BoosterData();
         if (!running) ShowMenu();
         // Normal levelde AdMob bannerını gösterir; tutorial sırasında alanı boş bırakırız.
@@ -219,7 +225,8 @@ public class LevelFlow : MonoBehaviour
     }
     public async void OnLevelCompleted()
     {
-        if (firstGameTutorial != null && firstGameTutorial.IsActive) return;
+        // Kısa bir ders son saksı ile aynı anda biterse sonuç olayı kaybolmaz.
+        if (firstGameTutorial != null && firstGameTutorial.IsActive) { tutorialCompletionPending = true; return; }
         if ( completed) return;
         completed = true;
         gameInput.interactable = false;
@@ -229,6 +236,12 @@ public class LevelFlow : MonoBehaviour
         rewardText.text = rewardClaim.amount.ToString();
         
         celebration = StartCoroutine(Celebrate());
+    }
+    public void OnGuidanceFinished()
+    {
+        if (!tutorialCompletionPending) return;
+        tutorialCompletionPending = false;
+        OnLevelCompleted();
     }
     private void OnLevelFailed()
     {
@@ -254,14 +267,19 @@ public class LevelFlow : MonoBehaviour
         if (SoundManager.Instance != null) SoundManager.Instance.PlayWinSound();
         yield return new WaitForSecondsRealtime(confettiDelay);
         bool adClosed = false;
-        if (interstitialAds != null && interstitialAds.TryShow(() => adClosed = true))
+        // Reklam açılamazsa kapanış olayı gelmez; sonuç panelini bekletmeden açarız.
+        if (GameData.LevelIndex > 5 && interstitialAds != null
+            && interstitialAds.TryShow(() => adClosed = true))
+        {
             yield return new WaitUntil(() => adClosed);
+        }
+
         if (!completed) yield break;
        // completePanel.transform.SetAsLastSibling();
 
        completePanel.GetComponent<LevelCompletePanel>().ShowNewFlowerPanel(
-            FlowerOpenManager.Instance.GetFlowerOpenSprite(GameData.GetFlowerIndex()),
-            FlowerOpenManager.Instance.GetFlowerSilhouetteSprite(GameData.GetFlowerIndex()),
+            FlowerOpenManager.Instance.GetFlowerOpenSprite(GameData.GetFlowerIndex()+1),
+            FlowerOpenManager.Instance.GetFlowerSilhouetteSprite(GameData.GetFlowerIndex()+1),
             GameData.LevelIndex
         );
         completePanel.SetActive(true);
@@ -275,6 +293,7 @@ public class LevelFlow : MonoBehaviour
     }
     public void NextLevel()
     {
+        nextButton.interactable = false;
         coinEarnAnimation.Play(
             rewardCoin,
             coinAnimationStartPos,
@@ -301,14 +320,16 @@ public class LevelFlow : MonoBehaviour
     {
         bool ready = rewardedAds != null && rewardedAds.IsReady;
         bool available = completed && rewardClaim != null && !rewardClaim.claimed && !rewardClaim.pending;
-        if (doubleRewardButton != null) doubleRewardButton.interactable = available && ready;
-        if (doubleRewardLabel != null)
-            doubleRewardLabel.text = rewardClaim != null && rewardClaim.claimed ? "Reward Claimed" :
-                (rewardClaim != null && rewardClaim.pending ? "Please Wait" :
-                (ready ? "Get +" + (rewardClaim != null ? rewardClaim.amount : levelRewardCoins) + " Coins" : "Ad Unavailable"));
+        //if (doubleRewardButton != null) doubleRewardButton.interactable = available && ready;
+        //if (doubleRewardLabel != null)
+        //    doubleRewardLabel.text = rewardClaim != null && rewardClaim.claimed ? "Reward Claimed" :
+        //        (rewardClaim != null && rewardClaim.pending ? "Please Wait" :
+        //        (ready ? "Get +" + (rewardClaim != null ? rewardClaim.amount : levelRewardCoins) + " Coins" : "Ad Unavailable"));
     }
     public void WatchAdForDoubleReward()
     {
+        if(!rewardedAds.IsReady) rewardedAds.ShowNotReadyAdsPopUp();
+
         if (!completed || !completePanel.activeInHierarchy || rewardClaim == null || rewardClaim.claimed || rewardClaim.pending || rewardedAds == null || !rewardedAds.IsReady) return;
         var claim = rewardClaim;
         claim.pending = true;
@@ -362,7 +383,7 @@ public class LevelFlow : MonoBehaviour
         }
         else
         {
-            if (earnCoinButton != null) earnCoinButton.interactable = true;
+            rewardedAds.ShowNotReadyAdsPopUp();
         }
     }
 }

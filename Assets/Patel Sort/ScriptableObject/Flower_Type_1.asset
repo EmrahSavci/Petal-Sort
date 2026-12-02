@@ -17,7 +17,7 @@ MonoBehaviour:
   - ColorId: 0
     SleepSprite: {fileID: 21300000, guid: c7f984d2b74008a4794c1e23e64c50d6, type: 3}
     IdleSprite: {fileID: 21300000, guid: d6112e400c865a049ac185df912a11f4, type: 3}
-    SelectSprite: {fileID: 21300000, guid: 49d73b872a740cd48bfb6efed1f8bf10, type: 3}
+    SelectSprite: {fileID: 21300000, guid: 5bc402b8189e735478447210cca319a7, type: 3}
     ParticleColor: {r: 0.0055321376, g: 0.7249056, b: 0.97735846, a: 1}
   - ColorId: 1
     SleepSprite: {fileID: 21300000, guid: ea1e446680fff284090380a890ec3a4b, type: 3}

@@ -9,6 +9,15 @@ public static class GameData
     public const string MusicKey = "Settings.MusicEnabled";
     public const string VibrationKey = "Settings.VibrationEnabled";
     public const string TutorialCompletedKey = "Tutorial.FirstGame.Completed";
+    // Her kampanya öğreticisi ayrı kaydedilir; tamamlanan bölüm tekrar yönlendirme göstermez.
+    public static string LevelTutorialKey(int level) => "Tutorial.CampaignLevel." + level + ".Completed";
+    public static bool IsLevelTutorialCompleted(int level) => PlayerPrefs.GetInt(LevelTutorialKey(level), 0) == 1;
+    public static void CompleteLevelTutorial(int level)
+    {
+        PlayerPrefs.SetInt(LevelTutorialKey(level), 1);
+        if (level == 1) PlayerPrefs.SetInt(TutorialCompletedKey, 1);
+        Save();
+    }
     public const string FlowerIndexKey = "FlowerIndex";
     public const string FlowerSelectedKey = "FlowerSelected";
     public static bool TutorialCompleted => PlayerPrefs.GetInt(TutorialCompletedKey, 0) == 1;

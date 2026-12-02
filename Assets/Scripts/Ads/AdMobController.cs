@@ -7,15 +7,19 @@ using UnityEngine;
 [DefaultExecutionOrder(-100)]
 public sealed class AdMobController : MonoBehaviour
 {
+    [Tooltip("Turn on to enable AdMob ads again on the next game launch.")]
+    [SerializeField] private bool adsEnabled = false;
     [Tooltip("Use Google's sample ads until your own App IDs and Ad Unit IDs are configured.")]
     [SerializeField] private bool useTestAds = true;
     [SerializeField] private UnityEngine.UI.Button privacyOptionsButton;
-    public bool IsReady { get; private set; }
+    // Tek ayar banner, geçiş ve ödüllü reklamların ortak hazır olma koşuludur.
+    public bool AdsEnabled => adsEnabled;
+    public bool IsReady => adsEnabled && sdkReady;
     public bool FullScreenBusy => fullScreenOwner != null;
     public event Action StateChanged;
     private readonly ConcurrentQueue<Action> callbacks = new ConcurrentQueue<Action>();
     private object fullScreenOwner;
-    private bool initializing, consentPending, destroyed;
+    private bool initializing, consentPending, destroyed, sdkReady;
     private float previousTimeScale, nextConsentAttempt;
     private bool previousAudioPause;
 
@@ -23,6 +27,8 @@ public sealed class AdMobController : MonoBehaviour
     {
         if (privacyOptionsButton != null) privacyOptionsButton.onClick.AddListener(ShowPrivacyOptions);
         RefreshPrivacyButton();
+        // Reklamlar kapalıyken SDK başlatılmaz ve izin formu istenmez.
+        if (!adsEnabled) return;
         if (useTestAds || Application.isEditor) InitializeSdk();
         else RequestConsent();
 
@@ -34,12 +40,14 @@ public sealed class AdMobController : MonoBehaviour
     {
         while (callbacks.TryDequeue(out var callback))
             try { callback?.Invoke(); } catch (Exception error) { Debug.LogException(error); }
+        if (!adsEnabled) return;
         if (!IsReady && !initializing && !consentPending && !useTestAds && !Application.isEditor && Time.unscaledTime >= nextConsentAttempt)
             RequestConsent();
     }
 
     private void RequestConsent()
     {
+        if (!adsEnabled) return;
         consentPending = true;
         nextConsentAttempt = Time.unscaledTime + 60f;
         ConsentInformation.Update(new ConsentRequestParameters(), error => Post(() =>
@@ -64,18 +72,19 @@ public sealed class AdMobController : MonoBehaviour
 
     private void InitializeSdk()
     {
-        if (initializing || IsReady) return;
+        if (!adsEnabled || initializing || IsReady) return;
         initializing = true;
         MobileAds.Initialize(status => Post(() =>
         {
             initializing = false;
-            IsReady = status != null;
+            sdkReady = status != null;
             NotifyStateChanged();
         }));
     }
 
     public string ResolveId(string androidId, string iosId, string androidTestId, string iosTestId)
     {
+        if (!adsEnabled) return null;
 #if UNITY_IOS && !UNITY_EDITOR
         return useTestAds ? iosTestId : iosId;
 #elif UNITY_ANDROID || UNITY_EDITOR
@@ -110,12 +119,12 @@ public sealed class AdMobController : MonoBehaviour
     private void RefreshPrivacyButton()
     {
         if (privacyOptionsButton != null)
-            privacyOptionsButton.gameObject.SetActive(!useTestAds && !Application.isEditor &&
+            privacyOptionsButton.gameObject.SetActive(adsEnabled && !useTestAds && !Application.isEditor &&
                 ConsentInformation.PrivacyOptionsRequirementStatus == PrivacyOptionsRequirementStatus.Required);
     }
     public void ShowPrivacyOptions()
     {
-        if (FullScreenBusy) return;
+        if (!adsEnabled || FullScreenBusy) return;
         ConsentForm.ShowPrivacyOptionsForm(error => Post(() =>
         {
             if (error != null) Debug.LogWarning("AdMob privacy options: " + error.Message);

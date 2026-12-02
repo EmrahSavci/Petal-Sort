@@ -86,12 +86,13 @@ public class PetalPotManager : MonoBehaviour
     {
         foreach (var pot in PotList)
         {
-            if (pot.FlowerColorId == colorId)
+            if (pot != null && pot.FlowerColorId == colorId && pot.CanCollect)
             {
                 return pot;
             }
         }
-        return PotList[0];
+        // Uygun saksı yokken başka renkteki veya çıkmakta olan saksıyı hedef yapmayız.
+        return null;
     }
     int showPetalPotCount = 0;
     public void ShowCurrentPot(FlowerColorId colorId, PotPositionState state)
@@ -117,7 +118,7 @@ public class PetalPotManager : MonoBehaviour
             PotPositionState state = pot.PotPositionState;
             completedPotState = pot.PotPositionState;
             PotList.Remove(pot);
-            await Task.Delay(1500);
+            await Task.Delay(500);
             // Bu sırada level değişmiş veya yönetici silinmişse eski işlemi sonlandırırız.
             if (this == null || version != levelVersion) return;
             ShowNextPot(state);

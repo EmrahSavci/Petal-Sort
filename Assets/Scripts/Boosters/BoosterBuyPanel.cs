@@ -56,8 +56,8 @@ public class BoosterBuyPanel : MonoBehaviour
         buyButton.interactable = selectedBooster != null && !rewardPending && GameData.Coin >= boosterBuyPrice;
         closeButton.interactable = !rewardPending;
         bool ready = rewardedAds != null && rewardedAds.IsReady;
-        if (watchAdButton != null) watchAdButton.interactable = selectedBooster != null && !rewardPending && ready;
-        if (watchAdLabel != null) watchAdLabel.text = rewardPending ? "Please Wait" : (ready ? "Watch Ads" : "Ad Unavailable");
+        //if (watchAdButton != null) watchAdButton.interactable = selectedBooster != null && !rewardPending && ready;
+      //  if (watchAdLabel != null) watchAdLabel.text = rewardPending ? "Please Wait" : (ready ? "Watch Ads" : "Ad Unavailable");
     }
     public void BuySelected()
     {
@@ -68,6 +68,11 @@ public class BoosterBuyPanel : MonoBehaviour
     }
     public void WatchAdForSelected()
     {
+        if ( !rewardedAds.IsReady)
+        {
+            rewardedAds.ShowNotReadyAdsPopUp();
+            return;
+        }
         if (rewardPending || selectedBooster == null || !gameObject.activeInHierarchy || rewardedAds == null || !rewardedAds.IsReady) return;
         var target = selectedBooster;
         var key = target.boosterDataKey;

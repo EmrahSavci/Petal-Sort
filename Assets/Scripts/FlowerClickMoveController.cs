@@ -41,8 +41,12 @@ public class FlowerClickMoveController : MonoBehaviour
    public  Branch _sourceColumn;
     private List<PetalFlower> selectedGroup;
    
-    private bool isAnimating;
-    public bool IsAnimating => isAnimating;
+    // Yalnızca taşımaya katılan iki dal kilitlenir; diğer dallar oynanabilir kalır.
+    private readonly HashSet<Branch> movingColumns = new HashSet<Branch>();
+    private readonly HashSet<Branch> collectingColumns = new HashSet<Branch>();
+    private int collectionVersion;
+    public bool IsAnimating => movingColumns.Count > 0;
+    public bool IsColumnBusy(Branch column) => column != null && movingColumns.Contains(column);
 
 
     [Header("Flower Sprite Database")]
@@ -64,6 +68,9 @@ public class FlowerClickMoveController : MonoBehaviour
     [Header("Mix Booster")]
     public bool isMixActive = false;
     public Action OnMixBooster;
+    // Serbest oynanıştaki dokunmalar, bekleme süresini sıfırlayıp pasif ipucunu kapatır.
+    public event Action PlayerInteracted;
+    public void DeselectFlowers() => ClearSelection();
 
     
     [Header("Cut Booster")]
@@ -98,10 +105,8 @@ public class FlowerClickMoveController : MonoBehaviour
     }
     public void OnFlowerClicked(PetalFlower clickedFlower)
     {
-        if (isAnimating)
-            return;
-
-        if (clickedFlower == null || clickedFlower.currentColumn == null)
+        PlayerInteracted?.Invoke();
+        if (clickedFlower == null || clickedFlower.currentColumn == null || clickedFlower.currentColumn.IsBusy)
             return;
         if (isCutActive)
         {
@@ -135,10 +140,8 @@ public class FlowerClickMoveController : MonoBehaviour
 
     public void OnColumnClicked(Branch clickedColumn)
     {
-        if (isAnimating)
-            return;
-
-        if (clickedColumn == null)
+        PlayerInteracted?.Invoke();
+        if (clickedColumn == null || clickedColumn.IsBusy)
             return;
 
         
@@ -172,7 +175,7 @@ public class FlowerClickMoveController : MonoBehaviour
         // Alt çiçeğe tıklansa da normal seçim daima column'un en üstünden başlar.
         // Makas kendi HandleCutFlowerClick akışını kullandığı için kesim noktası değişmez.
         // Başarılı taşıma başladıysa hedefte ikinci bir seçim oluşturmamayı da sağlar.
-        if (isAnimating || clickedFlower == null || clickedFlower.currentColumn == null
+        if (clickedFlower == null || clickedFlower.currentColumn == null || clickedFlower.currentColumn.IsBusy
             || clickedFlower.currentColumn.IsCompleted)
             return;
 
@@ -216,8 +219,7 @@ public class FlowerClickMoveController : MonoBehaviour
     public void BackMoveFlower()
     {
         // DEGISIKLIK: Bos/eksik hamlede NullReference olmasin ve animasyon tekrar baslamasin.
-        if (isAnimating || previousColumn == null || _sourceColumn == null ||
-            selectedItems == null || selectedItems.Count == 0)
+        if (!CanUndoLastMove())
             return;
 
         // DEGISIKLIK: Geri alma icin de ayni yukari cik + curve + slot animasyonu kullanilir.
@@ -233,6 +235,30 @@ public class FlowerClickMoveController : MonoBehaviour
             backMoveButton.Clickable(false);
 
         StartCoroutine(MoveGroupRoutine(previousColumn, _sourceColumn, undoGroup));
+    }
+
+    private bool CanUndoLastMove()
+    {
+        // Eşzamanlı hamlelerin bitiş sırası değişse de yalnızca son başlayan normal hamle geri alınır.
+        if (!isFlowerBackMove || IsAnimating || previousColumn == null || _sourceColumn == null
+            || previousColumn.IsCompleted || _sourceColumn.IsCompleted || previousColumn.IsBusy || _sourceColumn.IsBusy
+            || selectedItems == null || selectedItems.Count == 0 || _sourceColumn.FreeSpace < selectedItems.Count)
+            return false;
+        foreach (var flower in selectedItems)
+            if (flower == null || flower.currentColumn != previousColumn || !previousColumn.Flowers.Contains(flower))
+                return false;
+        return true;
+    }
+
+    public void RefreshUndoState()
+    {
+        if (backMoveButton != null) backMoveButton.Clickable(CanUndoLastMove());
+    }
+
+    public void InvalidateUndo()
+    {
+        isFlowerBackMove = false;
+        RefreshUndoState();
     }
     #region Cut Booster
     private void HandleCutFlowerClick(PetalFlower clickedFlower)
@@ -288,7 +314,7 @@ public class FlowerClickMoveController : MonoBehaviour
     }
     public void ActivateCutBooster()
     {
-        if (isAnimating)
+        if (IsAnimating)
             return;
 
         ClearSelection();
@@ -309,6 +335,10 @@ public class FlowerClickMoveController : MonoBehaviour
             return;
 
         if (cutSourceColumn == null)
+            return;
+
+        if (cutSourceColumn.IsBusy || targetColumn.IsBusy || targetColumn.IsCompleted
+            || targetColumn.IsHaveBrush || targetColumn.IsAddBranchPanel)
             return;
 
         if (cutSelectedGroup == null || cutSelectedGroup.Count == 0)
@@ -383,7 +413,7 @@ public class FlowerClickMoveController : MonoBehaviour
 
 
         StartCoroutine(
-            MoveCutGroupRoutine(
+            MoveGroupRoutine(
                 sourceColumn,
                 targetColumn,
                 group
@@ -394,50 +424,10 @@ public class FlowerClickMoveController : MonoBehaviour
         // Booster UI güncellensin.
         OnCutBooster?.Invoke();
     }
-    private IEnumerator MoveCutGroupRoutine(
-        Branch sourceColumn,
-        Branch targetColumn,
-        List<PetalFlower> cutGroupBottomToTop)
-    {
-        isAnimating = true;
-        int targetStartIndex = targetColumn.FlowerCount;
-
-        sourceColumn.RemoveGroup(cutGroupBottomToTop);
-        sourceColumn.Arrange(true);
-
-        // DEGISIKLIK: Ekranda soldan saga sirali olan slotlar icin listeyi ters cevirmiyoruz.
-        // Makasla tasimada da secilen cicekler soldan saga kendi sirasini korur.
-        int completedCount = 0;
-        for (int i = 0; i < cutGroupBottomToTop.Count; i++)
-        {
-            PetalFlower flower = cutGroupBottomToTop[i];
-            int targetSlotIndex = targetStartIndex + i;
-            Vector3 finalWorldPosition = targetColumn.GetSlotWorldPosition(targetSlotIndex);
-
-            // DEGISIKLIK: Her cicegin gercek konumundan yukari kalkisi hesaplanir.
-            // Ortak MovePoint yerine hedefin tekil slot konumunu gonderiyoruz.
-            StartCoroutine(MoveSingleFlowerRoutine(
-                flower,
-                finalWorldPosition,
-                targetColumn,
-                targetSlotIndex,
-                () => completedCount++
-            ));
-
-            yield return new WaitForSeconds(delayBetweenFlowers);
-        }
-
-        yield return new WaitUntil(() => completedCount >= cutGroupBottomToTop.Count);
-        yield return sourceColumn.RevealExposedTop();
-
-        if (backMoveButton != null)
-            backMoveButton.Clickable(false);
-        isAnimating = false;
-    }
     #endregion
     private void TryMoveSelectedGroupTo(Branch targetColumn)
     {
-        if (targetColumn == null)
+        if (targetColumn == null || selectedSourceColumn == null || targetColumn.IsBusy || selectedSourceColumn.IsBusy)
             return;
 
         if (targetColumn == selectedSourceColumn)
@@ -477,8 +467,8 @@ public class FlowerClickMoveController : MonoBehaviour
         selectedGroup = null;
         selectedSourceColumn = null;
 
-        StartCoroutine(MoveGroupRoutine(_sourceColumn, targetColumn, moveGroup));
         isFlowerBackMove = true;
+        StartCoroutine(MoveGroupRoutine(_sourceColumn, targetColumn, moveGroup));
     }
 
     private IEnumerator MoveGroupRoutine(
@@ -486,126 +476,126 @@ public class FlowerClickMoveController : MonoBehaviour
         Branch targetColumn,
         List<PetalFlower> moveGroupBottomToTop)
     {
-        isAnimating = true;
+        if (sourceColumn == null || targetColumn == null || sourceColumn == targetColumn
+            || sourceColumn.IsBusy || targetColumn.IsBusy)
+            yield break;
 
-        int targetStartIndex = targetColumn.FlowerCount;
-        sourceColumn.RemoveGroup(moveGroupBottomToTop);
-        sourceColumn.Arrange(true);
-
-        // DEGISIKLIK: Flowers listesi ekranda soldan saga (mantiksal alttan uste) siralidir.
-        // Reverse() cicekleri capraz hedefe gonderiyordu; soldan saga sirayi koruyoruz.
-        int completedCount = 0;
-        for (int i = 0; i < moveGroupBottomToTop.Count; i++)
+        // Hedefin bütün boş slotları iniş bitene kadar bu hamleye aittir.
+        // Böylece ikinci kaynak aynı dala gönderim yapamaz ve kapasite aşılamaz.
+        movingColumns.Add(sourceColumn);
+        movingColumns.Add(targetColumn);
+        RefreshUndoState();
+        try
         {
-            PetalFlower flower = moveGroupBottomToTop[i];
-            flower.SetSelected(true);
-           // flower.CancelSelectImageAnimation();
-            // DEGISIKLIK: Bos hedef dalin 0, 1, 2... slotlarina sirayla gider.
-            // Kismen dolu hedefte ise ilk bos slottan devam eder.
-            int targetSlotIndex = targetStartIndex + i;
-            Vector3 finalWorldPosition = targetColumn.GetSlotWorldPosition(targetSlotIndex);
+            int targetStartIndex = targetColumn.FlowerCount;
+            sourceColumn.RemoveGroup(moveGroupBottomToTop);
+            sourceColumn.Arrange(true);
 
-            StartCoroutine(MoveSingleFlowerRoutine(
-                flower,
-                finalWorldPosition,
-                targetColumn,
-                targetSlotIndex,
-                () => completedCount++
-            ));
+            // DEGISIKLIK: Flowers listesi ekranda soldan saga (mantiksal alttan uste) siralidir.
+            // Reverse() cicekleri capraz hedefe gonderiyordu; soldan saga sirayi koruyoruz.
+            int completedCount = 0;
+            for (int i = 0; i < moveGroupBottomToTop.Count; i++)
+            {
+                PetalFlower flower = moveGroupBottomToTop[i];
+                flower.SetSelected(true);
+               // flower.CancelSelectImageAnimation();
+                // DEGISIKLIK: Bos hedef dalin 0, 1, 2... slotlarina sirayla gider.
+                // Kismen dolu hedefte ise ilk bos slottan devam eder.
+                int targetSlotIndex = targetStartIndex + i;
+                Vector3 finalWorldPosition = targetColumn.GetSlotWorldPosition(targetSlotIndex);
 
-            // DEGISIKLIK: Her cicek biraz gecikmeli yola cikar; ilk cicegi beklemez.
-            yield return new WaitForSeconds(delayBetweenFlowers);
+                StartCoroutine(MoveSingleFlowerRoutine(
+                    flower,
+                    finalWorldPosition,
+                    targetColumn,
+                    targetSlotIndex,
+                    () => completedCount++
+                ));
+
+                // DEGISIKLIK: Her cicek biraz gecikmeli yola cikar; ilk cicegi beklemez.
+                yield return new WaitForSeconds(delayBetweenFlowers);
+            }
+
+            yield return new WaitUntil(() => completedCount >= moveGroupBottomToTop.Count);
+
+            // Mevcut gri/buz ve saksida tamamlanma mekanigi aynen korunur.
+            yield return sourceColumn.RevealExposedTop();
+
+            if (targetColumn.IsFullAndSameColor(moveGroupBottomToTop[0]))
+            {
+                CompleteColumnRoutine(targetColumn);
+            }
+            PetalLevelLoader.Instance.ControllEmptyColumn();
         }
-
-        yield return new WaitUntil(() => completedCount >= moveGroupBottomToTop.Count);
-
-        // Mevcut gri/buz ve saksida tamamlanma mekanigi aynen korunur.
-        yield return sourceColumn.RevealExposedTop();
-
-        if (targetColumn.IsFullAndSameColor(moveGroupBottomToTop[0]))
+        finally
         {
-             CompleteColumnRoutine(targetColumn);
+            movingColumns.Remove(sourceColumn);
+            movingColumns.Remove(targetColumn);
+            RefreshUndoState();
         }
-        else if (isFlowerBackMove)
-        {
-            if (backMoveButton != null)
-                backMoveButton.Clickable(true);
-            isFlowerBackMove = false;
-        }
-
-        isAnimating = false;
-        PetalLevelLoader.Instance.ControllEmptyColumn();
     }
     public void ControlNewPotColor()
     {
-        for (int i = 0;i<PetalLevelLoader.Instance.sceneColumns.Count; i++)
+        // Saksisi olmayan ilk dal, arkasindaki eslesen dallarin kontrolunu engellemez.
+        foreach (var column in new List<Branch>(PetalLevelLoader.Instance.sceneColumns))
         {
-            Branch column = PetalLevelLoader.Instance.sceneColumns[i];
-            if (column.Flowers != null && column.Flowers.Count > 0)
-            {
-                if (column.IsSleep && column.IsFullAndSameColor(column.Flowers[0]))
-                {
-                    CompleteColumnRoutine(column);
-                    return;
-                }
-            }
-            
+            if (column != null && column.IsSleep && column.Flowers.Count > 0
+                && !collectingColumns.Contains(column) && column.IsFullAndSameColor(column.Flowers[0])
+                && PetalPotManager.Instance.GetCompletedPot(column.Flowers[0].colorId) != null)
+                CompleteColumnRoutine(column);
         }
     }
     private async void CompleteColumnRoutine(Branch column)
     {
-        
-
-        List<PetalFlower> allFlowersBottomToTop = column.GetAllFlowersBottomToTopCopy();
-
-        if (allFlowersBottomToTop == null || allFlowersBottomToTop.Count == 0)
+        if (column == null || column.IsHaveBrush || column.IsAddBranchPanel
+            || column.Flowers.Count == 0 || collectingColumns.Contains(column)) return;
+        var color = column.Flowers[0].colorId;
+        if (!column.IsFullAndSameColor(column.Flowers[0])) return;
+        var targetPot = PetalPotManager.Instance.GetCompletedPot(color);
+        if (targetPot == null || !targetPot.TryReserve())
+        {
+            // Saksi gelene kadar dortlu kilitli kalir; brush sayaci henuz ilerlemez.
+            if (!column.IsSleep)
+            {
+                column.SetCompleted(false);
+                foreach (var flower in column.Flowers) flower.Complete();
+            }
             return;
-
-      
-        
-        List<PetalFlower> moveOrderTopToBottom = new List<PetalFlower>(allFlowersBottomToTop);
-        moveOrderTopToBottom.Reverse();
-        PetalFlower petalFlower = column.Flowers[0];
+        }
+        collectingColumns.Add(column);
+        // Ucus oncesindeki kisa beklemede de dortlu daldan tekrar secilemez.
+        if (!column.IsSleep) column.SetCompleted(false);
+        int version = collectionVersion;
+        var flowers = column.GetAllFlowersBottomToTopCopy();
+        flowers.Reverse();
         int completedCount = 0;
-        if(PetalPotManager.Instance.GetCompletedPot(petalFlower.colorId).FlowerColorId == petalFlower.colorId)
+        try
         {
             await UniTask.Delay(500);
-
-            for (int i = 0; i < moveOrderTopToBottom.Count; i++)
+            foreach (var flower in flowers)
             {
-                PetalFlower flower = moveOrderTopToBottom[i];
-                StartCoroutine(MoveFlowerToPot(
-                    flower,
-                    PetalPotManager.Instance.GetCompletedPot(flower.colorId),
-                    () => { completedCount++; Vibration.VibratePop(); SoundManager.Instance.PlayFlowerCollectSound(); }
-                ));
-                //StartCoroutine(MoveCompletedFlowerIntoCupRoutine(
-                //    flower,
-                //    column,
-                //    () => {  completedCount++; Vibration.VibratePop(); SoundManager.Instance.PlayFlowerCollectSound(); }
-                //));
-
+                // Level degisirse eski gecikmis ucuslari yeni oyuna tasimayiz.
+                if (this == null || version != collectionVersion || column == null || targetPot == null) return;
+                StartCoroutine(MoveFlowerToPot(flower, targetPot,
+                    () => { completedCount++; Vibration.VibratePop(); SoundManager.Instance.PlayFlowerCollectSound(); }));
                 await UniTask.Delay((int)(completeDelayBetweenFlowers * 1000));
             }
-            column.RemoveGroup(allFlowersBottomToTop);
+            if (this == null || version != collectionVersion || column == null || targetPot == null) return;
+            column.RemoveGroup(flowers);
             column.SetCompleted(true);
-            backMoveButton.Clickable(false);
-            await UniTask.WaitUntil(() => completedCount >= moveOrderTopToBottom.Count);
-            // LevelLoader.Instance.NotifyColumnCompleted(column);
+            RefreshUndoState();
+            await UniTask.WaitUntil(() => this == null || version != collectionVersion
+                || targetPot == null || completedCount >= flowers.Count);
+            if (this == null || version != collectionVersion || targetPot == null) return;
             PetalLevelLoader.Instance.ControllEmptyColumn();
+            // Hedef saksiya ulasan her dortlu icin yalnizca bir kez sayariz.
+            OnBranchBrushOpen?.Invoke(color);
         }
-        else
+        finally
         {
-            column.SetCompleted(false);
-            for (int i = 0; i < moveOrderTopToBottom.Count; i++)
-            {
-                PetalFlower flower = moveOrderTopToBottom[i];
-                flower.Complete();
-                await UniTask.Delay((int)(completeDelayBetweenFlowers * 500));
-            }
+            collectingColumns.Remove(column);
+            if (targetPot != null) targetPot.ReleaseReservation();
         }
-       
-        OnBranchBrushOpen?.Invoke(petalFlower.colorId);
     }
     private IEnumerator MoveFlowerToPot(
         PetalFlower flower,
@@ -913,7 +903,8 @@ public class FlowerClickMoveController : MonoBehaviour
     RectTransform rect,
     Vector2 targetLocalPosition,
     float duration,
-    float sideOffset)
+    float sideOffset,
+    bool horizontal = false)
     {
         var motionTrail = rect.GetComponent<FlowerMotionTrail>();
         motionTrail?.BeginTrail((RectTransform)rect.parent);
@@ -924,8 +915,8 @@ public class FlowerClickMoveController : MonoBehaviour
         // Başlangıç ve hedefin orta noktası
         Vector2 middlePoint = (startPosition + targetLocalPosition) * 0.5f;
 
-        // Curve'ü sağa veya sola doğru dışarı taşıyoruz.
-        Vector2 controlPosition = middlePoint + Vector2.right * sideOffset;
+        // Petal Sort yatay hareketinde dikey kavis kullanır; eski dikey oyunun çağrıları korunur.
+        Vector2 controlPosition = middlePoint + (horizontal ? Vector2.up : Vector2.right) * sideOffset;
 
         LeanTween.value(rect.gameObject, 0f, 1f, duration)
             .setEase(LeanTweenType.easeInOutSine)
@@ -967,9 +958,19 @@ public class FlowerClickMoveController : MonoBehaviour
 
     public void ResetForLevel()
     {
+        collectionVersion++;
+        collectingColumns.Clear();
         StopAllCoroutines();
         ClearSelection();
-        isAnimating = false;
+        movingColumns.Clear();
+        // Level yenilenirken uçuş katmanındaki eski çiçekler ve tween'leri de temizlenir.
+        foreach (var flower in dragLayer.GetComponentsInChildren<PetalFlower>(true))
+        {
+            LeanTween.cancel(flower.gameObject);
+            flower.gameObject.SetActive(false);
+            Destroy(flower.gameObject);
+        }
+        isFlowerBackMove = false;
         isMixActive = false;
         isCutActive = false;
         cutSourceColumn = null;

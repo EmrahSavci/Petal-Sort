@@ -28,7 +28,7 @@ MonoBehaviour:
       collectSecretFlowerSprite: {fileID: 21300000, guid: 8804a88f8cb39ce4c9763fc2a66d7108, type: 3}
     hiddenFlowerTargetColor: 0
     hiddenFlowerColorsBottomToTop: 00000000010000000800000008000000
-    flowersLeftToRight: 0a000000010000000800000008000000
+    flowersLeftToRight: 0a0000000a0000000800000008000000
   - isEmptyColumn: 0
     BrushData:
       isHaveBrush: 0
@@ -52,7 +52,7 @@ MonoBehaviour:
       collectSecretFlowerSprite: {fileID: 21300000, guid: 8804a88f8cb39ce4c9763fc2a66d7108, type: 3}
     hiddenFlowerTargetColor: 0
     hiddenFlowerColorsBottomToTop: 0400000005000000
-    flowersLeftToRight: 0400000005000000
+    flowersLeftToRight: 0a00000005000000
   - isEmptyColumn: 0
     BrushData:
       isHaveBrush: 0
@@ -160,7 +160,7 @@ MonoBehaviour:
       collectSecretFlowerSprite: {fileID: 21300000, guid: 8804a88f8cb39ce4c9763fc2a66d7108, type: 3}
     hiddenFlowerTargetColor: 0
     hiddenFlowerColorsBottomToTop: 08000000080000000400000005000000
-    flowersLeftToRight: 08000000080000000a00000005000000
+    flowersLeftToRight: 08000000080000000400000005000000
   - isEmptyColumn: 0
     BrushData:
       isHaveBrush: 0

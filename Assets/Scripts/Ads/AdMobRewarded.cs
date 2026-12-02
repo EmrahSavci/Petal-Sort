@@ -1,4 +1,6 @@
 using System;
+using System.Threading.Tasks;
+using Cysharp.Threading.Tasks;
 using GoogleMobileAds.Api;
 using UnityEngine;
 
@@ -13,6 +15,8 @@ public sealed class AdMobRewarded : MonoBehaviour
     private bool loading, showing;
     private float retryAt, loadedAt;
     public event Action AvailabilityChanged;
+
+    public GameObject notReadyAdsPopUp;
     public bool IsReady => controller != null && controller.IsReady && !controller.FullScreenBusy && !showing && ad != null && ad.CanShowAd();
     private void Awake() { Instance = this; controller = GetComponent<AdMobController>(); }
     private void OnEnable() { controller.StateChanged += Notify; }
@@ -44,8 +48,9 @@ public sealed class AdMobRewarded : MonoBehaviour
         }));
     }
 
-    public bool TryShow(Action onRewardEarned, Action onClosed)
+    public   bool TryShow(Action onRewardEarned, Action onClosed)
     {
+       
         if (!IsReady || !controller.TryBeginFullScreen(this)) return false;
         showing = true;
         var current = ad;
@@ -74,6 +79,15 @@ public sealed class AdMobRewarded : MonoBehaviour
         try { current.Show(reward => controller.Post(Grant)); }
         catch (Exception error) { failed = true; Debug.LogException(error); Finish(); }
         return true;
+    }
+    public async void ShowNotReadyAdsPopUp()
+    {
+        if (notReadyAdsPopUp != null)
+        {
+            notReadyAdsPopUp.SetActive(true);
+            await UniTask.Delay(2000);
+            notReadyAdsPopUp.SetActive(false);
+        }
     }
     private void OnDestroy() { ad?.Destroy(); ad = null; if (controller != null) controller.EndFullScreen(this); }
 }
